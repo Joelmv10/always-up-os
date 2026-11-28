@@ -69,3 +69,16 @@ Hi Patrick, hope you're all doing well with Alexia! I've put together a short pr
   - si podemos usar **la cita del testimonio** (el borrador que le mandó Joel) y con qué nombre y cargo;
   - si acepta que **otro club le contacte como referencia** ("Happy to put you in touch with them").
 - El escudo del club, solo si lo autoriza expresamente.
+
+## 24/11/2026: Patrick aprueba el testimonio con un cambio (Joel lo pasa el 28/11)
+Patrick, palabra por palabra: "Change it to we gained promotion to the Major division for the first time ever. We had other teams win leagues. So don't want them to be pissed off lol."
+
+- **No fue la primera liga:** fue **el primer ascenso a la Major division** de la historia del club. Otros equipos del club sí habían ganado ligas. El 28/11 se ha corregido en todos los textos: los correos del generador, las fichas en PDF, el deck, la presentación para socios y los documentos de ventas. Los correos que ya salieron antes llevaban la frase anterior, y eso no se puede cambiar.
+- **El club se llama Sporting Greystones FC.** Patrick Woods, Director of Football, según su firma.
+- **Testimonio aprobado:**
+  > We've been travelling to Spain with Always Up since 2024, with our teams and our coaches. The players train at Atlético de Madrid's facilities, play local academy sides and live like professionals for a week, and it gives them the belief that they're special. In 2026 we gained promotion to the Major division for the first time ever, and there's no doubt the Atlético experience played its part. Everything is organised for you from start to finish, which means a lot when you're responsible for a group of kids. I'd recommend Always Up to any club.
+  >
+  > Patrick Woods, Director of Football, Sporting Greystones FC
+- **Falta todavía:**
+  - el escudo del club;
+  - si acepta que otro club le contacte como referencia.

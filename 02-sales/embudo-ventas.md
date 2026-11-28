@@ -417,7 +417,7 @@ especializados en encontrar el colegio y beca académica que mejor encaje.
 Team Experience: entrenamos con clubes profesionales españoles (Atlético
 de Madrid, Real Sociedad, Sporting de Gijón) — entrenamientos, partidos,
 instalaciones profesionales, todo incluido. Nuestro club de Irlanda llegó
-a ganar su primera liga en la historia tras estas experiencias 🏆
+a lograr el primer ascenso a la Major division de su historia tras estas experiencias 🏆
 ¿Cuántos jugadores seríais y para qué fechas lo estáis pensando?
 ```
 

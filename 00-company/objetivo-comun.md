@@ -6,7 +6,7 @@
 - **Cero ventas nuevas desde agosto.** El objetivo de "primera venta en un mes" no se cumplió.
 - Todo lo facturado (105.000 €) vino de **un solo cliente, Greystones**, que aún no tiene nada cerrado para 2027.
 - **Correos en frío:** 35 correos a 21 clubes (registro a 19/11). Han contestado 4, una tasa razonable: Home Farm (interesado), Bollington (lo reenvía a sus equipos), y Colorado Storm y Seacoast, que dicen que no porque viajan con WorldStrides. **Ninguna respuesta ha llegado todavía a una llamada.** Ese es el paso que falta.
-- **Lo que tenemos y otros no:** acuerdos firmados con el Atlético, la Real Sociedad y el Sporting; acceso al Real Unión (Primera Federación) y al Colegio Diocesano de Ávila (Tercera RFEF, juvenil en Liga Nacional); el testimonio de Greystones (ganaron su primera liga y lo atribuyen en parte a la semana con el Atlético); y el caso de Adrián en vídeo.
+- **Lo que tenemos y otros no:** acuerdos firmados con el Atlético, la Real Sociedad y el Sporting; acceso al Real Unión (Primera Federación) y al Colegio Diocesano de Ávila (Tercera RFEF, juvenil en Liga Nacional); el testimonio de Greystones (lograron su primer ascenso a la Major division y lo atribuyen en parte a la semana con el Atlético); y el caso de Adrián en vídeo.
 
 ## El objetivo
 **3 ventas firmadas antes del 31/01/2027, y la primera antes del 31/12/2026:**

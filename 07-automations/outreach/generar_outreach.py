@@ -55,7 +55,7 @@ I'm Joel, I run Always Up. My first email bounced from your youth committee addr
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides and accommodation and meals all sorted.
 
-I saw Søreide was down for the Costa Daurada Cup this summer, so Spain may already be on your radar. One of our partner clubs in Ireland won their first ever league title after a few years with us.
+I saw Søreide was down for the Costa Daurada Cup this summer, so Spain may already be on your radar. Sporting Greystones in Ireland won promotion to the Major division for the first time after a few years with us.
 
 Would you be up for a quick call next week? Or I can send a short overview first if that's easier.
 
@@ -70,7 +70,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Holbeach was down for the Costa Daurada Cup this year, and your Football & Education Academy made me think a week like this could suit your older squads.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call next week? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -89,7 +89,7 @@ I'm Joel, I run Always Up. I wrote last week to Callum Lawe, but I understand he
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Holbeach was down for the Costa Daurada Cup this year, and a week like this could suit your older squads. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Holbeach was down for the Costa Daurada Cup this year, and a week like this could suit your older squads. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -117,7 +117,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Maidstone United was down for the Costa Daurada Cup this summer and thought your Girls Development Centre could be a great fit. Could you point me to the right person to talk to about trips for the girls teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 Thanks a lot,
 {sig}"""),
@@ -130,7 +130,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw ÍA Akranes was down for the Costa Daurada Cup this year. Could you point me to the person who looks after trips abroad for your youth teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 Thanks a lot,
 {sig}"""),
@@ -144,7 +144,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Virtu Academy was down for the Costa Daurada Cup this year. Could you point me to the person who organises trips abroad for your teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 Thanks a lot,
 {sig}"""),
@@ -174,7 +174,7 @@ US_E1 = """{greet}
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw {short} {hook}, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw {short} {hook}, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -187,7 +187,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw {short} {hook}, and understand {who} leads the program. Could you point me to them, or to whoever organises trips abroad for your older teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 Thanks a lot,
 {sig}"""
@@ -245,7 +245,7 @@ I'm Joel, I run Always Up. I read about your under 14s winning the Spirit of Foo
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. If the club is thinking about another trip, it could be a different kind of week for the players.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? Or I can send a short overview if that's easier.
 
@@ -258,7 +258,7 @@ I'm Joel, I run Always Up. I saw St Kevin's on the list for the Halloween Cup in
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Thanks a lot,
 {sig}"""
@@ -269,7 +269,7 @@ I'm Joel, I run Always Up. I saw Ballymun United on the list for the Halloween C
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?
 
@@ -282,7 +282,7 @@ I'm Joel, I run Always Up. I saw Bollington United on the list for the Halloween
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -360,7 +360,7 @@ for _p in PROSPECTS_US:
 
 # ------------------------------------------------- 10 clubes investigados el 4/11/2026
 _TRIP = "We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted."
-_PROOF = "One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped."
+_PROOF = "Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division."
 _ASK = "Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?"
 _END = "Thanks a lot,\n{sig}"
 # 20/11/2026: ángulo de Semana Santa para clubes irlandeses y británicos (texto C1 aprobado por Joel). Plazo real del Atlético: mediados de enero. Sustituye a _PROOF en el primer correo para no pasar de 160 palabras; la prueba de Greystones va en los follow-ups.
@@ -460,7 +460,7 @@ for _p in PROSPECTS_US:
         _p["subj"] = "A question about trips abroad for Downtown United"
         _p["e1_body"] = ("{greet}\n\nI'm Joel, I run Always Up, and I'm based here in New York too. I wrote to the club's info address recently and the auto reply listed you for the U15 to U19 boys. I saw Downtown United had a team at the Donosti Cup this summer.\n\n"
                          "We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.\n\n"
-                         "One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.\n\n"
+                         "Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.\n\n"
                          "Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?\n\n" + _END)
 _E1["duscwerner"] = D(2026, 11, 24)
 _E1.update({k: D(2026, 11, 23) for k in ("delco", "loufusz", "slsg", "cincyunited", "tbu", "bethesda")})
@@ -1329,6 +1329,9 @@ def build_calendar(sends):
             x["where"] = "01-clients/propuestas/gonzalo-llamada-2026-11-24.md"
     add(D(2026, 11, 23), "Ahora", 41, "Socios", "Mandar a Enrique la v5 de su presentación y la lista de cambios", "Archivo Always_Up_Propuesta_Grupos_Argentina_v5.pptx: su v4 con 3 cambios de texto (ATLÉTICO con tilde, Greystones sin nombre, International Program desde 2027/28). Y las 5 cosas que decide él: los precios (margen del 8 % con 1.500 € los 5 días), Semana Santa el 15/01 o el 15/02, el Deportivo, los pagos y el médico.", "01-clients/propuestas/gonzalo-2027-revision-presentacion-enrique.md", 3, "Joel", "alta")
     add(D(2026, 11, 23), "Ahora", 42, "Programa 12 días", "Mandar a Enrique y a Naiara la entrevista final de Adrián (martes 24/11)", "Copiar el bloque del documento y mandarlo por WhatsApp. Antes de empezar, que Enrique pida permiso al Diocesano de Ávila para nombrarlo. Incluye 2 o 3 respuestas en inglés para las familias de EEUU.", "04-marketing/caso-pr-entrevista-final-v2.md", 3, "Joel", "alta")
+    # --- 28/11/2026: lead del International Program y llamada con Gonzalo
+    add(D(2026, 11, 28), "Ahora", 30, "International Program", "Jay (padre, Florida, hijo de 15 años): OK a la respuesta del formulario de realsociedadirp.com", "Texto listo. El International Program es para 16 a 23 años y desde la 2027/28, así que marzo a junio de 2027 no encaja; se le ofrece una llamada y se le piden datos. Sale en cuanto des el OK.", "01-clients/leads/international-program-jay-2026-11.md", 2, "Joel", "alta")
+    add(D(2026, 11, 28), "Ahora", 31, "Socios", "Contarme cómo fue la llamada con Gonzalo del 24/11", "Qué eligió, cuántos, qué meses, el modelo A o B y qué le preocupa. Sin eso no sale la propuesta.", "01-clients/propuestas/gonzalo-llamada-2026-11-24.md", 5, "Joel", "alta")
     C.sort(key=lambda x: (x["date"], x["sk"]))
     return C
 

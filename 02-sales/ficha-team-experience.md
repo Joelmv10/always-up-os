@@ -15,7 +15,7 @@ Qué incluye:
 🏨 Alojamiento, comidas y logística completa
 🎓 (Coach Experience) Formación metodológica + networking con entrenadores
 
-Un club de Irlanda con el que trabajamos desde 2024 ganó su primera liga en
+Un club de Irlanda con el que trabajamos desde 2024 logró su primer ascenso a la Major division en
 la historia del club hace unos meses, y lo atribuyeron en parte a la
 experiencia con el Atlético de Madrid — no es solo un viaje, es un cambio
 real de mentalidad para los jugadores.

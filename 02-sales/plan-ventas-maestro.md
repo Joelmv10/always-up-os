@@ -101,7 +101,7 @@ Sporting de Gijón.
 I saw [specific reason — torneo/gira/resultado reciente] and thought this
 could be a great fit for [Club].
 
-One of our longtime partner clubs credited their first-ever league title
+One of our longtime partner clubs credited their first ever promotion to the Major division
 partly to their Atlético de Madrid experience with us — and with Spain now
 World Cup Champions, interest in trips like this is only growing.
 

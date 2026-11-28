@@ -43,7 +43,7 @@ Sale de la ficha A2 del catálogo (`00-company/catalogo-productos-2027.md`).
 
 ## 5. Guion de llamada (15 minutos, Joel)
 1. **Ellos (5 min):** ¿cuántos equipos y edades van en 2027? ¿Cuándo llegáis a San Sebastián y qué hacéis esos días? ¿Viajan las familias? ¿Quién decide y cuándo cobráis a las familias?
-2. **Nosotros (5 min):** los días antes del torneo, entrenando en Zubieta con técnicos de la Real, lo que no ofrece ninguna agencia de la Donosti. Greystones (Irlanda) lleva varios años con nosotros y ganó su primera liga. Lo organizamos todo y un coordinador nuestro está con ellos.
+2. **Nosotros (5 min):** los días antes del torneo, entrenando en Zubieta con técnicos de la Real, lo que no ofrece ninguna agencia de la Donosti. Greystones (Irlanda) lleva varios años con nosotros y logró su primer ascenso a la Major division. Lo organizamos todo y un coordinador nuestro está con ellos.
 3. **Cierre (5 min):** "Si te mando el plan con el precio por equipo esta semana, ¿lo podéis ver antes de cobrar a las familias?" Fecha concreta para la siguiente conversación.
 - **No decir:** "agencia", ni prometer que la Real "ojea" o ficha a nadie, ni negociar precio en la llamada: "te lo confirmo por escrito con el plan".
 

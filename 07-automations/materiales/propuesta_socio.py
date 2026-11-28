@@ -193,7 +193,7 @@ def build():
         para(c, desc, st("cd", fontSize=11, leading=15, textColor=GREY), (x+0.3)*S, H-(1.9+1.5+0.95)*S, (cw-0.6)*S)
     s.box(0.75, 5.5, 11.75, 1.55, NAVY); c.setFillColor(WINE); c.setFont("Times-Bold", 64); c.drawString(1.0*S, H-6.45*S, "“")
     para(c, "Sin duda, nuestra experiencia en el Atlético de Madrid nos ayudó a ganar la liga… les da a los jugadores la confianza de sentirse especiales.", M.ParagraphStyle("pq", fontName="GeorgiaI", fontSize=15, leading=21, textColor=WHITE), 1.85*S, H-5.78*S, 10.2*S)
-    c.setFillColor(colors.HexColor("#E8C9A7")); c.setFont("Helvetica-Bold", 9.5); c.drawString(1.85*S, H-6.78*S, "CLUB PARTNER EN IRLANDA · PRIMERA LIGA DE SU HISTORIA, TRAS TRES AÑOS CON ALWAYS UP")
+    c.setFillColor(colors.HexColor("#E8C9A7")); c.setFont("Helvetica-Bold", 9.5); c.drawString(1.85*S, H-6.78*S, "SPORTING GREYSTONES (IRLANDA) · PRIMER ASCENSO A LA MAJOR DIVISION, TRAS TRES AÑOS CON ALWAYS UP")
     s.done()
 
     # 7 forma de trabajar --------------------------------------------------

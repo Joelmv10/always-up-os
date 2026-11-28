@@ -46,7 +46,7 @@ Esperar ~2-3 semanas antes de un primer follow-up. Mensaje corto, sin repetir el
 
 ## Prueba social disponible
 
-- **Greystones (club irlandés):** cliente recurrente desde 2024, 5 Team Experience + 1 Coach Experience. Ganaron su primera liga en la historia del club en 2026, tras 3 años trabajando con Always Up — lo atribuyen en parte a la experiencia con el Atlético. **Usar este caso siempre que se pueda** — es la prueba social más fuerte que existe.
+- **Greystones (club irlandés):** cliente recurrente desde 2024, 5 Team Experience + 1 Coach Experience. Ganaron su primer ascenso a la Major division en la historia del club en 2026, tras 3 años trabajando con Always Up — lo atribuyen en parte a la experiencia con el Atlético. **Usar este caso siempre que se pueda** — es la prueba social más fuerte que existe.
 - Encuestas de satisfacción post-experiencia (ya se envían, no explotadas en marketing todavía).
 
 ## Enfoque de prospección (aprendido, no repetir errores)

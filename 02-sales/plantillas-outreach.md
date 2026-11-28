@@ -20,8 +20,8 @@ I came across [Club Name] and thought this could be a good fit given [specific
 reason — e.g. "your team's participation in the Costa Daurada Cup" / "your
 club's track record of European trips"].
 
-One of our long-term partner clubs from Ireland recently won their first
-league title in the club's history, and credited part of that to the training
+One of our long-term partner clubs from Ireland recently won promotion to the
+Major division for the first time in the club's history, and credited part of that to the training
 environment and mentality they experienced during their time with us in Spain.
 And with Spain now World Cup Champions, there's never been a better time for
 international teams to train and compete on Spanish soil.

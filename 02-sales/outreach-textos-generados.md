@@ -15,7 +15,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Holbeach was down for the Costa Daurada Cup this year, and your Football & Education Academy made me think a week like this could suit your older squads.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call next week? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -38,7 +38,7 @@ I'm Joel, I run Always Up. My first email bounced from your youth committee addr
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides and accommodation and meals all sorted.
 
-I saw Søreide was down for the Costa Daurada Cup this summer, so Spain may already be on your radar. One of our partner clubs in Ireland won their first ever league title after a few years with us.
+I saw Søreide was down for the Costa Daurada Cup this summer, so Spain may already be on your radar. Sporting Greystones in Ireland won promotion to the Major division for the first time after a few years with us.
 
 Would you be up for a quick call next week? Or I can send a short overview first if that's easier.
 
@@ -61,7 +61,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw ÍA Akranes was down for the Costa Daurada Cup this year. Could you point me to the person who looks after trips abroad for your youth teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -84,7 +84,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Maidstone United was down for the Costa Daurada Cup this summer and thought your Girls Development Centre could be a great fit. Could you point me to the right person to talk to about trips for the girls teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -128,7 +128,7 @@ I'm Joel, I run Always Up. I saw Ballymun United on the list for the Halloween C
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?
 
@@ -172,7 +172,7 @@ I'm Joel, I run Always Up. I wrote recently to Callum Lawe, but I understand he 
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-I saw Holbeach was down for the Costa Daurada Cup this year, and a week like this could suit your older squads. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Holbeach was down for the Costa Daurada Cup this year, and a week like this could suit your older squads. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -195,7 +195,7 @@ I'm Joel, I run Always Up. I read about your under 14s winning the Spirit of Foo
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted and inscription to tournaments. If the club is thinking about another trip, it could be a different kind of week for the players.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? Or I can send a short overview if that's easier.
 
@@ -218,7 +218,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Virtu Academy was down for the Costa Daurada Cup this year. Could you point me to the person who organises trips abroad for your teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 Thanks a lot,
 Joel Martinez
@@ -239,7 +239,7 @@ I'm Joel, I run Always Up. I saw St Kevin's on the list for the Halloween Cup in
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -262,7 +262,7 @@ I'm Joel, I run Always Up. I saw Bollington United on the list for the Halloween
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -283,7 +283,7 @@ Hi Phil,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Cedar Stars Academy is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Cedar Stars Academy is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -308,7 +308,7 @@ I'm Joel, I run Always Up. I saw your CRYSC International tours to Spain, and ho
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. If you're planning your next tours, I'd be glad to show you what we could add, whether a full week or a few days inside a trip.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call?
 
@@ -356,7 +356,7 @@ I'm Joel, I run Always Up. I read about your under 14 girls going to the Barcelo
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?
 
@@ -379,7 +379,7 @@ Hi Iain,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-I saw Seacoast United was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Seacoast United was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -427,7 +427,7 @@ I'm Joel, I run Always Up, and I'm based here in New York. I saw NYSC's trip to 
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 We're close enough for a coffee or a quick call if you're open to it, or I can send a short overview first.
 
@@ -450,7 +450,7 @@ Hi Jerry,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Ballistic United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Ballistic United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -473,7 +473,7 @@ Hi Derek,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Bethesda SC is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Bethesda SC is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -498,7 +498,7 @@ I'm Joel, I run Always Up. I wrote to the club address earlier this month and th
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?
 
@@ -519,7 +519,7 @@ Hi Reece,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Cincinnati United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Cincinnati United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -569,7 +569,7 @@ I'm Joel, I run Always Up, and I'm based here in New York too. I saw Downtown Un
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -592,7 +592,7 @@ Hi Matt,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw IFA New England is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw IFA New England is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -642,7 +642,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw United PDX was down for the Donosti Cup in San Sebastián this summer, and understand Ryan Youngblood leads the program. Could you point me to them, or to whoever organises trips abroad for your older teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -690,7 +690,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw FC Delco is part of MLS NEXT, and understand Jeff Zaun leads the program. Could you point me to them, or to whoever organises trips abroad for your older teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -713,7 +713,7 @@ Hi Matt,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Lou Fusz Athletic is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Lou Fusz Athletic is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -782,7 +782,7 @@ Hi Steve,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw St. Louis Scott Gallagher is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw St. Louis Scott Gallagher is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -805,7 +805,7 @@ Hi Federico,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-I saw ALBION Santa Monica was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw ALBION Santa Monica was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -828,7 +828,7 @@ Hi Brady,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Ballistic United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Ballistic United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -851,7 +851,7 @@ Hi Dan,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-I saw Capital Valley was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Capital Valley was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -876,7 +876,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Chicago FC United is part of MLS NEXT, and understand Jeff DeGroot leads the program. Could you point me to them, or to whoever organises trips abroad for your older teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -901,7 +901,7 @@ I'm Joel, I run Always Up, and I'm based here in New York too. I wrote to the cl
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Are you the right person to talk to about trips abroad, or is there someone else at the club I should speak to?
 
@@ -924,7 +924,7 @@ Hi Fernando,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Tampa Bay United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Tampa Bay United is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -970,7 +970,7 @@ Hi Thiago,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-I saw Fort Lauderdale United was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Fort Lauderdale United was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -993,7 +993,7 @@ Hi Mo,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted.
 
-I saw Michigan Jaguars is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Michigan Jaguars is part of MLS NEXT, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -1018,7 +1018,7 @@ I'm Joel, I run Always Up. We take youth teams to Spain for a week of training a
 
 I saw Sockers FC Chicago is part of MLS NEXT, and understand Oleg Vatchev leads the program. Could you point me to them, or to whoever organises trips abroad for your older teams?
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, so I'd be glad to share how it went for them.
+Sporting Greystones in Ireland have travelled with us since 2024 and won promotion to the Major division for the first time, so I'd be glad to share how it went for them.
 
 We also run coach trips, and I can send our presentation or jump on a quick video call, no commitment.
 
@@ -1041,7 +1041,7 @@ Hi Mani,
 
 I'm Joel, I run Always Up. We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-I saw Walnut Creek Surf was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+I saw Walnut Creek Surf was down for the Donosti Cup in San Sebastián this summer, and thought a week in Spain could be a great fit for your older age groups. Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 Would you be up for a quick call? If you'd rather see the details first, I'm happy to send a short overview.
 
@@ -1275,7 +1275,7 @@ I'm Joel, I run Always Up, and I'm based here in New York. I saw FC Copa took it
 
 We take youth teams to Spain for a week of training at Atlético de Madrid and Real Sociedad facilities, with matches against local academy sides, a stadium tour, and accommodation and meals all sorted. We can also add a tournament, like MadCup in Madrid or the Donosti Cup.
 
-One of our partner clubs in Ireland won their first ever league title after a few years of coming out with us, and their coaches said the trip helped.
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
 
 We're close enough for a coffee or a quick call if you're open to it, or I can send a short overview first.
 

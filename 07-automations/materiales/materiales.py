@@ -267,8 +267,8 @@ def build_team():
                         (f"{NW}/au_p13_4.png", "PRESS ROOM · ATLÉTICO", (0.5, 0.55)), (f"{NW}/au_p13_0.png", "WOMEN’S TEAM · ZUBIETA", (0.5, 0.55))], y, 74, "REAL EXPERIENCES"); y -= 8
     y = f_photo_row(c, [(f"{IM}/tebro_p12_2.png", "SPORTS CITY · ATLÉTICO", (0.5, 0.5)), (f"{IM}/qs_p05_0.png", "ZUBIETA · REAL SOCIEDAD", (0.5, 0.5)),
                         (f"{NW}/au_p03_7.png", "MAREO · REAL SPORTING", (0.5, 0.5)), (f"{NW}/spor__DSC4194.png", "CLUB RESIDENCE · MAREO", (0.5, 0.5))], y, 70, "WHERE YOU TRAIN AND STAY"); y -= 10
-    f_quote(c, y, 66, "No doubt our Atlético de Madrid Experience helped us win our league title... it gives players the belief they are special.",
-            "Long-term partner club, Ireland — after three years training with Always Up"); y -= 76
+    f_quote(c, y, 66, "In 2026 we gained promotion to the Major division for the first time ever, and there's no doubt the Atlético experience played its part.",
+            "Sporting Greystones FC, Ireland, after three years training with Always Up"); y -= 76
     f_steps(c, y, STEPS); y -= 66
     f_cta(c, y, 50, "Ready to plan your trip?", f"Book a 20-minute planning call: {CAL}  ·  or reply to this email.")
     f_footer(c); c.showPage(); c.save(); return out
@@ -538,7 +538,7 @@ def build_deck(public):
     chrome("Results"); title("International teams and players have already trusted us")
     para(c, "Experiences in elite environments  ·  Players from multiple countries  ·  Ongoing collaborations with clubs and coaches", sty("cl", fontSize=11.5, leading=16, textColor=GREY), DM, DH-128, DW-2*DM)
     qw = (DW-2*DM-32)/3
-    for i, (q, s_) in enumerate([("No doubt our Atlético de Madrid Experience helped us win our league title… it gives players the belief they are special.", "Long-term partner club, Ireland — after three years with Always Up"),
+    for i, (q, s_) in enumerate([("In 2026 we gained promotion to the Major division for the first time ever, and there's no doubt the Atlético experience played its part.", "Sporting Greystones FC, Ireland, after three years with Always Up"),
                                  ("Watching these teams train was a dream for our coaches.", "International club coach"), ("Everything perfectly organised, we will definitely come back.", "International club")]):
         x = DM+i*(qw+16); c.setFillColor(NAVY if i == 0 else LIGHT); c.roundRect(x, 190, qw, 200, 8, stroke=0, fill=1); c.setFillColor(RED); c.setFont("Times-Bold", 60); c.drawString(x+16, 354, "“")
         para(c, q, sty("qq", fontName="Helvetica-Oblique", fontSize=13, leading=18.5, textColor=(colors.white if i == 0 else INK)), x+20, 342, qw-40)
@@ -812,7 +812,7 @@ TEAM_DEFAULT = {
         ["Everything sorted:", "residence, meals, transfers, insurance and a coordinator 24 hours a day. You only book flights."],
         ["Built for youth teams:", "we have been running these weeks since 2024, with a group programme and daily updates for families."],
     ],
-    "quote": ["No doubt our Atlético de Madrid Experience helped us win our league title... it gives players the belief they are special.",
+    "quote": ["In 2026 we gained promotion to the Major division for the first time ever, and there's no doubt the Atlético experience played its part.",
               "Coach at Greystones (Ireland), after three years training with Always Up"],
     "proposal_h2": "Our proposal for 2027",
     "cards": [
@@ -885,8 +885,8 @@ def build_greystones():
         "intro_h2": "Three years together",
         "intro": [["2024:", "your coaches' Coach Experience and the club's first Team Experience at Atlético de Madrid."],
                   ["2025:", "four teams, two at Easter and two in June."],
-                  ["2026:", "the league title, and a coach who said the trip played its part."]],
-        "quote": ["No doubt our Atlético de Madrid Experience helped us win our league title... it gives players the belief they are special.",
+                  ["2026:", "first promotion to the Major division, and a coach who said the trip played its part."]],
+        "quote": ["In 2026 we gained promotion to the Major division for the first time ever, and there's no doubt the Atlético experience played its part.",
                   "Greystones coach, after three years training with Always Up"],
         "prices": {"P5": GREY_P5, "P7": GREY_P7, "STAFF": GREY_STAFF, "MW": GREY_MW, "SW": GREY_SW},
         "dates": [["Easter 2027", "(Easter Sunday is 28 March): please confirm by 15 January 2027 so we can secure the residence."],

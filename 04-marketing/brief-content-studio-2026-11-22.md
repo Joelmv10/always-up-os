@@ -81,7 +81,7 @@ Las fechas que mandan:
   - un día tipo de la semana, hora a hora;
   - qué hace un club cuando vuelve: entrenadores con ideas nuevas y jugadores con otra mentalidad;
   - las preguntas de un director antes de viajar (seguridad, quién acompaña, qué incluye).
-- **Greystones:** desde el 23/11, Patrick permite usar el nombre del club. La cita del testimonio y el escudo todavía no: hasta que lo confirme, solo el nombre y los hechos (viajan con nosotros desde 2024 y ganaron su primera liga).
+- **Sporting Greystones:** se puede nombrar y el testimonio de Patrick Woods (Director of Football) está aprobado; texto final en `01-clients/propuestas/greystones-2027.md`. **El dato correcto es el primer ascenso a la Major division de su historia (2026), no "su primera liga".** El escudo, todavía no.
 - **Imágenes:** fotos de menores de viajes anteriores solo con consentimiento confirmado. Si no, instalaciones, staff y planos sin caras.
 - **Meta:** que 3 directores contesten o pidan una llamada citando una publicación.
 

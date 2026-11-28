@@ -22,7 +22,7 @@
 |---|---|---|
 | 0 | Primer correo con el ángulo de su fecha (Semana Santa o verano) | Nada adjunto |
 | 4 | Follow-up corto | La ficha de Team Experience en PDF |
-| 10 | Follow-up con prueba | La frase de Greystones (ganaron su primera liga tras la semana con el Atlético) |
+| 10 | Follow-up con prueba | La frase de Greystones (lograron su primer ascenso a la Major division tras la semana con el Atlético) |
 | 20 | Cierre amable | "¿Lo dejo para 2028?" |
 
 ## Textos (para el OK de Joel)
@@ -63,7 +63,7 @@ joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
 
 **Día 10, follow-up con prueba (todos):**
 ```
-Hi [name], one more thing that might help: Greystones in Ireland have travelled with us for three years, and their coaches say the week at Atlético played a part in winning their first league title. Happy to put you in touch with them if useful.
+Hi [name], one more thing that might help: Greystones in Ireland have travelled with us for three years, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division. Happy to put you in touch with them if useful.
 ```
 > 23/11: Patrick ya permite **usar el nombre de Greystones**. Lo que falta es que acepte **ser contacto de referencia** ("Happy to put you in touch"): hasta entonces, el follow-up del día 10 va sin esa última frase.
 
