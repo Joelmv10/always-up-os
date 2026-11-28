@@ -141,7 +141,7 @@ def buscar_original(para, asunto):
             pass
 
 
-def construir(para, asunto, cuerpo, responde_a=None, referencias=""):
+def construir(para, asunto, cuerpo, responde_a=None, referencias="", adjuntos=None):
     msg = EmailMessage(policy=email.policy.SMTP)
     msg["From"] = REMITENTE
     msg["To"] = para
@@ -153,11 +153,17 @@ def construir(para, asunto, cuerpo, responde_a=None, referencias=""):
         msg["References"] = (referencias + " " + responde_a).strip()
     texto = cuerpo.replace("\r\n", "\n").strip("\n") + "\n"
     msg.set_content(texto, subtype="plain", charset="utf-8", cte="quoted-printable")
+    # 28/11/2026: adjuntos en PDF (p. ej. la ficha de Team Experience). Antes, comprobar el PDF con optimizar_pdf.py --comprobar.
+    import os as _os
+    for ruta in adjuntos or []:
+        with open(ruta, "rb") as f:
+            msg.add_attachment(f.read(), maintype="application", subtype="pdf", filename=_os.path.basename(ruta))
     return msg
 
 
 def enviar(msg, con_copia_oculta=True):
-    problemas = comprobar_texto(msg.get_content())
+    cuerpo_txt = msg.get_body(("plain",)).get_content() if msg.is_multipart() else msg.get_content()
+    problemas = comprobar_texto(cuerpo_txt)
     if problemas:
         raise ErrorCorreo("No se envía, el texto no está limpio: " + "; ".join(problemas))
     destinos = [msg["To"]] + ([CCO] if con_copia_oculta else [])
@@ -191,12 +197,18 @@ def enviar(msg, con_copia_oculta=True):
     if rechazados:
         raise ErrorCorreo("El servidor rechazó: %s" % rechazados)
     # Copia en Enviados para que Mail, registro y follow-ups la vean como siempre.
-    copia = EmailMessage(policy=email.policy.SMTP)
-    for k, v in msg.items():
-        copia[k] = v
-    if con_copia_oculta:
-        copia["Bcc"] = CCO
-    copia.set_content(msg.get_content(), subtype="plain", charset="utf-8", cte="quoted-printable")
+    if msg.is_multipart():
+        import copy as _copy
+        copia = _copy.deepcopy(msg)
+        if con_copia_oculta:
+            copia["Bcc"] = CCO
+    else:
+        copia = EmailMessage(policy=email.policy.SMTP)
+        for k, v in msg.items():
+            copia[k] = v
+        if con_copia_oculta:
+            copia["Bcc"] = CCO
+        copia.set_content(msg.get_content(), subtype="plain", charset="utf-8", cte="quoted-printable")
     m = _imap()
     try:
         carpeta = _carpeta_enviados(m)
@@ -209,16 +221,16 @@ def enviar(msg, con_copia_oculta=True):
     return msg["Message-ID"]
 
 
-def nuevo(para, asunto, cuerpo):
-    return enviar(construir(para, asunto, cuerpo))
+def nuevo(para, asunto, cuerpo, adjuntos=None):
+    return enviar(construir(para, asunto, cuerpo, adjuntos=adjuntos))
 
 
-def responder(para, asunto_original, cuerpo):
+def responder(para, asunto_original, cuerpo, adjuntos=None):
     mid, refs = buscar_original(para, asunto_original)
     if not mid:
         raise ErrorCorreo("sin original")
     asunto = asunto_original if asunto_original.lower().startswith("re:") else "Re: " + asunto_original
-    return enviar(construir(para, asunto, cuerpo, responde_a=mid, referencias=refs))
+    return enviar(construir(para, asunto, cuerpo, responde_a=mid, referencias=refs, adjuntos=adjuntos))
 
 
 def _leer_enviado(message_id):

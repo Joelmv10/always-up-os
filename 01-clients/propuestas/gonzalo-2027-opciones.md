@@ -121,3 +121,9 @@
 - No nombrar a University Soccer.
 
 Guion largo y objeciones: `02-sales/guion-llamada-socio-argentina.md`.
+
+## Resultado de la llamada del 24/11/2026 (Joel, 28/11)
+- **Team Experience:** su 2027 ya está cerrado, pero la ve como opción para **2028**.
+- **Coach Experience:** le parece buena idea. Nunca ha hecho algo así y lo va a valorar con sus socios.
+- No eligió nada más por ahora.
+- **Siguiente paso (decisión de Joel):** cuando todos los productos tengan paquetes y precios cerrados (fichas del 7/12 y plan maestro, versión 2, del 4/12), se le manda todo de nuevo: Team Experience 2028 y una propuesta concreta de Coach Experience para un grupo suyo. Fecha prevista: **10/12**.

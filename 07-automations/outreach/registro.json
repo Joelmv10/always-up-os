@@ -1166,6 +1166,18 @@
       "task": "Actualizar el CRM con lo que ha pasado esta semana",
       "estado": "Hecho",
       "nota": "28/11: registro.json al día (correos atrasados reprogramados desde el 30/11, LinkedIn) y Excel regenerado."
+    },
+    {
+      "date": "2026-11-28",
+      "task": "Jay (padre, Florida",
+      "estado": "Hecho",
+      "nota": "Respuesta enviada el 28/11"
+    },
+    {
+      "date": "2026-11-28",
+      "task": "Contarme cómo fue la llamada con Gonzalo",
+      "estado": "Hecho",
+      "nota": "Team 2028; Coach Experience a valorar con sus socios; reenviar paquetes el 10/12"
     }
   ],
   "textos": [
@@ -1533,6 +1545,18 @@
       "to": "Tim Bradbury",
       "date": "2026-11-28",
       "nota": "28/11: mensaje de LinkedIn enviado por Claude con el enfoque de Joel (desarrollo de entrenadores, filosofía y metodología del Atlético). Comprobado en Mensajes"
+    },
+    {
+      "club": "Wisconsin International Soccer",
+      "to": "wisinternationalsoccer@gmail.com",
+      "date": "2026-11-28",
+      "nota": "28/11: segundo correo en el hilo con la ficha de Team Experience adjunta (la habían pedido); plan a medida con la Donosti y Zubieta"
+    },
+    {
+      "club": "International Program (realsociedadirp.com)",
+      "to": "Jay (padre, Florida)",
+      "date": "2026-11-28",
+      "nota": "28/11: respuesta enviada con el OK de Joel; se le piden datos del jugador y una llamada"
     }
   ],
   "clubes": [

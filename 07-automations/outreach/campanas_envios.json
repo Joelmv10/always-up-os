@@ -1,23 +1,92 @@
 {
   "_nota": "Envíos de campaña fuera del generador del Excel (textos aprobados por Joel). Los envía envio_campana.py el día indicado, con correo_smtp.py. Campaña 'programa-12-dias': texto A1 de 02-sales/campanas-2027/programa-12-dias.md, aprobado por Joel el 20/11/2026.",
   "envios": [
-    {"fecha": "2026-11-23", "campana": "programa-12-dias", "para": "aragonpl@herkimer.edu", "nombre": "Pepe Aragon", "org": "Herkimer College (NJCAA)", "jugadores": "sophomores",
-     "fuente": "https://herkimer.prestosports.com/sports/msoc/coaches/Pepe_Aragon"},
-    {"fecha": "2026-11-23", "campana": "programa-12-dias", "para": "dalcew@mccc.edu", "nombre": "Widmarc Dalce", "org": "Mercer County Community College (NJCAA)", "jugadores": "sophomores",
-     "fuente": "https://www.mccc.edu/athletics_men_soccer.shtml"},
-    {"fecha": "2026-11-23", "campana": "programa-12-dias", "para": "draso@georgian.edu", "nombre": "Dino Raso", "org": "Georgian Court University (NCAA D2)", "jugadores": "seniors",
-     "fuente": "https://gculions.com/sports/mens-soccer/coaches"},
-    {"fecha": "2026-12-01", "_nota": "28/11: no salió el 24/11 (Mac apagado); pasa al 1/12", "campana": "programa-12-dias", "para": "Daniel.Fisher@ncc.edu", "nombre": "Dan Fisher", "org": "Nassau Community College (NJCAA)", "jugadores": "sophomores",
-     "fuente": "https://nassaulions.com/news/2025/7/31/mens-soccer-schedule-2025.aspx"},
-    {"fecha": "2026-12-01", "_nota": "28/11: no salió el 24/11; pasa al 1/12", "campana": "programa-12-dias", "para": "jsanchez1@bergen.edu", "nombre": "Jonathan Sanchez", "org": "Bergen Community College (NJCAA)", "jugadores": "sophomores",
-     "fuente": "https://bergencc.prestosports.com/information/directory/index"},
-    {"fecha": "2026-12-01", "_nota": "28/11: no salió el 24/11; pasa al 1/12", "campana": "programa-12-dias", "para": "ddimaggio@mvcc.edu", "nombre": "Dominic DiMaggio", "org": "Mohawk Valley Community College (NJCAA)", "jugadores": "sophomores",
-     "fuente": "https://mohawkvalley.prestosports.com/sports/msoc/coaches/Dominic_DiMaggio"},
-    {"fecha": "PENDIENTE-OK", "_nota": "28/11: en pausa hasta el 'OK campaña' de Joel (pedido el 24/11). Con el OK, fecha 2026-12-02", "campana": "programa-12-dias", "para": "mcorrea@caldwell.edu", "nombre": "Max Correa", "org": "Caldwell University (NCAA D2)", "jugadores": "seniors",
-     "fuente": "https://caldwellathletics.com/sports/mens-soccer/coaches"},
-    {"fecha": "PENDIENTE-OK", "_nota": "28/11: en pausa hasta el 'OK campaña' de Joel", "campana": "programa-12-dias", "para": "jfitzgerald1@molloy.edu", "nombre": "John Fitzgerald", "org": "Molloy University (NCAA D2)", "jugadores": "seniors",
-     "fuente": "https://molloylions.com/sports/mens-soccer/coaches"},
-    {"fecha": "PENDIENTE-OK", "_nota": "28/11: en pausa hasta el 'OK campaña' de Joel", "campana": "programa-12-dias", "para": "mdibernardo@monroeu.edu", "nombre": "Marcus DiBernardo", "org": "Monroe University (NJCAA)", "jugadores": "sophomores",
-     "fuente": "https://www.monroeumustangs.com/sports/mens-soccer/coaches"}
+    {
+      "fecha": "2026-11-23",
+      "campana": "programa-12-dias",
+      "para": "aragonpl@herkimer.edu",
+      "nombre": "Pepe Aragon",
+      "org": "Herkimer College (NJCAA)",
+      "jugadores": "sophomores",
+      "fuente": "https://herkimer.prestosports.com/sports/msoc/coaches/Pepe_Aragon"
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "programa-12-dias",
+      "para": "dalcew@mccc.edu",
+      "nombre": "Widmarc Dalce",
+      "org": "Mercer County Community College (NJCAA)",
+      "jugadores": "sophomores",
+      "fuente": "https://www.mccc.edu/athletics_men_soccer.shtml"
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "programa-12-dias",
+      "para": "draso@georgian.edu",
+      "nombre": "Dino Raso",
+      "org": "Georgian Court University (NCAA D2)",
+      "jugadores": "seniors",
+      "fuente": "https://gculions.com/sports/mens-soccer/coaches"
+    },
+    {
+      "fecha": "2026-12-01",
+      "_nota": "28/11: no salió el 24/11 (Mac apagado); pasa al 1/12",
+      "campana": "programa-12-dias",
+      "para": "Daniel.Fisher@ncc.edu",
+      "nombre": "Dan Fisher",
+      "org": "Nassau Community College (NJCAA)",
+      "jugadores": "sophomores",
+      "fuente": "https://nassaulions.com/news/2025/7/31/mens-soccer-schedule-2025.aspx"
+    },
+    {
+      "fecha": "2026-12-01",
+      "_nota": "28/11: no salió el 24/11; pasa al 1/12",
+      "campana": "programa-12-dias",
+      "para": "jsanchez1@bergen.edu",
+      "nombre": "Jonathan Sanchez",
+      "org": "Bergen Community College (NJCAA)",
+      "jugadores": "sophomores",
+      "fuente": "https://bergencc.prestosports.com/information/directory/index"
+    },
+    {
+      "fecha": "2026-12-01",
+      "_nota": "28/11: no salió el 24/11; pasa al 1/12",
+      "campana": "programa-12-dias",
+      "para": "ddimaggio@mvcc.edu",
+      "nombre": "Dominic DiMaggio",
+      "org": "Mohawk Valley Community College (NJCAA)",
+      "jugadores": "sophomores",
+      "fuente": "https://mohawkvalley.prestosports.com/sports/msoc/coaches/Dominic_DiMaggio"
+    },
+    {
+      "fecha": "2026-12-02",
+      "_nota": "28/11: en pausa hasta el 'OK campaña' de Joel (pedido el 24/11). Con el OK, fecha 2026-12-02",
+      "campana": "programa-12-dias",
+      "para": "mcorrea@caldwell.edu",
+      "nombre": "Max Correa",
+      "org": "Caldwell University (NCAA D2)",
+      "jugadores": "seniors",
+      "fuente": "https://caldwellathletics.com/sports/mens-soccer/coaches"
+    },
+    {
+      "fecha": "2026-12-02",
+      "_nota": "28/11: en pausa hasta el 'OK campaña' de Joel",
+      "campana": "programa-12-dias",
+      "para": "jfitzgerald1@molloy.edu",
+      "nombre": "John Fitzgerald",
+      "org": "Molloy University (NCAA D2)",
+      "jugadores": "seniors",
+      "fuente": "https://molloylions.com/sports/mens-soccer/coaches"
+    },
+    {
+      "fecha": "2026-12-02",
+      "_nota": "28/11: en pausa hasta el 'OK campaña' de Joel",
+      "campana": "programa-12-dias",
+      "para": "mdibernardo@monroeu.edu",
+      "nombre": "Marcus DiBernardo",
+      "org": "Monroe University (NJCAA)",
+      "jugadores": "sophomores",
+      "fuente": "https://www.monroeumustangs.com/sports/mens-soccer/coaches"
+    }
   ]
 }

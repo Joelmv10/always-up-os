@@ -1332,6 +1332,10 @@ def build_calendar(sends):
     # --- 28/11/2026: lead del International Program y llamada con Gonzalo
     add(D(2026, 11, 28), "Ahora", 30, "International Program", "Jay (padre, Florida, hijo de 15 años): OK a la respuesta del formulario de realsociedadirp.com", "Texto listo. El International Program es para 16 a 23 años y desde la 2027/28, así que marzo a junio de 2027 no encaja; se le ofrece una llamada y se le piden datos. Sale en cuanto des el OK.", "01-clients/leads/international-program-jay-2026-11.md", 2, "Joel", "alta")
     add(D(2026, 11, 28), "Ahora", 31, "Socios", "Contarme cómo fue la llamada con Gonzalo del 24/11", "Qué eligió, cuántos, qué meses, el modelo A o B y qué le preocupa. Sin eso no sale la propuesta.", "01-clients/propuestas/gonzalo-llamada-2026-11-24.md", 5, "Joel", "alta")
+    for x in C:
+        if x["task"].startswith(("Jay (padre, Florida", "Contarme cómo fue la llamada con Gonzalo")) and x["date"] == D(2026, 11, 28):
+            x["resp"] = "Joel"
+    add(D(2026, 12, 10), "Libre", 470, "Socios", "Gonzalo: mandarle de nuevo los paquetes cerrados de 2027 y 2028", "En la llamada del 24/11 vio la Team Experience para 2028 y la Coach Experience como buena idea para valorar con sus socios. Con las fichas y los precios cerrados (7/12), un correo corto y una propuesta concreta de un grupo de entrenadores.", "01-clients/propuestas/gonzalo-2027-opciones.md", 0, "Turno", "media")
     C.sort(key=lambda x: (x["date"], x["sk"]))
     return C
 
