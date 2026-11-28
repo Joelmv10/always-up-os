@@ -590,6 +590,27 @@ UNIVERSIDADES = [
          "I saw the team's tour of Italy and Germany last March, with games against Como and Dortmund academy sides. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
          "Gira de 10 días por Italia y Alemania del 14 al 23/3/2025: Como sub 19, Vismara (AC Milan) y cantera del Dortmund (gocrimson.com, 24/3/2025). Correo: buzón del programa, publicado en su página de entrenadores.",
          "gocrimson.com/sports/mens-soccer/coaches / gocrimson.com/news/2025/3/24/mens-soccer-mens-soccer-completes-comprehensive-foreign-tour-of-italy-germany.aspx", D(2026, 12, 7)),
+    # Tanda 5 (28/11/2026, turno automático): correos comprobados en la página de entrenadores de 2026 de cada universidad. Email 1 desde el 11/12.
+    _uni("msuwsoc", "Montclair State University (Women's Soccer)", "Montclair State", "naughterp@montclair.edu", "Naughter", "Patrick Naughter (Head Coach, Women's Soccer)", "Nueva Jersey", "NCAA D3",
+         "I saw the team won the NJAC title in 2025, on penalties against Rowan, unbeaten through 19 games, and went on to the NCAA tournament. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "Campeonas de la NJAC el 7/11/2025 (1-1 y penaltis contra Rowan), 13-0-6 y 19 partidos sin perder; cayeron 2-0 con Colby en la primera ronda de la NCAA (montclairathletics.com). Sin gira al extranjero localizada. D3.",
+         "montclairathletics.com/sports/womens-soccer/coaches / montclairathletics.com/news/2025/11/8/womens-soccer-wins-njac-championship-defeats-rowan-in-penalty-shootout.aspx", D(2026, 12, 11)),
+    _uni("tcnjwsoc", "The College of New Jersey (Women's Soccer)", "TCNJ", "blankd@tcnj.edu", "Blank", "Danny Blank (Head Coach, Women's Soccer)", "Nueva Jersey", "NCAA D3",
+         "Congratulations on the NJAC title in November, the third in four seasons, against top-seeded Rowan on penalties. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "Campeonas de la NJAC el 7/11/2026: 0-0 y penaltis contra Rowan, primera del torneo e invicta en liga; tercer título en cuatro temporadas, 14-1-3 y plaza en la NCAA (tcnjathletics.com). El artículo no nombra al entrenador. D3.",
+         "tcnjathletics.com/sports/womens-soccer/coaches / tcnjathletics.com/news/2026/11/7/champs-again-womens-soccer-tops-rowan-in-penalties-for-third-njac-championship-in-four-years.aspx", D(2026, 12, 11)),
+    _uni("stetwsoc", "Stetson University (Women's Soccer)", "Stetson", "jsouza1@stetson.edu", "Souza", "Jamie Souza (Head Coach, Women's Soccer)", "Florida", "NCAA D1",
+         "I saw the program went to France and Spain to train and compete in May 2017. With the NCAA now allowing Division I programs a foreign tour every year, a trip back to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira por Francia y España del 16 al 25/5/2017 para entrenar y competir (stetson.edu/today, mayo de 2017; la página bloquea la lectura automática, dato tomado del buscador). Fue con otro entrenador: el texto habla del programa.",
+         "gohatters.com/sports/womens-soccer/coaches / stetson.edu/today/2017/05/hatters-to-visit-france-spain-during-overseas-trip/", D(2026, 12, 14)),
+    _uni("husmsoc", "Husson University (Men's Soccer)", "Husson", "bermudezcar@husson.edu", "Bermudez", "Carlos Bermudez (Head Coach, Men's Soccer, desde 2024)", "Maine", "NCAA D3",
+         "I saw the team had its 2018 preseason camp in Spain, on the Costa Brava, with games against Spanish clubs and a La Liga match in Barcelona. A trip in 2027 or 2028 could take the players back to Spain, this time training at the clubs themselves in Madrid and San Sebastián, as a preseason or a spring trip.",
+         "Pretemporada de una semana en la Costa Brava en agosto de 2018 con Gavin Penny: dos partidos contra clubes españoles, Camp Nou y un Espanyol-Valencia (Bangor Daily News, 22/8/2018). Bermudez es el entrenador desde agosto de 2024: el texto habla del programa. D3.",
+         "hussoneagles.com/sports/mens-soccer/coaches / bangordailynews.com/2018/08/22/sports/husson-university/for-husson-mens-soccer-team-its-preseason-spanish-style/", D(2026, 12, 14)),
+    _uni("swatmsoc", "Swarthmore College (Men's Soccer)", "Swarthmore", "ewagner1@swarthmore.edu", "Wagner", "Eric Wagner (Head Men's Soccer Coach)", "Pensilvania", "NCAA D3",
+         "I saw the team went to Barcelona with you in 2017, and to Peru in 2025 to play Sporting Cristal. A trip in 2028 could take the players back to Spain, this time training at the clubs themselves in Madrid and San Sebastián, as a preseason.",
+         "Barcelona del 2 al 14/8/2017 con Eric Wagner, que sigue de entrenador: amistosos con clubes catalanes y un Barça-Madrid (swarthmore.edu, 28/8/2017). Perú en agosto de 2025, amistoso con el Sporting Cristal (swarthmoreathletics.com, 7/8/2025). D3: próxima ventana, 2028.",
+         "swarthmoreathletics.com/sports/mens-soccer/coaches / swarthmore.edu/news-events/garnet-athletic-teams-combine-competition-and-cultural-experience", D(2026, 12, 15)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 
@@ -829,7 +850,7 @@ LI_ADELANTO = {"Jeff Oleck": D(2026, 11, 11), "Iain Scott": D(2026, 11, 11),
 
 
 LUNES_A_VIERNES_DESDE = D(2026, 11, 19)  # 18/11: Joel pide más alcance; desde el 19/11 se envía de lunes a viernes (máx. CAP_DIA al día)
-CERRADO_HASTA = D(2026, 11, 18)  # días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
+CERRADO_HASTA = D(2026, 11, 27)  # 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
 
 
 def nivela(rows, fijos=None, cerrado_hasta=None):
@@ -859,6 +880,9 @@ def nivela(rows, fijos=None, cerrado_hasta=None):
             continue
         if r["club"] in ultimo:
             d = max(d, ultimo[r["club"]] + dt.timedelta(days=5))
+        # 28/11: los correos de cadencia que, tras el espaciado de 5 días, caían en días ya cerrados (Hastings, Ross, Søreide...) van después
+        if cerrado_hasta and d <= cerrado_hasta and r["kind"] != "Formulario web" and r["date"] >= cerrado_hasta - dt.timedelta(days=14):
+            d = cerrado_hasta + dt.timedelta(days=1)
         while True:
             d2 = ajusta(d, r["club"] in us)
             if d2 != d:

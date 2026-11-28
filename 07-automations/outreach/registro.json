@@ -1082,6 +1082,90 @@
       "task": "Investigar 25 contactos nuevos",
       "estado": "Hecho",
       "nota": "Parcial: 8 con correo comprobado entran como tanda (Penn College, Hartwick, Cortland, Hood, Harvard el 7/12; Mount Merrion, Catterick Village y FC Copa el 8/12). Otros 4 vistos solo en el buscador y 8 sin correo. Sigue el 24/11 (martes, clubes nuevos)."
+    },
+    {
+      "date": "2026-11-24",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Turno de las 7:30: sin respuestas nuevas de clubes ni rebotes en 24 h (Wisconsin ya tenía borrador del 23/11). 3 aceptaciones en LinkedIn (Bradbury, McGill, Sanchez) con texto para el OK de Joel en el informe."
+    },
+    {
+      "date": "2026-11-24",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "Europa: salieron Ballymun, Porte y Holbeach (follow-up 2), sin rebotes. El cierre a Hastings no consta en registro.json: lo revisa la sesión de envíos. América sale a las 9:30."
+    },
+    {
+      "date": "2026-11-24",
+      "task": "Preparar la ficha «Coach Education Week»",
+      "estado": "Hecho",
+      "nota": "Hecha el 23/11: 02-sales/ficha-coach-education-week.md, 9 organizaciones con correo comprobado y correo corregido para el OK de Joel en la sesión del 25/11."
+    },
+    {
+      "date": "2026-11-24",
+      "task": "Correos a entrenadores de JUCO (Nassau, Bergen y Mohawk Valley)",
+      "estado": "Saltado",
+      "nota": "Sin turno: el Mac estuvo apagado del 24/11 por la tarde al 27/11. No salieron; reprogramados el 28/11 para el 1/12 en campanas_envios.json (texto A1 aprobado)."
+    },
+    {
+      "date": "2026-11-24",
+      "task": "Propuesta a Gonzalo con lo que elija en la llamada",
+      "estado": "Saltado",
+      "nota": "Falta lo que se decidió en la llamada del 24/11 (modelo, productos y precios). Se prepara en cuanto Joel lo pegue."
+    },
+    {
+      "date": "2026-11-25",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Saltado",
+      "nota": "Sin turno: el Mac estuvo apagado del 24/11 por la tarde al 27/11. Revisado el 28/11 (100 horas): sin respuestas de clientes ni rebotes."
+    },
+    {
+      "date": "2026-11-26",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Saltado",
+      "nota": "Sin turno: el Mac estuvo apagado del 24/11 por la tarde al 27/11. Revisado el 28/11."
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Saltado",
+      "nota": "Sin turno: el Mac estuvo apagado del 24/11 por la tarde al 27/11. Revisado el 28/11."
+    },
+    {
+      "date": "2026-11-25",
+      "task": "Home Farm: último intento con la llamada de 15 minutos",
+      "estado": "Saltado",
+      "nota": "Sale con el OK de Joel al texto B (02-sales/campanas-2027/team-experience.md). Sin OK todavía."
+    },
+    {
+      "date": "2026-11-26",
+      "task": "Bollington: ofrecer la llamada a sus entrenadores",
+      "estado": "Saltado",
+      "nota": "Sale con el OK de Joel al texto B. Sin OK todavía."
+    },
+    {
+      "date": "2026-11-26",
+      "task": "Investigar 25 contactos nuevos con correo comprobado para la cola",
+      "estado": "Hecho",
+      "nota": "Parcial, 28/11: tanda de universidades nueva preparada por el agente de prospección (ver informe del 28/11). Además, 08-knowledge-base/giras-universitarias-espana.md con Rutgers, Creighton y Colorado como próximos candidatos."
+    },
+    {
+      "date": "2026-11-26",
+      "task": "LinkedIn: conectar con Georgia Townsend",
+      "estado": "Hecho",
+      "nota": "28/11: pulsado Send without a note en su perfil correcto (Girls Foundation Phase Lead, Hastings United). No sale como Pendiente: puede que LinkedIn siga bloqueando por la retirada del 4/11. No reintentado."
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Plan maestro de ventas 2027, versión 1",
+      "estado": "Saltado",
+      "nota": "Sin turno: el Mac estuvo apagado del 24/11 por la tarde al 27/11. Pasa a la semana del 30/11."
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Actualizar el CRM con lo que ha pasado esta semana",
+      "estado": "Hecho",
+      "nota": "28/11: registro.json al día (correos atrasados reprogramados desde el 30/11, LinkedIn) y Excel regenerado."
     }
   ],
   "textos": [
@@ -1352,6 +1436,91 @@
       "club": "Eastern Pennsylvania Youth Soccer",
       "to": "Gary Stephenson",
       "nota": "23/11: segundo intento sin éxito. Con el panel del navegador oculto LinkedIn no abre el diálogo de invitación (no aparece en Enviadas). Pendiente con el panel visible."
+    },
+    {
+      "club": "Eastern New York Youth Soccer",
+      "to": "Tim Bradbury",
+      "nota": "Aceptó el 23/11. Coach Experience: texto en el informe del 24/11 para el OK de Joel. Sin mensaje enviado."
+    },
+    {
+      "club": "Missouri Youth Soccer",
+      "to": "Chris McGill",
+      "nota": "Aceptó el 23/11. Coach Experience: texto en el informe del 24/11 para el OK de Joel. Sin mensaje enviado."
+    },
+    {
+      "club": "Bergen Community College",
+      "to": "Jonathan Sanchez",
+      "nota": "Aceptó el 23/11. Su centro recibe hoy el correo del programa de 12 días: el mensaje de LinkedIn espera al OK de Joel y a que pasen 2 días."
+    },
+    {
+      "club": "Hartwick College",
+      "to": "Brian Knapp",
+      "nota": "24/11: invitación sin nota enviada (Head Women's Soccer Coach). Su correo sale el 7/12."
+    },
+    {
+      "club": "SUNY Cortland",
+      "to": "Steven Axtell",
+      "nota": "24/11: invitación sin nota enviada (Head Coach Cortland Men's Soccer). Correo el 7/12."
+    },
+    {
+      "club": "Harvard University",
+      "to": "Joshua Shapiro",
+      "nota": "24/11: invitación sin nota enviada (perfil con Harvard y Middlebury; hay otro perfil duplicado). Correo el 7/12."
+    },
+    {
+      "club": "Molloy University",
+      "to": "John Fitzgerald",
+      "nota": "24/11: invitación sin nota enviada (perfil con Molloy University). Campaña del 30/11."
+    },
+    {
+      "club": "Caldwell University",
+      "to": "Max Correa",
+      "nota": "24/11: invitación sin nota enviada (Head Men's Soccer Coach). Campaña del 30/11."
+    },
+    {
+      "club": "Monroe University",
+      "to": "Marcus DiBernardo",
+      "nota": "24/11: la invitación NO salió (el diálogo vuelve a aparecer y no está en Enviadas). No reintentado. Perfil bueno: /in/marcus-dibernardo-4a200a13/."
+    },
+    {
+      "club": "No encontrados 24/11",
+      "to": "Tyler Mensch, Molly Kovarik, Ian McIntyre, Steve Trittschuh",
+      "nota": "No aparecen en LinkedIn (Kovarik solo con un cargo antiguo de Washington College). Se quedan solo con correo."
+    },
+    {
+      "club": "Lebanon Valley College",
+      "to": "Charlie Grimes",
+      "nota": "Aceptó el 27/11. 28/11: enviado el mensaje aprobado (a) para entrenadores universitarios. Su correo sale el 3/12."
+    },
+    {
+      "club": "Wilson College",
+      "to": "Sara Sharp Dillon",
+      "nota": "Aceptó el 27/11 (Director of Belonging & Connection, no es entrenadora ni decisora). Sin mensaje."
+    },
+    {
+      "club": "York College of Pennsylvania",
+      "to": "Kelly Wakeman",
+      "nota": "28/11: invitación sin nota (Head Women's Soccer Coach, York College of Pennsylvania). Sale como Pendiente en su perfil."
+    },
+    {
+      "club": "Clemson University",
+      "to": "Eddie Radwanski",
+      "nota": "28/11: invitación sin nota (Head Coach Women's Soccer, Clemson). Sale como Pendiente en su perfil."
+    },
+    {
+      "club": "FC Copa Academy",
+      "to": "Roberto Aguas",
+      "nota": "28/11: invitación sin nota (President, CEO & Owner, FC Copa Academy), confirmada en Enviadas. Correo el 10/12."
+    },
+    {
+      "club": "Monroe University",
+      "to": "Marcus DiBernardo",
+      "nota": "28/11: la invitación del 24/11 sí salió (aparece en Enviadas, 'Sent 4 days ago')."
+    },
+    {
+      "club": "No encontrados 28/11",
+      "to": "Wendy Elles, Mindy Quigg, Alyssa Krause, Dan Cox",
+      "nota": "No aparecen en LinkedIn con su cargo actual (Elles y Quigg con perfiles sin datos). Solo correo."
     }
   ],
   "clubes": [
