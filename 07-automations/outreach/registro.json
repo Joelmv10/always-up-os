@@ -1232,6 +1232,24 @@
       "task": "Contarme cómo fue la llamada con Gonzalo",
       "estado": "Hecho",
       "nota": "Team 2028; Coach Experience a valorar con sus socios; reenviar paquetes el 10/12"
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Turno 30/11: bandeja (60 h) sin respuestas de clientes ni rebotes. LinkedIn sin mensajes nuevos; Roberto Aguas (FC Copa) aceptó."
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Confirmar que salieron los correos de hoy y mirar rebotes",
+      "estado": "Hecho",
+      "nota": "Salieron 9: Dalkey, Letterkenny, Ross, Søreide (Europa) y FC Delco, Lou Fusz, Northeastern, Southern Connecticut y Scott Gallagher (América). No salieron Hastings (cierre), Virtu (FU2) ni Whitehaven (cierre): pasan al siguiente día libre. 0 rebotes en la revisión de la mañana."
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Investigar 25 contactos nuevos con correo comprobado para la cola",
+      "estado": "Hecho",
+      "nota": "Parcial: tanda de 5 universidades preparada por el agente de prospección (ver informe del 30/11)."
     }
   ],
   "textos": [
@@ -1611,6 +1629,30 @@
       "to": "Jay (padre, Florida)",
       "date": "2026-11-28",
       "nota": "28/11: respuesta enviada con el OK de Joel; se le piden datos del jugador y una llamada"
+    },
+    {
+      "club": "Missouri Youth Soccer",
+      "to": "Chris McGill",
+      "date": "2026-11-30",
+      "nota": "30/11: mensaje de LinkedIn aprobado por Joel el 28/11 (desarrollo de entrenadores en la academia del Atlético). Enviado y comprobado en Mensajes."
+    },
+    {
+      "club": "FC Copa Academy",
+      "to": "Roberto Aguas",
+      "date": "2026-11-30",
+      "nota": "Aceptó el 28/11. Mensaje de clubes (columna F) en espera: sale después de su correo del 10/12, según la regla de la pestaña LinkedIn."
+    },
+    {
+      "club": "Manhattan Soccer Club",
+      "to": "Ray Selvadurai",
+      "date": "2026-11-30",
+      "nota": "30/11: invitación sin nota (Director of Coaching, Manhattan SC; club de la Donosti Cup 2025, nivel 2). Confirmada en Enviadas. Sin correo comprobado todavía."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Invitaciones antiguas",
+      "date": "2026-11-30",
+      "nota": "30/11: retiradas 15 invitaciones de 1 o 2 meses (aprobado por Joel el 28/11): Jordan Turner, Andrew Franchok, Isabella Panichelle, Brian Giesler, Kelis Guzman, Grace Dilena, Juan Gonzalez, Andrew Scalia, Hugo Martin Perez, Liam McCarty, Mario Jimenez Garcia, Diego Guzman, oliver Pepulis, Tim Kreuzpeintner, Louis Mayers. Quedan 11 (Ignacio Nascimento, Owen McDermott, Jodi Blubaugh, Andrew Clouse, Jacob Koons, Adam Sprague, Hippolyte Delhaes, Nico Matusiak, Manuel Prats, Jacob Smith, Martin Donnér): el diálogo de retirar se quedó cargando y paré. Georgia Townsend sí salió (Enviadas: 'Sent yesterday')."
     }
   ],
   "clubes": [

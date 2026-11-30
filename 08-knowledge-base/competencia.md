@@ -90,3 +90,34 @@
 - **Nos beneficia:** la Donosti Cup 2027 ya tiene fechas oficiales (5 al 11/07) y más de 300 equipos en octubre, y ningún operador ofrece la Real Sociedad; ESS incluso vende "2 sesiones antes del torneo" sin club. Nadie ha publicado aún un viaje de entrenadores con el Atlético o la Real, ni un programa 18+ para enero.
 - **Nos perjudica:** cada vez más operadores (NCE, EF, ESS, Universal Soccer Academy) anuncian "una sesión con el Atlético" en giras de 2.300 a 3.200 $ con o sin vuelo, lo que diluye nuestro acuerdo. En Reino Unido, el precio de referencia con vuelo es de unos 1.000 £ (MSG Tours, 997 £).
 - **Acción de esta semana:** el miércoles 25/11 Joel escribe a ESS (correo público: Todd@europeansoccersolutions.com) y a Premier International Tours ofreciendo 2 o 3 días en Zubieta del 2 al 4 de julio de 2027 como "entrenamiento antes de la Donosti Cup" para sus giras, con tarifa neta por jugador. Antes, el lunes 23 o el martes 24/11, Enrique tiene que pasar el precio de la Real para esos días. Plazo que importa: el segundo pago de ESS es el 15/01/2027, y a partir de ahí sus clubes ya no cambian el programa.
+
+---
+
+## Actualización 30/11/2026
+
+> Revisión de Claude del 30/11/2026, con búsqueda web. Solo lo que no estaba el 17 ni el 23/11.
+
+### 1. Team Experience: precios y fechas nuevos de 2027
+- **Hecho:** MSG Tours (Reino Unido) vende "Atletico Madrid Professional Coaching Football Tour 2027", del 7 al 11/04/2027: 4 noches en la **Residencia del Atlético** en pensión completa, **vuelo directo desde Londres**, 2 sesiones con entrenadores del Atlético, 4 amistosos y museo del Metropolitano. **1.368 £** por persona. ([MSG Tours](https://msgtours.wetravel.com/trips/atletico-madrid-professional-coaching-football-tour-2027-msg-tours-ltd-4247142313))
+- **Opinión:** con la versión del Espanyol (997 £, mismas fechas) se ve que el Atlético vale unas 370 £ más por persona en Reino Unido. Nos beneficia: confirma que un club británico o irlandés paga por el Atlético. Nos perjudica: es la comparación directa que hará Greystones o Home Farm (todo incluido y con vuelo).
+- **Hecho:** ESS cobra un recargo a los grupos de 25 o menos viajeros y hace descuento a partir de 36; en su "Spanish Futbol Experience" (Barcelona y Madrid) incluye una sesión con entrenadores del Atlético en Alcalá de Henares y un amistoso contra el Atlético, depósito de 500 € y precio "a consultar". ([ESS](https://europeansoccersolutions.wetravel.com/i/68995c22a386721b6860d30c))
+- **Opinión:** a un club de 15 a 20 jugadores ESS le sale caro. Ese tamaño es nuestro cliente: precio por jugador igual desde 15.
+- **Hecho:** WorldStrides fija salida el 3/03/2027 para su gira Barcelona y Mediterranean International Cup ([WorldStrides](https://worldstrides.com/en-us/teachers/programs/barcelona-mic-tournament)). Su gira Madrid y Donosti Cup (salida 3/07/2027, 10 días) sigue con "tiempo de entrenamiento" sin club nombrado ([WorldStrides](https://worldstrides.com/en-us/teachers/programs/madrid-donosti-cup)).
+- **Según el buscador (página con error 403):** NCE, gira de chicas del 20 al 27/03/2027 con el Espanyol y el Atlético, **2.995 $**, solo por invitación ([NCE](https://ncesoccer.com/nce-product/2027-3-spain-tour-f-any/)).
+- **Black Friday y reserva anticipada:** **no he encontrado ninguna oferta** de 2027 en estos operadores. Lo único que se usa como presión es el calendario de pagos (ESS: depósito de la Costa Daurada de primavera el 15/11/2026, segundo pago en febrero) ([ESS](https://europeansoccersolutions.wetravel.com/i/694a670fb674eaa9deaa7885)).
+- **Qué hacemos:**
+  - Claude añade el martes 1/12 a la propuesta de Greystones y a la de Home Farm una tabla de 3 líneas: MSG (2 sesiones, 4 noches, 1.368 £ con vuelo) frente a la nuestra (5 días, una sesión cada día, sin vuelo). Hay que vender sesiones por día, no el precio total.
+  - En la propuesta a touroperadores (`01-clients/propuestas/touroperadores-2027.md`), ofrecer a WorldStrides la Real Sociedad el 4/07, el día que su grupo pasa de Madrid a San Sebastián. Envío cuando Enrique pase el precio de la Real.
+  - Sin descuento de Black Friday: no lo hace nadie. Usamos la fecha límite: "plazas de Semana Santa con el Atlético confirmadas hasta el 15/12".
+
+### 2. Coach Experience
+- **Hecho:** sigue sin aparecer ningún viaje de entrenadores de 2027 con el Atlético o la Real Sociedad. El de MSG con el Atlético se llama "Coaching" pero es para jugadores. SLT solo tiene publicado para 2027 un torneo en Breda (26 al 29/03/2027), nada en España ([SLT](https://slttours.wetravel.com/trips/berkswich-football-holland-3-27-sports-leisure-travel-limited-0880338934)).
+- **Qué hacemos:** el envío a federaciones del 1/12 puede decir con verdad que no hay ningún viaje de entrenadores de 2027 publicado con el Atlético o la Real. Claude revisa esa frase en el correo antes del envío.
+
+### 3. Pruebas para mayores de 18
+- **Hecho (nuevo para nosotros):** SIA Academy (entre Valencia y Alicante) vende pruebas para jugadores de 18 a 22 años: mínimo 7 días, dos sesiones diarias, pensión completa, y una prueba final ante el UD SIA Benigànim (Tercera RFEF) y otros clubes de Tercera a Primera RFEF. No publica precio ni fechas. ([SIA](https://soccerinteraction.com/trying-out-for-a-football-team-in-spain))
+- **Opinión:** es nuestro competidor directo para el programa de 12 días, pero nos beneficia: nosotros entrenamos dentro de un club de Primera Federación (Real Unión), no en una academia con equipo propio de Tercera. Sigue sin haber ningún producto de enero de 2027 con precio publicado.
+- **Qué hacemos:** en la ficha del programa (`02-sales/ficha-prueba-real-union.md`), Claude añade el 2/12 una línea de comparación: "12 días con un club de Primera Federación, no 7 en una academia". Precio y fechas publicados antes del 15/12 para llegar primero.
+
+### 4. Sin novedades comprobables
+Avanza Sports, Elite Futbol Experience, Futlab, PL Sports, GFI (solo la página de 2026), Sports Tours y Ertheo (sigue con páginas de 2026) no tienen nada nuevo de 2027 que se pueda ver.

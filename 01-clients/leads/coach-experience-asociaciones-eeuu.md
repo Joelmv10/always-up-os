@@ -112,6 +112,36 @@ joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
 3. Gancho personal para cada contacto y su follow-up: Claude.
 4. Comprobar que siguen en el cargo los de Cal North y Connecticut: Claude.
 
+## Paquete listo para lanzar (turno del 30/11/2026)
+> La sesión del 25/11 no se hizo (el Mac estuvo apagado del 24 al 27/11). Para no perder la semana, dejo la primera tanda cerrada: solo falta **"OK federaciones"** de Joel. Con el OK, el turno la mete en el generador y sale con `correo_smtp.py` dentro del tope diario.
+
+**Ya hablamos por LinkedIn (no reciben correo esta semana):** Tim Bradbury (Eastern New York, mensaje el 28/11) y Chris McGill (Missouri, mensaje el 30/11). Si no contestan antes del 07/12, reciben el correo como recordatorio.
+**Invitados en LinkedIn el 24/11, aún sin aceptar:** Gary Stephenson, Rick Meana y John Trice. El correo refuerza la invitación.
+
+| Día | Para | Correo | Gancho (segundo párrafo) |
+|---|---|---|---|
+| 02/12 | Gary Stephenson, EPYSA | gstephenson@epysa.org | "I saw your coaches are heading to Scotland in February, so international education is clearly part of your plan." |
+| 02/12 | David Robertson, NorCal Premier | drobertson@norcalpremier.com | "I read about NorCal's coaching trip to Spain and how much your coaches got out of it." |
+| 03/12 | Rick Meana, New Jersey Youth Soccer | coach@njyouthsoccer.com | IberCup (abajo) |
+| 03/12 | Courtney Leone, CJSA | courtney@cjsa.org | IberCup |
+| 04/12 | John Trice, North Carolina Youth Soccer | john@ncsoccer.org | IberCup |
+| 04/12 | Gandalf French, Maryland State Youth Soccer | Gandalf@msysa.org | IberCup |
+
+Gancho IberCup: "I saw US Youth Soccer is sending state technical leads to the IberCup Convention in Portugal this December, so I imagine international education is on your radar for 2027."
+
+Texto: la versión del 23/11 de arriba (sin la Real Sociedad ni la sesión con feedback, porque no están en el programa del Atlético). Follow-up a los 5 días laborables:
+```
+Subject: Re: A coaching education week at Atlético de Madrid
+
+Hi [name],
+
+Just bringing this back to the top of your inbox. If a group trip isn't in the plans for 2027, no problem at all. If it might be, I can send the one page outline and you can share it with your team.
+
+Best,
+Joel
+```
+Precio: no va en el correo. Si piden precio, la respuesta es la propuesta de "desde unos 2.750 € por entrenador" para grupos de 10 o más, **solo cuando Enrique confirme la tarifa de grupo del Atlético** (sigue pendiente). Material para quien pida el outline: `02-sales/assets/Always-Up-Coach-Experience.pdf` (pasar antes `optimizar_pdf.py --comprobar`).
+
 ## Qué hace falta para enviar
 1. **Joel:** OK al texto (o cambios). Recomiendo empezar por EPYSA, NorCal y Eastern New York: son los que ya demuestran que compran o los más cercanos.
 2. **Enrique:** confirmar con el Atlético la tarifa de grupo de entrenadores y el precio "desde" para grupos. No va en el primer correo, pero hay que tenerlo antes de la llamada.

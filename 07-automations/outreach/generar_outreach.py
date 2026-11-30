@@ -611,6 +611,28 @@ UNIVERSIDADES = [
          "I saw the team went to Barcelona with you in 2017, and to Peru in 2025 to play Sporting Cristal. A trip in 2028 could take the players back to Spain, this time training at the clubs themselves in Madrid and San Sebastián, as a preseason.",
          "Barcelona del 2 al 14/8/2017 con Eric Wagner, que sigue de entrenador: amistosos con clubes catalanes y un Barça-Madrid (swarthmore.edu, 28/8/2017). Perú en agosto de 2025, amistoso con el Sporting Cristal (swarthmoreathletics.com, 7/8/2025). D3: próxima ventana, 2028.",
          "swarthmoreathletics.com/sports/mens-soccer/coaches / swarthmore.edu/news-events/garnet-athletic-teams-combine-competition-and-cultural-experience", D(2026, 12, 15)),
+    # Tanda 6 (30/11/2026, turno diario): correos leídos en la página de entrenadores de 2026 de cada universidad; los cinco dominios tienen MX. Email 1 el 17 y 18/12.
+    # Rutgers, Creighton y Colorado (D1, España en 2024) quedan fuera: sus webs no publican el correo del entrenador o no se dejan leer (ver 01-clients/leads-universidades.md).
+    _uni("rowwsoc", "Rowan University (Women's Soccer)", "Rowan", "leacott@rowan.edu", "Leacott", "Scott Leacott (Head Coach, Women's Soccer)", "Nueva Jersey", "NCAA D3",
+         "Congratulations on the season: unbeaten until the second round of the NCAA tournament, at 16-1-1, with the NJAC final decided on penalties. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "Temporada 2026: invictas hasta la segunda ronda de la NCAA (16-1-1); final de la NJAC 0-0 perdida en penaltis con TCNJ el 7/11, 5-1 a Worcester State el 14/11 y 2-1 en Dickinson el 15/11 (rowanathletics.com). Sin gira al extranjero localizada. D3.",
+         "rowanathletics.com/sports/womens-soccer/coaches / rowanathletics.com/news/2026/11/15/-1-womens-soccer-falls-2-0-at-dickinson-in-ncaa-tournament-second-round-game.aspx", D(2026, 12, 17)),
+    _uni("dickwsoc", "Dickinson College (Women's Soccer)", "Dickinson", "zingmant@dickinson.edu", "Zingman", "Ted Zingman (Head Women's Soccer Coach)", "Pensilvania", "NCAA D3",
+         "Congratulations on the NCAA run this year, beating top-ranked Rowan to reach the Sweet 16 for the first time since 2019. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2-1 a Rowan, primera del ranking, el 15/11/2026 en la segunda ronda de la NCAA: primer Sweet 16 desde 2019; cayeron 5-0 con Messiah el 21/11 (dickinsonathletics.com). Sin gira al extranjero localizada. D3.",
+         "dickinsonathletics.com/sports/womens-soccer/coaches / dickinsonathletics.com/news/2026/11/15/womens-soccer-wsoc-how-sweet-it-is-devils-knock-off-no-1-rowan-to-reach-sweet-16.aspx", D(2026, 12, 17)),
+    _uni("stevwsoc", "Stevenson University (Women's Soccer)", "Stevenson", "tkorba@stevenson.edu", "Korba", "Tati Korba (Head Coach, Women's Soccer)", "Maryland", "NCAA D3",
+         "I saw the team went to Costa Rica in May 2023 and trained with Liga Deportiva Alajuelense. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "Nueve días en Costa Rica en mayo de 2023 con Costa Rica Soccer Tours: entrenamiento con la Liga Deportiva Alajuelense y dos amistosos (gomustangsports.com, 5/6/2023). El artículo no nombra a la entrenadora: el texto habla del equipo. D3: 2026-2027.",
+         "gomustangsports.com/sports/womens-soccer/coaches / gomustangsports.com/news/2023/6/5/general-womens-soccer-takes-on-costa-rica.aspx", D(2026, 12, 17)),
+    _uni("fiumsoc", "Florida International University (Men's Soccer)", "FIU", "krussell@fiu.edu", "Russell", "Kyle Russell (Head Coach, Men's Soccer, desde 2020)", "Florida", "NCAA D1",
+         "I saw the team beat top-ranked Charlotte on penalties in the 2025 semifinal, on the way to a second straight American championship final. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2025: semifinal ganada en penaltis a Charlotte, número 1, y segunda final seguida del campeonato de la American (ficha de Kyle Russell en fiusports.com). Sin gira al extranjero localizada.",
+         "fiusports.com/sports/mens-soccer/coaches / fiusports.com/sports/mens-soccer/roster/coaches/kyle-russell/2849", D(2026, 12, 18)),
+    _uni("oswwsoc", "SUNY Oswego (Women's Soccer)", "Oswego", "brian.mcgrane@oswego.edu", "McGrane", "Brian McGrane (Women's Soccer Head Coach)", "Nueva York", "NCAA D3",
+         "I saw the team traveled to Iceland, Belgium and France in 2025, with games in Iceland and Belgium. A trip in 2028 could take the players to Spain, training at the clubs themselves in Madrid and San Sebastián, as a preseason.",
+         "Viaje de una semana al final del curso 2024-25: Islandia, Bélgica y París, con partidos en Islandia y Bélgica (ganaron en Bélgica), con Brian McGrane (oswego.edu, 27/8/2025). D3: próxima ventana, 2028.",
+         "oswegolakers.com/sports/womens-soccer/coaches / acquia-prod.oswego.edu/news/node/25471", D(2026, 12, 18)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 
