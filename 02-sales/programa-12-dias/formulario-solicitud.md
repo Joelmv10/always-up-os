@@ -11,6 +11,8 @@
 
 **Texto de entrada:** "Cuéntanos sobre ti. Con esto, el club ve tu nivel y te decimos en 5 días como máximo si encajas y en qué fechas. No es una prueba ni un compromiso de pago."
 
+**01/12/2026:** Joel ha iniciado sesión en el navegador de la app con la cuenta de la universidad (Mount Aloysius), que es donde está el borrador. Se propone pasarlo al Gmail de Joel: Joel añade su Gmail en el panel; desde la cuenta de la universidad se comparte el formulario con el Gmail como editor; desde el Gmail se hace "Hacer una copia". Así el formulario es suyo para siempre y no se pierde al graduarse. Después se publica, con las respuestas en una hoja dentro de una carpeta de Drive "Always Up / Programa 12 días" que solo ven Joel y Enrique.
+
 ## Preguntas
 **Sobre ti**
 1. Nombre y apellidos (obligatoria)

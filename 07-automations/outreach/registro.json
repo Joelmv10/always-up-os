@@ -1412,6 +1412,24 @@
       "task": "ENVIAR cierre a Hastings United",
       "estado": "Saltado",
       "nota": "No hay hilo con Georgia Townsend y ya recibió nuestro correo del 28/11: un cierre dos días después sobra."
+    },
+    {
+      "date": "2026-11-23",
+      "task": "Mandar a Enrique y a Naiara la entrevista final de Adrián",
+      "estado": "Hecho",
+      "nota": "Joel lo confirma el 01/12."
+    },
+    {
+      "date": "2026-11-24",
+      "task": "Caso PR: entrevista final y fotos de Adrián",
+      "estado": "Hecho",
+      "nota": "Hecha. Fotos, vídeos y entrevista en el Drive (Joel, 01/12). Siguiente paso: el Content Studio. No se publica nada del programa de 12 días sin validación legal."
+    },
+    {
+      "date": "2026-11-23",
+      "task": "Omar (gemelos): pedir a David la valoración",
+      "estado": "Hecho",
+      "nota": "01/12: Joel dice que basta con la valoración que ya tenemos."
     }
   ],
   "textos": [
