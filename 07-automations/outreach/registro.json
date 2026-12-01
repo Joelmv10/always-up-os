@@ -1430,6 +1430,12 @@
       "task": "Omar (gemelos): pedir a David la valoración",
       "estado": "Hecho",
       "nota": "01/12: Joel dice que basta con la valoración que ya tenemos."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "Iniciar sesión en Google en el navegador de la app",
+      "estado": "Hecho",
+      "nota": "01/12: Joel inició sesión. Formulario renombrado, conectado a su hoja y guardado en la carpeta privada de Drive, compartida con su Gmail y con Enrique."
     }
   ],
   "textos": [

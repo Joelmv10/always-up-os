@@ -11,7 +11,12 @@
 
 **Texto de entrada:** "Cuéntanos sobre ti. Con esto, el club ve tu nivel y te decimos en 5 días como máximo si encajas y en qué fechas. No es una prueba ni un compromiso de pago."
 
-**01/12/2026:** Joel ha iniciado sesión en el navegador de la app con la cuenta de la universidad (Mount Aloysius), que es donde está el borrador. Se propone pasarlo al Gmail de Joel: Joel añade su Gmail en el panel; desde la cuenta de la universidad se comparte el formulario con el Gmail como editor; desde el Gmail se hace "Hacer una copia". Así el formulario es suyo para siempre y no se pierde al graduarse. Después se publica, con las respuestas en una hoja dentro de una carpeta de Drive "Always Up / Programa 12 días" que solo ven Joel y Enrique.
+**01/12/2026: organizado (decisión de Joel: todo se crea en la cuenta de la universidad y se comparte con su Gmail como editor).**
+- Formulario renombrado: "Always Up · Solicitud programa 12 días (Real Unión)". Edición: https://docs.google.com/forms/d/1VkL6C1Xan5P2dGqIrrBYRLcuJ2Rn48j-mcO8VDsnpdY/edit
+- Respuestas conectadas a la hoja "Always Up · Solicitud programa 12 días (Real Unión) (Responses)": https://docs.google.com/spreadsheets/d/1bT0G2DtdPIp4OMiXoz-V9nzxVihJbHTFFw7CMZjl9l8/edit
+- Los dos están en la carpeta de Drive **"Always Up · Privado (solo Joel y Enrique)"** (https://drive.google.com/drive/folders/1wYmXpHsP0SeOksi3EstFTljQw0VjrqsZ), con el Gmail de Joel y el correo de Enrique en Quality Servix como editores, sin aviso por correo.
+- **Por qué no va en la carpeta "Always Up":** esa carpeta también la ve Naiara (contenido), y las respuestas llevan datos de salud y contacto de los jugadores. El RGPD pide que solo lo vea quien lo necesita. Todo lo que tenga datos personales de clientes (solicitudes, fichas médicas, pasaportes) va a la carpeta privada. Las fotos y vídeos para contenido siguen en "Always Up".
+- **Sin publicar todavía:** el formulario aún no acepta respuestas. Se publica el 03/12, cuando el texto de entrada y los turnos (pregunta 15) cuadren con el acuerdo escrito del Real Unión.
 
 ## Preguntas
 **Sobre ti**
