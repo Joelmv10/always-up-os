@@ -1280,6 +1280,18 @@
       "task": "Envío a federaciones de EEUU",
       "estado": "Saltado",
       "nota": "Falta el OK federaciones de Joel (informe del 30/11). Con el OK salen del 02 al 04/12."
+    },
+    {
+      "date": "2026-12-01",
+      "task": "William: contestarle por WhatsApp",
+      "estado": "Hecho",
+      "nota": "Enviado por Joel el 01/12."
+    },
+    {
+      "date": "2026-12-02",
+      "task": "RC Deportivo: pasar a Enrique las preguntas",
+      "estado": "Hecho",
+      "nota": "01/12: Joel confirma que el precio es lo que cobra el Depor y que hay hueco en Semana Santa y en verano."
     }
   ],
   "textos": [

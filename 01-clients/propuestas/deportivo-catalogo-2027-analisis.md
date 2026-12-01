@@ -47,6 +47,11 @@
 11. DeporCampus en EEUU: ¿ya tienen socio en EEUU para 2027? ¿Podemos serlo nosotros? En Argentina, ¿hay exclusiva con el Centro Gallego o con The Futbol Office?
 12. ¿Podemos usar su marca y fotos en nuestras fichas y en redes?
 
+## Respuestas (Joel, 01/12/2026)
+- **Pregunta 1:** los 150-170 € por jugador y día son lo que cobra el Depor, es decir, nuestro coste. Nuestro precio de venta va encima y se fija con Enrique cuando haga falta. Como el cliente podría pedir ese precio al club directamente, lo que vendemos tiene que ser el paquete completo: vuelos, seguro de viaje, coordinador las 24 horas, traslados y staff fuera del programa. Y conviene que el acuerdo con el Depor proteja a los clientes que les llevemos.
+- **Pregunta 4:** sí hay hueco en Semana Santa y en verano. En verano no hay partido de Liga, así que hay que presentarlo como un pack distinto.
+- Siguen abiertas las preguntas 2, 3 y de la 5 a la 12. Las más útiles para la ficha son la 2 (alojamiento), la 3 (tamaño del grupo y plazas gratis para el staff) y la 5 (técnicos que hablen inglés).
+
 ## Siguiente paso recomendado
 Enrique pide a Alejandro las respuestas a las preguntas 1 a 6, y sobre todo a la 1 y la 4. Con eso Claude prepara una ficha «Team Experience en el RC Deportivo», de 5 y de 7 días, para tres usos:
 - la campaña de Semana Santa en enero;
