@@ -1262,6 +1262,24 @@
       "task": "Investigar 25 contactos nuevos con correo comprobado para la cola",
       "estado": "Hecho",
       "nota": "Parcial: tanda de 5 universidades preparada por el agente de prospección (ver informe del 30/11)."
+    },
+    {
+      "date": "2026-12-01",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Turno 01/12: bandeja (26 h) sin respuestas de clientes ni rebotes. LinkedIn sin aceptaciones ni mensajes nuevos; 11 invitaciones antiguas retiradas y 3 nuevas."
+    },
+    {
+      "date": "2026-12-01",
+      "task": "Confirmar que salieron los correos de hoy y mirar rebotes",
+      "estado": "Hecho",
+      "nota": "Europa: salieron los cierres a Akranes y Maidstone (04:34). Sin rebotes. Los de América los comprueba la sesión de envíos de las 9:30."
+    },
+    {
+      "date": "2026-12-01",
+      "task": "Envío a federaciones de EEUU",
+      "estado": "Saltado",
+      "nota": "Falta el OK federaciones de Joel (informe del 30/11). Con el OK salen del 02 al 04/12."
     }
   ],
   "textos": [
@@ -1665,6 +1683,30 @@
       "to": "Invitaciones antiguas",
       "date": "2026-11-30",
       "nota": "30/11: retiradas 15 invitaciones de 1 o 2 meses (aprobado por Joel el 28/11): Jordan Turner, Andrew Franchok, Isabella Panichelle, Brian Giesler, Kelis Guzman, Grace Dilena, Juan Gonzalez, Andrew Scalia, Hugo Martin Perez, Liam McCarty, Mario Jimenez Garcia, Diego Guzman, oliver Pepulis, Tim Kreuzpeintner, Louis Mayers. Quedan 11 (Ignacio Nascimento, Owen McDermott, Jodi Blubaugh, Andrew Clouse, Jacob Koons, Adam Sprague, Hippolyte Delhaes, Nico Matusiak, Manuel Prats, Jacob Smith, Martin Donnér): el diálogo de retirar se quedó cargando y paré. Georgia Townsend sí salió (Enviadas: 'Sent yesterday')."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Invitaciones antiguas",
+      "date": "2026-12-01",
+      "nota": "01/12: retiradas las 11 invitaciones que quedaban de hace 2 meses (Ignacio Nascimento, Owen McDermott, Jodi Blubaugh, Andrew Clouse, Jacob Koons, Adam Sprague, Hippolyte Delhaes, Nico Matusiak, Manuel Prats, Jacob Smith, Martin Donnér). Quedan 44 pendientes, ninguna de más de 3 semanas."
+    },
+    {
+      "club": "Larchmont Mamaroneck FC",
+      "to": "Simon Mc Carthy",
+      "date": "2026-12-01",
+      "nota": "01/12: invitación sin nota (Director of Coaching en su perfil). Club de la Donosti Cup 2025, tanda 7 (Email 1 el 10/12). Confirmada en Enviadas."
+    },
+    {
+      "club": "Swarthmore College (Men's Soccer)",
+      "to": "Eric Wagner",
+      "date": "2026-12-01",
+      "nota": "01/12: invitación sin nota (Men's Soccer Coach at Swarthmore). Tanda 5, Email 1 el 15/12. Confirmada en Enviadas."
+    },
+    {
+      "club": "Stetson University (Women's Soccer)",
+      "to": "Jamie Souza",
+      "date": "2026-12-01",
+      "nota": "01/12: invitación sin nota (Head Women's Soccer Coach, Stetson). Tanda 5, Email 1 el 14/12. Confirmada en Enviadas."
     }
   ],
   "clubes": [

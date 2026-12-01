@@ -1237,6 +1237,54 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
+## Belmont United Soccer Club: email 1 (enviar 10/12/2026 a las 12:30 hora Nueva York)
+
+**Para:** rich.williams@belmontunited.org
+
+**Asunto:** An idea around your Donosti Cup trip
+
+```
+Hi Rich,
+
+I'm Joel, I run Always Up. I saw Belmont United has taken teams to the Donosti Cup four times, most recently in 2025.
+
+We work with Real Sociedad, whose academy is in San Sebastián, as well as Atlético de Madrid. So I wondered whether a few days of training at Real Sociedad's facilities before or after the tournament could add something to your 2027 trip, with accommodation and meals all sorted. Your travel plans stay as they are; we just add the football days.
+
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
+
+Would you be up for a quick call? Or I can send a short overview first.
+
+Best,
+Joel Martinez
+Founder, Always Up
+joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
+If you'd rather not hear from me, just reply and I won't email you again.
+```
+
+## Boca OC (Canyon Hills Soccer Association): email 1 (enviar 10/12/2026 a las 12:30 hora Nueva York)
+
+**Para:** info@canyonhillssoccer.com
+
+**Asunto:** An idea around your Donosti Cup trip
+
+```
+Hi team,
+
+I'm Joel, I run Always Up. I saw your B2010 boys won their group at the Donosti Cup in 2024 without conceding a goal, congratulations. Could you pass this on to Jimmy Obleda or Christy Medlin, or to whoever looks after trips abroad?
+
+We work with Real Sociedad, whose academy is in San Sebastián, as well as Atlético de Madrid. So I wondered whether a few days of training at Real Sociedad's facilities before or after the tournament could add something to your 2027 trip, with accommodation and meals all sorted. Your travel plans stay as they are; we just add the football days.
+
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
+
+Thanks a lot,
+Joel Martinez
+Founder, Always Up
+joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
+If you'd rather not hear from me, just reply and I won't email you again.
+```
+
 ## Catterick Village JFC: email 1 (enviar 10/12/2026 a las 04:30 hora Nueva York)
 
 **Para:** info@catterickvillagejfc.net
@@ -1301,6 +1349,31 @@ I'm Joel, a college player here in New York, and with my family I run Always Up.
 I saw the team made its first trip abroad, to Croatia and Italy, in March 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
 
 Would a quick call be useful? I'm happy to send a sample itinerary first.
+
+Best,
+Joel Martinez
+Founder, Always Up
+joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
+If you'd rather not hear from me, just reply and I won't email you again.
+```
+
+## Larchmont Mamaroneck FC: email 1 (enviar 10/12/2026 a las 09:30 hora Nueva York)
+
+**Para:** info@lmfcny.com
+
+**Asunto:** An idea around your Donosti Cup trip
+
+```
+Hi there,
+
+I'm Joel, I run Always Up, and I'm based here in New York too. I saw LMFC had teams at the Donosti Cup in 2025. Could you pass this on to Ben Foster, or to whoever looks after trips abroad?
+
+We work with Real Sociedad, whose academy is in San Sebastián, as well as Atlético de Madrid. So I wondered whether a few days of training at Real Sociedad's facilities before or after the tournament could add something to your 2027 trip, with accommodation and meals all sorted. Your travel plans stay as they are; we just add the football days.
+
+Sporting Greystones in Ireland have travelled with us since 2024, and their coaches say the week at Atlético played a part in their first ever promotion to the Major division.
+
+We're close enough for a coffee or a quick call if you're open to it, or I can send a short overview first.
 
 Best,
 Joel Martinez

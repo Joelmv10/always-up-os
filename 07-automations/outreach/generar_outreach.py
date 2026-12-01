@@ -447,6 +447,28 @@ for _p in PROSPECTS_US:
         _p["motivo"] = "Llevó a sus chicos a la Donosti Cup del 28/6 al 8/7/2024 con paradas en Madrid y Biarritz (fccopa.com, 20/6/2024). ECNL RL, en Nueva Jersey: se puede ir en persona."
         _p["fuente"] = "fccopa.com / fccopa.com/post/off-to-donosti-cup"
 
+# Tanda 7 (01/12/2026, turno diario): clubes de la Donosti Cup (01-clients/leads-donosti-cup.md). Correos leídos en la web de cada club; los tres dominios tienen MX (dig, 01/12).
+# Se les ofrecen días con la Real Sociedad antes o después del torneo, sin tocar su viaje (Belmont viaja con Premier International Tours).
+_DONOSTI_ADD = ("We work with Real Sociedad, whose academy is in San Sebastián, as well as Atlético de Madrid. So I wondered whether a few days of training at Real Sociedad's facilities "
+                "before or after the tournament could add something to your 2027 trip, with accommodation and meals all sorted. Your travel plans stay as they are; we just add the football days.")
+BELMONT = "{greet}\n\nI'm Joel, I run Always Up. I saw Belmont United has taken teams to the Donosti Cup four times, most recently in 2025.\n\n" + _DONOSTI_ADD + "\n\n" + _PROOF + "\n\nWould you be up for a quick call? Or I can send a short overview first.\n\nBest,\n{sig}"
+BOCAOC = "{greet}\n\nI'm Joel, I run Always Up. I saw your B2010 boys won their group at the Donosti Cup in 2024 without conceding a goal, congratulations. Could you pass this on to Jimmy Obleda or Christy Medlin, or to whoever looks after trips abroad?\n\n" + _DONOSTI_ADD + "\n\n" + _PROOF + "\n\n" + _END
+LMFC = "{greet}\n\nI'm Joel, I run Always Up, and I'm based here in New York too. I saw LMFC had teams at the Donosti Cup in 2025. Could you pass this on to Ben Foster, or to whoever looks after trips abroad?\n\n" + _DONOSTI_ADD + "\n\n" + _PROOF + "\n\nWe're close enough for a coffee or a quick call if you're open to it, or I can send a short overview first.\n\nBest,\n{sig}"
+PROSPECTS_US += [
+    _us("belmont", "Belmont United Soccer Club", "Belmont United", "America/Los_Angeles", "rich.williams@belmontunited.org", "Hi Rich,", "Rich Williams (Director of Coaching). Presidente: Eric Chen", "California", D(2026, 12, 9)),
+    _us("bocaoc", "Boca OC (Canyon Hills Soccer Association)", "Boca OC", "America/Los_Angeles", "info@canyonhillssoccer.com", "Hi team,", "Jimmy Obleda (Boys Elite Academy Director); Christy Medlin (Girls Academy Director). Correo general del club", "California", D(2026, 12, 9)),
+    _us("lmfc", "Larchmont Mamaroneck FC", "LMFC", "America/New_York", "info@lmfcny.com", "Hi there,", "Ben Foster (fundador y Director of Coaching en la web); en LinkedIn, Simon Mc Carthy (Director of Coaching). Correo general del club", "Nueva York", D(2026, 12, 10)),
+]
+_T7 = {
+    "belmont": (BELMONT, "An idea around your Donosti Cup trip", "Cuarta Donosti Cup en 2025 (donosticup.com); en 2024 llevó a los 2009B y 2011B del 30/6 al 8/7. Viaja con Premier International Tours: se ofrece añadir días, no cambiar de agencia.", "belmontunited.net/contacts / donosticup.com/en/over-100-us-teams-registered-donosti-cup-2025"),
+    "bocaoc": (BOCAOC, "An idea around your Donosti Cup trip", "Su B2010 ganó el grupo de la Donosti Cup el 4/7/2024 sin encajar (3 victorias, 8 goles). Cuarta participación en 2025.", "bocaocsoccer.com/coaches / bocaocsoccer.com/news/boca-oc-b10-achieves-milestone-win-at-global-donosti-cup-tournament"),
+    "lmfc": (LMFC, "An idea around your Donosti Cup trip", "4 equipos en la Donosti Cup 2025 (lista oficial de cupmanager, 10/11); la web enlaza a la Donosti Cup en sus afiliaciones. Westchester: Joel puede ir en persona. Simon Mc Carthy invitado en LinkedIn el 01/12.", "lmfcny.com/contact / donosticup.cupmanager.net/2025"),
+}
+for _p in PROSPECTS_US:
+    if _p["key"] in _T7:
+        _p["e1_body"], _p["subj"], _p["motivo"], _p["fuente"] = _T7[_p["key"]]
+        _p["cat"] = "Club que ya viaja a España"
+
 _E1 = {"holbeach_dan": D(2026, 11, 5), "virtu": D(2026, 11, 5), "porte": D(2026, 11, 5), "ross": D(2026, 11, 5), "stkevins": D(2026, 11, 6), "ballymun": D(2026, 11, 5),
        "bollington": D(2026, 11, 10), "cramond": D(2026, 11, 10),
        "cedar": D(2026, 11, 10), "nyempire": D(2026, 11, 10), "seacoast": D(2026, 11, 11), "nj14": D(2026, 11, 11), "ifa": D(2026, 11, 17), "ballistic": D(2026, 11, 17), "ballisticbrady": D(2026, 11, 24), "delco": D(2026, 12, 1), "walnut": D(2026, 12, 1),

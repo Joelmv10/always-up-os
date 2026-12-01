@@ -24,6 +24,17 @@
 | El Arca Tijuana | México | 1 | En español |
 | Real Sociedad Cuauhtémoc | México | 1 (2 en 2025) | Por el nombre, puede estar vinculado a la Real: preguntar a Enrique antes de escribir |
 
+### Investigación del 01/12/2026 (turno diario, agente de prospección; MX comprobado con dig)
+| Club | Decisor | Correo (dónde aparece) | Dato | Estado |
+|---|---|---|---|---|
+| Belmont United (Belmont, California) | Rich Williams, Director of Coaching | rich.williams@belmontunited.org ([belmontunited.net/contacts](https://belmontunited.net/contacts/)) | Cuarta Donosti Cup en 2025 ([donosticup.com](https://www.donosticup.com/en/over-100-us-teams-registered-donosti-cup-2025)); viaja con Premier International Tours | Tanda 7, Email 1 el 10/12 |
+| Boca OC (Anaheim Hills, California) | Jimmy Obleda (chicos) y Christy Medlin (chicas) | info@canyonhillssoccer.com ([bocaocsoccer.com/coaches](https://www.bocaocsoccer.com/coaches)) | Su B2010 ganó el grupo en 2024 sin encajar ([noticia del club](https://www.bocaocsoccer.com/news/boca-oc-b10-achieves-milestone-win-at-global-donosti-cup-tournament)) | Tanda 7, Email 1 el 10/12 |
+| Larchmont Mamaroneck FC (Westchester) | Ben Foster (web) / Simon Mc Carthy (LinkedIn, DOC) | info@lmfcny.com ([lmfcny.com/contact](https://www.lmfcny.com/contact)) | 4 equipos en 2025 | Tanda 7, Email 1 el 10/12; Simon invitado en LinkedIn el 01/12 |
+| Cherry Hill FC (NJ) | Jared Levy, President | cherryhillfcpresident@gmail.com ([junta](https://www.cherryhillfcsoccer.com/board-of-directors/)) | Sin prueba pública del viaje de 2025 | Fuera hasta comprobarlo en cupmanager |
+| NE Cantolao (Wilkes-Barre, PA) | Hubert Herrera (sin comprobar) | Correo por comprobar | Academia asociada al Cantolao de Perú | Fuera |
+| HAE United, Blast SC, Los Amigos FC, London Eagles FC | | | Nombre ambiguo: no se puede confirmar cuál es el club de la lista | Descartados |
+| FNE Soccer | | | Probablemente FC New England (fc-ne.com), programa de giras: competencia o socio, no cliente | Para la propuesta a touroperadores |
+
 ## Nivel 2: clubes de Nueva York y Nueva Jersey (Joel puede ir en persona)
 | Club | Año | Nota |
 |---|---|---|
