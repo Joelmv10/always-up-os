@@ -43,16 +43,38 @@ def main():
     ya = {(h["para"].lower(), h["campana"]) for h in hechos}
     hoy = [d for d in datos if d["fecha"] == a.fecha and (d["para"].lower(), d["campana"]) not in ya]
     print("Envíos de campaña para %s: %d" % (a.fecha, len(hoy)))
+    # 01/12/2026: una entrada puede traer su propio "asunto" y "cuerpo" (textos aprobados por Joel),
+    # "hilo" (asunto original: se responde en ese hilo) y "si_no_contesta": true (recordatorio que no sale
+    # si esa dirección ya nos ha escrito).
     for i, d in enumerate(hoy):
-        t = TEXTOS[d["campana"]]
-        cuerpo = t["cuerpo"].format(apellido=d["nombre"].split()[-1], jugadores=d.get("jugadores", "players"))
+        if "cuerpo" in d:
+            t = {"asunto": d["asunto"], "cuerpo": d["cuerpo"]}
+            cuerpo = d["cuerpo"]
+        else:
+            t = TEXTOS[d["campana"]]
+            cuerpo = t["cuerpo"].format(apellido=d["nombre"].split()[-1], jugadores=d.get("jugadores", "players"))
+        if d.get("si_no_contesta") and correo_smtp.ha_contestado(d["para"], d.get("contesta_desde")):
+            print("NO SALE (ya contestó): %s <%s>" % (d["nombre"], d["para"]))
+            if not a.dry_run:
+                hechos.append({"fecha": a.fecha, "hora": dt.datetime.now().strftime("%H:%M"), "campana": d["campana"],
+                               "para": d["para"], "nombre": d["nombre"], "org": d["org"], "message_id": "no enviado: ya contestó"})
+                json.dump(hechos, open(HECHOS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            continue
         if a.dry_run:
-            print("---- %s <%s>\n%s\n%s" % (d["nombre"], d["para"], t["asunto"], cuerpo))
+            print("---- %s <%s>%s\n%s\n%s" % (d["nombre"], d["para"], " (en el hilo)" if d.get("hilo") else "", t["asunto"], cuerpo))
             continue
         if i:
             time.sleep(45)
         try:
-            mid = correo_smtp.nuevo(d["para"], t["asunto"], cuerpo)
+            if d.get("hilo"):
+                try:
+                    mid = correo_smtp.responder(d["para"], d["hilo"], cuerpo)
+                except correo_smtp.ErrorCorreo as e:
+                    if "sin original" not in str(e):
+                        raise
+                    mid = correo_smtp.nuevo(d["para"], "Re: " + d["hilo"], cuerpo)
+            else:
+                mid = correo_smtp.nuevo(d["para"], t["asunto"], cuerpo)
         except Exception as e:  # noqa: BLE001
             print("ERROR con %s: %s. Paro aquí, no se reintenta." % (d["para"], e))
             break

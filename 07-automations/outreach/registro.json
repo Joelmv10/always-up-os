@@ -1200,14 +1200,14 @@
     {
       "date": "2026-11-25",
       "task": "Home Farm: último intento con la llamada de 15 minutos",
-      "estado": "Saltado",
-      "nota": "Sale con el OK de Joel al texto B (02-sales/campanas-2027/team-experience.md). Sin OK todavía."
+      "estado": "Hecho",
+      "nota": "Enviado el 01/12 en su hilo con el OK de Joel (texto B)."
     },
     {
       "date": "2026-11-26",
       "task": "Bollington: ofrecer la llamada a sus entrenadores",
-      "estado": "Saltado",
-      "nota": "Sale con el OK de Joel al texto B. Sin OK todavía."
+      "estado": "Hecho",
+      "nota": "Enviado el 01/12 en su hilo con el OK de Joel (texto B)."
     },
     {
       "date": "2026-11-26",
@@ -1707,6 +1707,24 @@
       "to": "Jamie Souza",
       "date": "2026-12-01",
       "nota": "01/12: invitación sin nota (Head Women's Soccer Coach, Stetson). Tanda 5, Email 1 el 14/12. Confirmada en Enviadas."
+    },
+    {
+      "club": "Home Farm FC",
+      "to": "homefarmfc@gmail.com",
+      "date": "2026-12-01",
+      "nota": "Respuesta enviada el mismo día por la sesión de bandeja (2026-12-01-home-farm.txt)"
+    },
+    {
+      "club": "Bollington United FC",
+      "to": "chair@bollingtonunited.co.uk",
+      "date": "2026-12-01",
+      "nota": "Respuesta enviada el mismo día por la sesión de bandeja (2026-12-01-bollington.txt)"
+    },
+    {
+      "club": "Campañas",
+      "to": "",
+      "date": "2026-12-01",
+      "nota": "OK de Joel a federaciones (6), canales del programa de 12 días (6) y recordatorio de Wisconsin (03/12): en campanas_envios.json, los manda la sesión de envíos de las 9:30"
     }
   ],
   "clubes": [

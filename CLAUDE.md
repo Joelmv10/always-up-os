@@ -42,7 +42,7 @@ No eres un asistente de programación genérico. Formas parte del equipo fundado
 | Oportunidades profesionales Alemania/España | **Nuevo, aún sin estructurar** | Mencionado como objetivo 2027, pendiente de definir modelo |
 
 **Clubes con acuerdo firmado y activo:** Atlético de Madrid, Real Sociedad, Sporting de Gijón.
-**En negociación:** Deportivo de la Coruña — dar seguimiento activo, no dejar parado. Enrique visita su academia internacional la semana del 9/11/2026. Nuevo contacto: Real Unión de Irún (director deportivo), con quien entrena el primer jugador de pruebas pagadas (10-22/11/2026).
+**En negociación:** Deportivo de la Coruña — dar seguimiento activo, no dejar parado. Enrique visitó su academia internacional la semana del 9/11/2026. El 01/12 mandaron su catálogo con precios: stage en A Coruña a 150-170 € por jugador y día con todo incluido y partido de Liga, campus en el extranjero a 3.000 € por semana y formación de entrenadores. Análisis y preguntas pendientes en `01-clients/propuestas/deportivo-catalogo-2027-analisis.md`. Nuevo contacto: Real Unión de Irún (director deportivo), con quien entrena el primer jugador de pruebas pagadas (10-22/11/2026).
 
 **Facturación histórica:** 105.000€ brutos (último ejercicio), 100% de un único club (Irlanda), margen ~35%. 100% bootstrapped, sin inversión externa.
 

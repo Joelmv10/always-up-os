@@ -31,3 +31,21 @@ Sobre la llamada: en el equipo no hablamos francés. ¿Te va bien en inglés, o 
 2. **Después:** la ficha en PDF (en inglés si no tenemos versión en francés) y el formulario cuando esté publicado.
 3. **Enrique le pasa los vídeos al club,** que contesta en unos 5 días.
 4. **Propuesta con fecha.** Se le guarda la plaza sin cobrar nada hasta el 15/12; desde esa fecha, reserva con el 30 %.
+
+## 01/12/2026: esguince de tobillo
+William contesta que está lesionado unas 3 semanas y que después llega el parón de invierno. Grabará un partido entero cuando vuelva. Prefiere hablar en francés, pero puede intentarlo en español despacio.
+
+**Qué cambia:** ya no es la venta de enero. Su fecha realista es **marzo o abril de 2027**: vuelve a jugar en enero, graba el partido en enero o febrero y viene después. Lo mantenemos caliente sin presionar.
+
+**Respuesta para Joel (WhatsApp, español sencillo):**
+```
+¡Hola William! Siento mucho lo del tobillo. Lo primero es recuperarte bien, no hay ninguna prisa.
+
+Cuando vuelvas a jugar, un partido entero grabado con el móvil es perfecto.
+
+Para la llamada, hablamos en español despacio y después te mando todo por escrito, así lo puedes traducir con calma. ¿Te va bien la semana del 11 de enero? Te explico cómo funciona el programa y vemos qué fechas te encajan.
+
+¡Recupérate pronto!
+Joel
+```
+**Siguiente contacto:** 11/01/2027 si no ha escrito antes.

@@ -17,13 +17,15 @@
 |---|---|---|---|---|---|
 | 1 | **Greystones** (Patrick) | Team Experience de Semana Santa o junio | Enrique pregunta cómo está el club y qué pasó con el equipo de chicas, sin propuesta. La propuesta, con alternativas, va cuando tengamos las tarifas (`01-clients/propuestas/greystones-2027.md`) | Enrique | 23/11 |
 | 2 | **Gonzalo Lamas** | Campus en julio o un grupo de entrenadores | Llamada con la oferta en PDF | Joel | 24/11 |
-| 3 | **Home Farm** | Team Experience | Sin respuesta desde el 5/11. Último intento con la llamada de 15 minutos (texto B de Team Experience). 01/12: sigue esperando el OK de Joel | Turno, con el OK de Joel | 02/12 |
-| 4 | **Bollington** | Team Experience | Ha reenviado la ficha a sus equipos. Ofrecer la llamada a los entrenadores (texto B). 01/12: sigue esperando el OK de Joel | Turno, con el OK de Joel | 02/12 |
-| 5 | **William** (19, Francia) | 12 días o becas | Esperar sus vídeos y proponer el programa de 12 días | Joel | Cuando mande los vídeos |
+| 3 | **Home Farm** | Team Experience | **01/12: enviado** el texto B (llamada de 15 minutos) en su hilo, con el OK de Joel. Si no contesta, se da por cerrado hasta enero | Bandeja | 08/12 |
+| 4 | **Bollington** | Team Experience | Ha reenviado la ficha a sus equipos. **01/12: enviado** el texto B (llamada con sus entrenadores) en su hilo, con el OK de Joel | Bandeja | 08/12 |
+| 5 | **William** (19, Francia) | 12 días o becas | 01/12: esguince, 3 semanas fuera y luego parón. Fecha realista: marzo o abril. Respuesta en `01-clients/leads/william-2026-11.md` | Joel | 11/01 |
 | 6 | **Omar (gemelos)** | Becas | Valoración de David | Enrique | 23/11 |
 | 7 | **Khalil Lazrek** (club nuevo en Orlando) | Team o Coach Experience para su primer año | Mantener el contacto y volver en enero con una idea para su club | Joel | 11/01 |
 | 8 | **Shawn Burke y Pedro Sousa** | Coach Experience; Pedro también para jugadores de JUCO (12 días) | Shawn: correo del 1/12. Pedro: texto A1 de 12 días | Turno y Joel | 01/12 |
-| 9 | **EPYSA, NorCal y Eastern New York** | Coach Experience de grupo | 01/12: no salió, falta el "OK federaciones" de Joel. Paquete listo para el 02 al 04/12 | Turno, con el OK de Joel | 02/12 |
+| 9 | **6 federaciones** (EPYSA, NorCal, Nueva Jersey, Connecticut, Carolina del Norte, Maryland) | Coach Experience de grupo | 01/12: OK de Joel. En `campanas_envios.json`: 2 el 02/12, 2 el 03/12 y 2 el 04/12, con recordatorio a los 5 días laborables que no sale si ya contestaron | Sesión de envíos | 02/12 |
+| 10 | **Canales del programa de 12 días** (Metropolitan FA, LigaPro, FC Monmouth, Rough Riders, Ventura County Fusion, Talentprojekt) | Programa de 12 días | 01/12: OK de Joel. Salen el 03/12, 04/12 y 08/12, con recordatorio a los 5 días. SoccerViza y AMSG, fuera (competencia y ubicación sin comprobar). Megaloudis, por LinkedIn (Joel) | Sesión de envíos | 03/12 |
+| 11 | **RC Deportivo** | Stage en A Coruña (Team Experience asequible, con partido de Liga), clinic de entrenadores, DeporCampus en EEUU | 01/12: catálogo recibido. Análisis y preguntas en `01-clients/propuestas/deportivo-catalogo-2027-analisis.md` | Enrique | 04/12 |
 
 ## 3. El reparto del trabajo
 **Claude, cada día (turno de las 7:30 y siguientes):**

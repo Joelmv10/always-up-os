@@ -68,6 +68,25 @@ def _imap():
     raise ErrorCorreo("no se pudo conectar con el servidor de correo (IMAP) tras 3 intentos: %s" % ultimo)
 
 
+def ha_contestado(para, desde=None):
+    """True si en la bandeja de entrada hay algún correo de esa dirección (01/12/2026, para no mandar recordatorios a quien ya contestó).
+    desde: fecha AAAA-MM-DD opcional; solo cuenta lo recibido ese día o después."""
+    m = _imap()
+    try:
+        m.select("INBOX", readonly=True)
+        crit = ["FROM", _q(para)]
+        if desde:
+            import datetime as _dt
+            crit += ["SINCE", _dt.date.fromisoformat(desde).strftime("%d-%b-%Y")]
+        typ, data = m.search(None, *crit)
+        return typ == "OK" and bool(data and data[0].split())
+    finally:
+        try:
+            m.logout()
+        except Exception:  # noqa: BLE001
+            pass
+
+
 CARPETA_ENVIADOS = "INBOX.Sent"  # la que usa Mail para esta cuenta (comprobado el 19/11/2026)
 
 
