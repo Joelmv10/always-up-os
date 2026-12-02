@@ -27,3 +27,4 @@ Cuando un club contesta con interés, o después de la llamada, se manda una pro
 |---|---|---|
 | Greystones (Irlanda) | se genera con `materiales.py greystones` | No sale de momento: Enrique les escribe primero |
 | Home Farm FC (chicas U13 a U15, Dublín) | `home-farm-2027.json` | Borrador de modelo. Si contestan, se ajusta con Joel y sale solo con su OK |
+| St Kevin's FC (Dublín) | `st-kevins-2027.json` | 02/12: PDF listo con precios por defecto. Falta el precio de Joel y Enrique y lo que conteste Alan (edades y fechas) |

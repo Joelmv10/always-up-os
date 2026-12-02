@@ -655,6 +655,28 @@ UNIVERSIDADES = [
          "I saw the team traveled to Iceland, Belgium and France in 2025, with games in Iceland and Belgium. A trip in 2028 could take the players to Spain, training at the clubs themselves in Madrid and San Sebastián, as a preseason.",
          "Viaje de una semana al final del curso 2024-25: Islandia, Bélgica y París, con partidos en Islandia y Bélgica (ganaron en Bélgica), con Brian McGrane (oswego.edu, 27/8/2025). D3: próxima ventana, 2028.",
          "oswegolakers.com/sports/womens-soccer/coaches / acquia-prod.oswego.edu/news/node/25471", D(2026, 12, 18)),
+    # Tanda 8 (02/12/2026, turno diario): correos leídos en la página de entrenadores de 2026 (o el directorio de atletismo) de cada universidad;
+    # los cinco dominios tienen MX (dns.google, 02/12). Email 1 el 11 y 12/01/2027: el 7 y el 8/01 ya llevan 12 correos cada uno (follow-ups movidos por Navidad).
+    _uni("tuftwsoc", "Tufts University (Women's Soccer)", "Tufts", "martha.whiting@tufts.edu", "Whiting", "Martha Whiting (Head Coach, Women's Soccer)", "Massachusetts", "NCAA D3",
+         "Congratulations on the season: unbeaten in the NESCAC regular season, a 5-1 win over Messiah, and back in the NCAA tournament after last year's Final Four. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 14-2-3, 7-0-3 en la liga regular de la NESCAC, 5-1 al Messiah (n.º 5) el 5/9, final de la NESCAC perdida 1-2 en Williams y segunda ronda de la NCAA (gotuftsjumbos.com, calendario 2026). 2025: Final Four de la NCAA, la cuarta del programa, con Martha Whiting (gotuftsjumbos.com, 23/11/2025). Sin gira al extranjero localizada. D3.",
+         "gotuftsjumbos.com/sports/womens-soccer/coaches / gotuftsjumbos.com/sports/womens-soccer/schedule/2026 / gotuftsjumbos.com/news/2025/11/23/womens-soccer-sumners-overtime-tally-punches-ticket-to-ncaa-final-four-with-1-0-win-over-umw.aspx", D(2027, 1, 11)),
+    _uni("fairmsoc", "Fairfield University (Men's Soccer)", "Fairfield", "kwitkowski@fairfield.edu", "Witkowski", "Krystian Witkowski (Head Men's Soccer Coach, desde 2024)", "Connecticut", "NCAA D1",
+         "I saw the team won 1-0 at UConn in August and went 8-2 in Metro Conference play this season. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 1-0 en UConn el 27/8 (gol de Cristiano Carlos), 10-4-3 y 8-2 en la Metro Conference; cayó 0-1 en Merrimack el 11/11 en el torneo de la conferencia (fairfieldstags.com). Witkowski, 3.ª temporada. El baloncesto femenino de Fairfield hizo gira por Portugal y España en 2026: la universidad ya organiza giras. Sin gira de fútbol localizada.",
+         "fairfieldstags.com/sports/mens-soccer/coaches / fairfieldstags.com/news/2026/8/27/mens-soccer-picks-up-win-at-uconn.aspx / fairfieldstags.com/sports/mens-soccer/schedule/2026", D(2027, 1, 11)),
+    _uni("ucfwsoc", "University of Central Florida (Women's Soccer)", "UCF", "trsahaydak@athletics.ucf.edu", "Sahaydak", "Tiffany Roberts Sahaydak (Head Coach, Women's Soccer, 7.ª temporada)", "Florida", "NCAA D1",
+         "Congratulations on a second straight NCAA tournament, after regular season wins over LSU, Colorado and West Virginia. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: segunda NCAA seguida (24.ª de su historia), con victorias sobre LSU (n.º 21), Colorado (n.º 17) y West Virginia (n.º 12); primera ronda en Florida State el 20/11 (ucf.edu). Ojo: el asociado es Tim Sahaydak; el saludo va a ella porque el correo es el suyo. Sin gira al extranjero localizada.",
+         "ucfknights.com/staff-directory / ucf.edu/news/ucf-womens-soccer-bound-for-2026-ncaa-tournament/", D(2027, 1, 11)),
+    _uni("drewwsoc", "Drew University (Women's Soccer)", "Drew", "rgoon@drew.edu", "Goon", "Ray Goon (Head Women's Soccer Coach)", "Nueva Jersey", "NCAA D3",
+         "I saw the program has made several international tours, including Switzerland, Germany, Austria, Italy and France in 2019, with two Women's World Cup games in Nice. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "Gira de 13 días del 11 al 23/6/2019 por Suiza, Alemania, Austria, Italia y Francia, con tres amistosos y dos partidos del Mundial femenino en Niza; sexta gira internacional con Christa Racine (drewrangers.com, 7/6/2019). El entrenador actual es Ray Goon: el texto habla del programa. D3.",
+         "drewrangers.com/sports/womens-soccer/coaches / drewrangers.com/news/2019/6/7/womens-soccer-to-make-european-tour.aspx", D(2027, 1, 12)),
+    _uni("muhlmsoc", "Muhlenberg College (Men's Soccer)", "Muhlenberg", "seantopping@muhlenberg.edu", "Topping", "Sean Topping (Head Men's Soccer Coach)", "Pensilvania", "NCAA D3",
+         "I saw the team's preseason tour of Portugal in August 2025, from Coimbra and Porto to Lisbon, with a 3-0 win over CD Sobrado. A trip in 2028 could take the players to Spain, training at the clubs themselves in Madrid and San Sebastián, as a preseason.",
+         "Pretemporada en Portugal en agosto de 2025: Coimbra, Oporto, Nazaré y Lisboa, 3-0 al Clube Desportivo Sobrado en el segundo partido (muhlenbergsports.com, 12/8/2025). D3: próxima ventana, 2028, y el texto solo habla de 2028.",
+         "muhlenbergsports.com/sports/mens-soccer/coaches / muhlenbergsports.com/news/2025/8/12/mule-mens-soccer-in-portugal-part-2.aspx", D(2027, 1, 12)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 
@@ -834,7 +856,7 @@ def build_sends():
             fu1 = fu1.replace("in case it got buried.", "in case it got buried. Sorry for switching to English, I don't speak French. We can talk in English or Spanish, whichever is easier for you.")
         rows.append(dict(date=ajusta(f1, us), club=p["club"], kind="Follow-up 1", to=p["to"], subj=subj_re, body=fu1,
                          how=HOW_FU, tz=p["tz"], key=p["key"]))
-        if p["key"] == "homefarm":  # respondió el 5/11: se para la cadencia automática
+        if p["key"] in ("homefarm", "stkevins"):  # contestaron (Home Farm el 5/11; St Kevin's, Alan Caffrey, el 2/12): se para la cadencia automática
             continue
         rows.append(dict(date=ajusta(f1 + dt.timedelta(days=7), us), club=p["club"], kind="Follow-up 2", to=p["to"], subj=subj_re,
                          body=t["FU2"].format(**sg), how=HOW_FU, tz=p["tz"], key=p["key"]))
@@ -894,7 +916,7 @@ LI_ADELANTO = {"Jeff Oleck": D(2026, 11, 11), "Iain Scott": D(2026, 11, 11),
 
 
 LUNES_A_VIERNES_DESDE = D(2026, 11, 19)  # 18/11: Joel pide más alcance; desde el 19/11 se envía de lunes a viernes (máx. CAP_DIA al día)
-CERRADO_HASTA = D(2026, 11, 27)  # 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
+CERRADO_HASTA = D(2026, 12, 1)  # 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
 
 
 def nivela(rows, fijos=None, cerrado_hasta=None):

@@ -1472,6 +1472,24 @@
       "task": "Iniciar sesión en Google en el navegador de la app",
       "estado": "Hecho",
       "nota": "01/12: Joel inició sesión. Formulario renombrado, conectado a su hoja y guardado en la carpeta privada de Drive, compartida con su Gmail y con Enrique."
+    },
+    {
+      "date": "2026-12-02",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Turno 02/12: escribe Alan Caffrey (director técnico de St Kevin's FC), contestado el mismo día con la ficha. LinkedIn: aceptó Juan Santamaria (Cedar Stars), mensaje de clubes enviado; 5 invitaciones nuevas. Sin rebotes."
+    },
+    {
+      "date": "2026-12-02",
+      "task": "Confirmar que salieron los correos de hoy y mirar rebotes",
+      "estado": "Hecho",
+      "nota": "Europa 02/12: salieron los 6 (Ballymun, Carrigaline, Porte, Holbeach, Keadue, St Kevin's). 0 rebotes. OJO: los de América del 01/12 no salieron (la sesión no se ejecutó); reprogramados con CERRADO_HASTA = 01/12."
+    },
+    {
+      "date": "2026-12-02",
+      "task": "Pedro Sousa (Essex County College) por LinkedIn",
+      "estado": "Hecho",
+      "nota": "Texto A1 enviado por el turno el 02/12 a las 7:44, comprobado en la conversación."
     }
   ],
   "textos": [
@@ -1917,6 +1935,66 @@
       "to": "",
       "date": "2026-12-01",
       "nota": "OK de Joel a federaciones (6), canales del programa de 12 días (6) y recordatorio de Wisconsin (03/12): en campanas_envios.json, los manda la sesión de envíos de las 9:30"
+    },
+    {
+      "club": "St Kevin's FC (Dublín)",
+      "to": "alan.cskfc@gmail.com",
+      "date": "2026-12-02",
+      "nota": "Respuesta enviada el mismo día por la sesión de bandeja (2026-12-02-st-kevins.txt)"
+    },
+    {
+      "club": "Essex County College",
+      "to": "Pedro Sousa",
+      "date": "2026-12-02",
+      "nota": "02/12: texto A1 (programa de 12 días) por LinkedIn."
+    },
+    {
+      "club": "Cedar Stars Academy",
+      "to": "Juan Santamaria",
+      "date": "2026-12-02",
+      "nota": "Aceptó el 01/12 (VP & Sporting Director). 02/12: mensaje de clubes de la columna F enviado por LinkedIn."
+    },
+    {
+      "club": "Ballistic United",
+      "to": "Brady Taylor, Kevin Crow",
+      "date": "2026-12-02",
+      "nota": "02/12: invitaciones sin nota (Technical Director de MLS NEXT; Technical Director of Player & Coaching Development). Pending en sus perfiles."
+    },
+    {
+      "club": "New York University (Women's Soccer) / Downtown United",
+      "to": "Werner Dasbach",
+      "date": "2026-12-02",
+      "nota": "02/12: invitación sin nota. Su perfil: Head Coach, Women's Soccer at NYU (también entrena en Downtown United). Si acepta: texto de universidades (Coach Levine) o uno propio, con el OK de Joel."
+    },
+    {
+      "club": "Belmont United",
+      "to": "Rich Williams",
+      "date": "2026-12-02",
+      "nota": "02/12: invitación sin nota (perfil: Belmont United Soccer Club). Mensaje después de su Email 1 del 10/12."
+    },
+    {
+      "club": "Boca OC",
+      "to": "Jimmy Obleda",
+      "date": "2026-12-02",
+      "nota": "02/12: invitación sin nota (Executive Director, Boca Orange County; Director of Soccer, Canyon Hills). Mensaje después de su Email 1 del 10/12."
+    },
+    {
+      "club": "Adelphi University",
+      "to": "Chris Megaloudis",
+      "date": "2026-12-02",
+      "nota": "02/12: no aparece en LinkedIn con Adelphi (solo perfiles vacíos o de otra persona). Correo por comprobar: aupanthers.com no lo publica todavía."
+    },
+    {
+      "club": "St Kevin's FC (Dublín)",
+      "to": "Alan Caffrey",
+      "date": "2026-12-02",
+      "nota": "02/12: su perfil de LinkedIn (Dublín) dice Castleknock Celtic y Shelbourne, no St Kevin's. No se conecta hasta confirmar."
+    },
+    {
+      "club": "Larchmont Mamaroneck FC / Downtown United",
+      "to": "Ben Foster, Alex Keaney",
+      "date": "2026-12-02",
+      "nota": "02/12: no aparecen en LinkedIn."
     }
   ],
   "clubes": [

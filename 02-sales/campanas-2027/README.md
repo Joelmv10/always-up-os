@@ -22,9 +22,10 @@
 | 5 | **William** (19, Francia) | 12 días o becas | 01/12: esguince, 3 semanas fuera y luego parón. Fecha realista: marzo o abril. Respuesta en `01-clients/leads/william-2026-11.md` | Joel | 11/01 |
 | 6 | **Omar (gemelos)** | Becas | Valoración de David | Enrique | 23/11 |
 | 7 | **Khalil Lazrek** (club nuevo en Orlando) | Team o Coach Experience para su primer año | Mantener el contacto y volver en enero con una idea para su club | Joel | 11/01 |
-| 8 | **Shawn Burke y Pedro Sousa** | Coach Experience; Pedro también para jugadores de JUCO (12 días) | Shawn: correo del 1/12 (sesión de envíos de las 9:30). Pedro: texto A1 por LinkedIn, lo manda el turno el 02/12 | Turno | 02/12 |
+| 8 | **Shawn Burke y Pedro Sousa** | Coach Experience; Pedro también para jugadores de JUCO (12 días) | Shawn: correo del 1/12. Pedro: **02/12, texto A1 enviado por LinkedIn**. Esperar respuesta | Turno | 09/12 |
 | 9 | **6 federaciones** (EPYSA, NorCal, Nueva Jersey, Connecticut, Carolina del Norte, Maryland) | Coach Experience de grupo | 01/12: OK de Joel. En `campanas_envios.json`: 2 el 02/12, 2 el 03/12 y 2 el 04/12, con recordatorio a los 5 días laborables que no sale si ya contestaron | Sesión de envíos | 02/12 |
 | 10 | **Canales del programa de 12 días** (Metropolitan FA, LigaPro, FC Monmouth, Rough Riders, Ventura County Fusion, Talentprojekt) | Programa de 12 días | 01/12: OK de Joel. Salen el 03/12, 04/12 y 08/12, con recordatorio a los 5 días. SoccerViza y AMSG, fuera (competencia y ubicación sin comprobar). Megaloudis, por LinkedIn (Joel) | Sesión de envíos | 03/12 |
+| 12 | **St Kevin's FC** (Dublín, Alan Caffrey, director técnico) | Team Experience de Semana Santa o verano, y quizá Coach Experience | **02/12: nos escribe él; respuesta enviada el mismo día con la ficha.** Propuesta en PDF lista; falta fijar el precio con Enrique antes de mandarla (`01-clients/propuestas/st-kevins-2027.md`) | Joel | 04/12 |
 | 11 | **RC Deportivo** | Stage en A Coruña (Team Experience asequible, con partido de Liga), clinic de entrenadores, DeporCampus en EEUU | 01/12: catálogo recibido. Análisis y preguntas en `01-clients/propuestas/deportivo-catalogo-2027-analisis.md` | Enrique | 04/12 |
 
 ## 3. El reparto del trabajo
