@@ -393,6 +393,42 @@
       "kind": "Cierre",
       "date": "2026-11-30",
       "nota": "Enviado por Claude a las 11:30"
+    },
+    {
+      "key": "ballymun",
+      "kind": "Cierre",
+      "date": "2026-12-02",
+      "nota": "Enviado por Claude a las 04:34"
+    },
+    {
+      "key": "carrigalinejoe",
+      "kind": "Follow-up 1",
+      "date": "2026-12-02",
+      "nota": "Enviado por Claude a las 04:35"
+    },
+    {
+      "key": "porte",
+      "kind": "Cierre",
+      "date": "2026-12-02",
+      "nota": "Enviado por Claude a las 04:36"
+    },
+    {
+      "key": "holbeach_dan",
+      "kind": "Cierre",
+      "date": "2026-12-02",
+      "nota": "Enviado por Claude a las 04:37"
+    },
+    {
+      "key": "keadue",
+      "kind": "Follow-up 2",
+      "date": "2026-12-02",
+      "nota": "Enviado por Claude a las 04:38"
+    },
+    {
+      "key": "stkevins",
+      "kind": "Follow-up 1",
+      "date": "2026-12-02",
+      "nota": "Enviado por Claude a las 04:39"
     }
   ],
   "tareas": [
