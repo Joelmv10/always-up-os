@@ -25,5 +25,50 @@
   "nombre": "Dino Raso",
   "org": "Georgian Court University (NCAA D2)",
   "message_id": "<179544792740.55835.2693327057466399742@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "09:37",
+  "campana": "programa-12-dias",
+  "para": "mcorrea@caldwell.edu",
+  "nombre": "Max Correa",
+  "org": "Caldwell University (NCAA D2)",
+  "message_id": "<179622226272.50884.9582583928660473729@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "09:38",
+  "campana": "programa-12-dias",
+  "para": "jfitzgerald1@molloy.edu",
+  "nombre": "John Fitzgerald",
+  "org": "Molloy University (NCAA D2)",
+  "message_id": "<179622231142.50884.9915199022831050585@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "09:39",
+  "campana": "programa-12-dias",
+  "para": "mdibernardo@monroeu.edu",
+  "nombre": "Marcus DiBernardo",
+  "org": "Monroe University (NJCAA)",
+  "message_id": "<179622236040.50884.13892912801536755081@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "09:40",
+  "campana": "federaciones",
+  "para": "gstephenson@epysa.org",
+  "nombre": "Gary Stephenson",
+  "org": "Eastern Pennsylvania Youth Soccer",
+  "message_id": "<179622241084.50884.8612894923864608146@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "09:41",
+  "campana": "federaciones",
+  "para": "drobertson@norcalpremier.com",
+  "nombre": "David Robertson",
+  "org": "NorCal Premier Soccer",
+  "message_id": "<179622245889.50884.7596176897553678178@alwaysup.es>"
  }
 ]
