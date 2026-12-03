@@ -70,5 +70,50 @@
   "nombre": "David Robertson",
   "org": "NorCal Premier Soccer",
   "message_id": "<179622245889.50884.7596176897553678178@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "08:49",
+  "campana": "federaciones",
+  "para": "coach@njyouthsoccer.com",
+  "nombre": "Rick Meana",
+  "org": "New Jersey Youth Soccer",
+  "message_id": "<179630577380.61032.12358189881309060510@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "08:50",
+  "campana": "federaciones",
+  "para": "courtney@cjsa.org",
+  "nombre": "Courtney Leone",
+  "org": "Connecticut Junior Soccer Association",
+  "message_id": "<179630582200.61032.9746719865262017248@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "08:51",
+  "campana": "canales-12-dias",
+  "para": "metropolitan.football@gmail.com",
+  "nombre": "Jorge Silvetti",
+  "org": "Metropolitan Football Academy (Puerto Rico)",
+  "message_id": "<179630587059.61032.13274943382185429716@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "08:52",
+  "campana": "canales-12-dias",
+  "para": "info@prslprosoccer.com",
+  "nombre": "Edmilson da Silva",
+  "org": "LigaPro Puerto Rico",
+  "message_id": "<179630591843.61032.16759454280452745606@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "08:52",
+  "campana": "wisconsin-recordatorio",
+  "para": "wisinternationalsoccer@gmail.com",
+  "nombre": "Wisconsin International",
+  "org": "Wisconsin International Soccer",
+  "message_id": "<179630596878.61032.1658563093122664360@alwaysup.es>"
  }
 ]
