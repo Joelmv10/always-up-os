@@ -717,10 +717,10 @@ PROG_PRECIO = "2.300 €"
 PROG_TXT = {
     "es": dict(
         file="Always-Up-Programa-12-dias-Real-Union.pdf", title="ENTRENA EN ESPAÑA", mini="PROGRAMA DE 12 DÍAS",
-        tag="12 días entrenando en el Real Unión de Irún, club fundador de LaLiga en 1929, para jugadores de 18 años o más.",
+        tag="Muestra tu nivel en España. Por ejemplo: 12 días entrenando en el Real Unión de Irún, club fundador de LaLiga en 1929.",
         intro="Para jugadores que terminan la universidad o quieren dar el salto al fútbol europeo. Vives 12 días como un jugador más: entrenas con el club, "
               "conoces cómo se trabaja en España y vuelves con vídeo e informe de tu nivel. Nosotros nos ocupamos de todo lo demás.",
-        chips=["18 años o más", "Fin de la universidad", "Salto a Europa", "Desde enero de 2027"],
+        chips=["Varios clubes", "Los días que quieras", "Salto a Europa", "Desde enero de 2027"],
         h_inc="Qué incluye",
         inc=[("12 días entrenando con el club,", "con su cuerpo técnico y en el grupo que encaje con tu nivel."),
              ("Alojamiento y pensión completa", "en el piso del club, compartido con otros jugadores."),
@@ -733,7 +733,8 @@ PROG_TXT = {
         steps=[("Nos mandas tu vídeo", "Partidos recientes y tu currículum deportivo."), ("El club valida tu nivel", "Te decimos en unos días si encajas y en qué grupo."),
                ("Reservas tu plaza", "Eliges las fechas y reservas con una señal."), ("Vienes a entrenar", "Te recogemos en el aeropuerto y te acompañamos.")],
         h_know="Lo que tienes que saber",
-        know=[("No es una prueba ni un contrato.", "Vienes a entrenar y a aprender. Si el club quiere evaluarte, te lo dirá: es gratis y lo decide el club."),
+        know=[("El club te ve entrenar cada día.", "Es una oportunidad real de enseñar lo que vales delante de un club español. No hay contratos prometidos: lo que pase después lo decide el club."),
+              ("Otros clubes y otras duraciones.", "El Real Unión es un ejemplo: buscamos clubes según tu nivel, y puedes entrenar en varios, por ejemplo 20 días en distintos equipos. Para menores de 18, estancias de formación."),
               ("Plazas limitadas cada mes.", "Pocos jugadores a la vez, para que entrenes de verdad con el grupo."),
               ("Seguro:", "el del club cubre el campo y sus instalaciones; tú traes un seguro médico internacional."),
               ("Visado:", "EEUU y casi toda América Latina no lo necesitan para estancias cortas.")],
@@ -741,10 +742,10 @@ PROG_TXT = {
         cta1="¿Te interesa? Escríbeme y lo vemos.", cta2="WhatsApp +1 (814) 329 1929  ·  joel.martinez@alwaysup.es  ·  Joel Martinez, Always Up"),
     "en": dict(
         file="Always-Up-12-Day-Program-Real-Union.pdf", title="TRAIN IN SPAIN", mini="12-DAY PROGRAM",
-        tag="12 days training at Real Unión de Irún, a founding club of LaLiga in 1929, for players aged 18 and over.",
+        tag="Show your level in Spain. For example: 12 days training at Real Unión de Irún, a founding club of LaLiga in 1929.",
         intro="For players finishing college or looking to take the step into European football. For 12 days you live like one of the squad: you train with the club, "
               "see how football is coached in Spain and leave with video and a report on your level. We take care of everything else.",
-        chips=["18 and over", "Finishing college", "Next step in Europe", "From January 2027"],
+        chips=["Several clubs", "As many days as you want", "Next step in Europe", "From January 2027"],
         h_inc="What's included",
         inc=[("12 days training with the club,", "with their coaching staff, in the group that fits your level."),
              ("Accommodation and full board", "in the club's shared flat with other players."),
@@ -757,7 +758,8 @@ PROG_TXT = {
         steps=[("Send us your video", "Recent games and your playing CV."), ("The club checks your level", "Within a few days we tell you if you fit and in which group."),
                ("Book your place", "Pick your dates and book with a deposit."), ("Come and train", "We pick you up at the airport and look after you.")],
         h_know="Good to know",
-        know=[("It's not a trial or a contract.", "You come to train and learn. If the club wants to assess you to stay, they'll tell you: that assessment is free and only the club decides."),
+        know=[("The club sees you train every day.", "It's a real chance to show what you can do in front of a Spanish club. No contract is promised: what happens next is the club's decision."),
+              ("Other clubs and lengths.", "Real Unión is one example: we find clubs that fit your level, and you can train with several, for example 20 days with different teams. Development stays for under 18s."),
               ("Limited places each month.", "The club takes few players at a time, so you really train with the group."),
               ("Insurance:", "the club's policy covers anything on the pitch and at its facilities. You bring international medical insurance for common illness."),
               ("Visa:", "for short stays, many passports (US and most of Latin America) don't need one. We'll confirm it for yours.")],
