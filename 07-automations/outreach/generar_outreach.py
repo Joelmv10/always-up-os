@@ -677,6 +677,41 @@ UNIVERSIDADES = [
          "I saw the team's preseason tour of Portugal in August 2025, from Coimbra and Porto to Lisbon, with a 3-0 win over CD Sobrado. A trip in 2028 could take the players to Spain, training at the clubs themselves in Madrid and San Sebastián, as a preseason.",
          "Pretemporada en Portugal en agosto de 2025: Coimbra, Oporto, Nazaré y Lisboa, 3-0 al Clube Desportivo Sobrado en el segundo partido (muhlenbergsports.com, 12/8/2025). D3: próxima ventana, 2028, y el texto solo habla de 2028.",
          "muhlenbergsports.com/sports/mens-soccer/coaches / muhlenbergsports.com/news/2025/8/12/mule-mens-soccer-in-portugal-part-2.aspx", D(2027, 1, 12)),
+    # Tanda 9 (03/12/2026): correos leídos (enlace mailto) en la página de entrenadores de 2026 de cada universidad; los siete dominios tienen MX
+    # (dns.google, 03/12). Email 1 el 13/01/2027 (6 huecos libres) y el 14/01. Ninguno tiene gira al extranjero localizada: el dato es de la temporada 2026.
+    # Amherst y Flagler juegan la Final Four esta semana (4/12 y 3-5/12): antes del 13/01, revisar si ganaron el título y ajustar el primer párrafo.
+    _uni("willwsoc", "Williams College (Women's Soccer)", "Williams", "ser3@williams.edu", "Raymond", "Sarah Raymond (Head Coach, Women's Soccer, 7.ª temporada)", "Massachusetts", "NCAA D3",
+         "Congratulations on the NESCAC title in November, 2-1 over Tufts in the final, and the NCAA first round win over Penn State Harrisburg. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 15-3-1, campeonas de la NESCAC el 8/11 (2-1 a Tufts, n.º 3), 4-0 a Penn State Harrisburg en la primera ronda de la NCAA y 1-3 en William Smith en la segunda (ephsports.williams.edu, calendario 2026). Sin gira al extranjero localizada. D3.",
+         "ephsports.williams.edu/sports/womens-soccer/coaches / ephsports.williams.edu/sports/womens-soccer/schedule/2026", D(2027, 1, 13)),
+    _uni("amhmsoc", "Amherst College (Men's Soccer)", "Amherst", "jserpone@amherst.edu", "Serpone", "Justin Serpone (Head Coach, Men's Soccer)", "Massachusetts", "NCAA D3",
+         "Congratulations on reaching the NCAA Final Four this season, after a 5-4 overtime win over Messiah and a 1-0 win at Williams in the quarterfinal. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: final de la NESCAC perdida 0-1 con Tufts; en la NCAA, 5-1 a Stevens, 5-4 en la prórroga a Messiah, Case Western por penaltis y 1-0 en Williams en cuartos. Semifinal con St. Olaf el 4/12 en Columbus (athletics.amherst.edu, calendario 2026). Revisar el resultado antes del 13/01. Sin gira al extranjero localizada. D3.",
+         "athletics.amherst.edu/sports/mens-soccer/coaches / athletics.amherst.edu/sports/mens-soccer/schedule/2026", D(2027, 1, 13)),
+    _uni("hofmsoc", "Hofstra University (Men's Soccer)", "Hofstra", "stephen.roche@hofstra.edu", "Roche", "Stephen Roche (Head Coach, Men's Soccer)", "Nueva York", "NCAA D1",
+         "I saw the team reached the CAA final in November, after a 1-0 win at Stony Brook in the semifinal. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 11-5-4; en el torneo de la CAA, 3-2 a Drexel, 1-0 en Stony Brook en semifinales y 0-4 con Charleston (n.º 3) en la final del 14/11 (gohofstra.com, calendario 2026). Sin gira al extranjero localizada.",
+         "gohofstra.com/sports/mens-soccer/coaches / gohofstra.com/sports/mens-soccer/schedule/2026", D(2027, 1, 13)),
+    _uni("fordmsoc", "Fordham University (Men's Soccer)", "Fordham", "cacquista@fordham.edu", "Acquista", "Carlo Acquista (Head Coach, Men's Soccer)", "Nueva York", "NCAA D1",
+         "I saw the team reached the Atlantic 10 final in November, winning at George Mason and then 5-2 at Duquesne in the semifinal. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 8-8-2; en el torneo de la Atlantic 10, 1-0 en George Mason (n.º 3), 5-2 en Duquesne (n.º 1) y 1-2 en Saint Louis en la final del 14/11 (fordhamsports.com, calendario 2026). Sin gira al extranjero localizada.",
+         "fordhamsports.com/sports/mens-soccer/coaches / fordhamsports.com/sports/mens-soccer/schedule/2026", D(2027, 1, 13)),
+    _uni("lynnmsoc", "Lynn University (Men's Soccer)", "Lynn", "jrootes@lynn.edu", "Rootes", "John Rootes (Head Coach, Men's Soccer)", "Florida", "NCAA D2",
+         "Congratulations on the Sunshine State Conference title, 3-2 at Florida Southern in the final, and the NCAA first round win over Auburn Montgomery. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 9-4-6; campeón del torneo de la SSC (2-0 en Barry, 4-3 a Rollins y 3-2 en Florida Southern el 8/11), 3-1 a Auburn Montgomery en la primera ronda de la NCAA y 0-4 en Flagler (lynnfightingknights.com, calendario 2026). Sin gira al extranjero localizada. D2: sin la frase de la regla de D1.",
+         "lynnfightingknights.com/sports/mens-soccer/coaches / lynnfightingknights.com/sports/mens-soccer/schedule/2026", D(2027, 1, 13)),
+    _uni("flagmsoc", "Flagler College (Men's Soccer)", "Flagler", "tcoombes@flagler.edu", "Coombes", "Thomas Coombes (Head Men's Soccer Coach)", "Florida", "NCAA D2",
+         "Congratulations on the Peach Belt title and on reaching the Division II Final Four in Kansas City. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 16-1-5; campeón del torneo de la Peach Belt (1-0 a North Georgia el 7/11); en la NCAA, 4-0 a Lynn, Francis Marion por penaltis y 3-2 a Emory & Henry en cuartos. Semifinal con Fort Hays State el 3/12 en Kansas City (flaglerathletics.com, calendario 2026). Revisar el resultado antes del 13/01. Sin gira al extranjero localizada. D2.",
+         "flaglerathletics.com/sports/mens-soccer/coaches / flaglerathletics.com/sports/mens-soccer/schedule/2026", D(2027, 1, 13)),
+    _uni("willmsoc", "Williams College (Men's Soccer)", "Williams", "ss40@williams.edu", "Siebert", "Steffen Siebert (Head Coach, Men's Soccer)", "Massachusetts", "NCAA D3",
+         "Congratulations on the run to the NCAA quarterfinals this season, with the overtime win over Johns Hopkins and a 3-2 win over Trinity in the Sweet 16. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 14-3-3; en la NCAA, 6-0 a John Jay, 2-1 en la prórroga a Johns Hopkins, 3-2 a Trinity (Texas) en octavos y 0-1 con Amherst en cuartos el 22/11 (ephsports.williams.edu, calendario 2026). Sin gira al extranjero localizada. D3. Va el 14/01 para no coincidir con el correo al femenino.",
+         "ephsports.williams.edu/sports/mens-soccer/coaches/2026 / ephsports.williams.edu/sports/mens-soccer/schedule/2026", D(2027, 1, 14)),
+    _uni("sbumsoc", "Stony Brook University (Men's Soccer)", "Stony Brook", "ryan.anatol@stonybrook.edu", "Anatol", "Ryan Anatol (Men's Soccer Head Coach)", "Nueva York", "NCAA D1",
+         "I saw the team lost only twice this season, including a 6-0 win over Northeastern in October. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 9-2-6 (derrotas solo en Drexel y con Hofstra en la semifinal de la CAA), 3-0 en Hofstra el 3/10 y 6-0 a Northeastern el 30/10 (stonybrookathletics.com, calendario 2026). Sin gira al extranjero localizada. Va el 14/01, separado del correo a Hofstra.",
+         "stonybrookathletics.com/sports/mens-soccer/coaches / stonybrookathletics.com/sports/mens-soccer/schedule/2026", D(2027, 1, 14)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 
@@ -916,7 +951,7 @@ LI_ADELANTO = {"Jeff Oleck": D(2026, 11, 11), "Iain Scott": D(2026, 11, 11),
 
 
 LUNES_A_VIERNES_DESDE = D(2026, 11, 19)  # 18/11: Joel pide más alcance; desde el 19/11 se envía de lunes a viernes (máx. CAP_DIA al día)
-CERRADO_HASTA = D(2026, 12, 1)  # 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
+CERRADO_HASTA = D(2026, 12, 3)  # 03/12 (turno): la sesión de envíos arrancó a las 8:40 (Mac dormido) con el generador anterior y mandó 11 (los del 03 y parte del 04/12); los 7 que quedan (Tampa Bay, Buffalo, Fort Lauderdale, Downtown United x2, IFA FU1 y el cierre de Hastings) pasan al 04/12. Antes: el 02/12 se cerró con lo que salió (6 de Europa y 5 de América, tope de 12); Tampa Bay United, Buffalo, Fort Lauderdale United, Downtown United (Werner Dasbach) y el FU1 de IFA van a los siguientes huecos. 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
 
 
 def nivela(rows, fijos=None, cerrado_hasta=None):

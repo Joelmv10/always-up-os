@@ -459,6 +459,72 @@
       "kind": "Email 1",
       "date": "2026-12-02",
       "nota": "Enviado por Claude a las 09:37"
+    },
+    {
+      "key": "bethesda",
+      "kind": "Follow-up 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:41"
+    },
+    {
+      "key": "cincyunited",
+      "kind": "Follow-up 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:42"
+    },
+    {
+      "key": "lvcmsoc",
+      "kind": "Email 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:42"
+    },
+    {
+      "key": "jaguars",
+      "kind": "Email 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:43"
+    },
+    {
+      "key": "nj14",
+      "kind": "Follow-up 2",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:44"
+    },
+    {
+      "key": "nysc",
+      "kind": "Follow-up 2",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:45"
+    },
+    {
+      "key": "smcwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:46"
+    },
+    {
+      "key": "sockers",
+      "kind": "Email 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:47"
+    },
+    {
+      "key": "unitedpdx",
+      "kind": "Follow-up 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:47"
+    },
+    {
+      "key": "walnut",
+      "kind": "Email 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:48"
+    },
+    {
+      "key": "ycpwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-03",
+      "nota": "Enviado por Claude a las 08:49"
     }
   ],
   "tareas": [
@@ -1520,6 +1586,12 @@
       "task": "Pedro Sousa (Essex County College) por LinkedIn",
       "estado": "Hecho",
       "nota": "Texto A1 enviado por el turno el 02/12 a las 7:44, comprobado en la conversación."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "Investigar 25 contactos nuevos con correo comprobado para la cola",
+      "estado": "Hecho",
+      "nota": "Tanda 9: 8 universidades (Williams F y M, Amherst, Hofstra, Fordham, Lynn, Flagler, Stony Brook), Email 1 el 13 y el 14/01. Validador OK."
     }
   ],
   "textos": [
@@ -2025,6 +2097,24 @@
       "to": "Ben Foster, Alex Keaney",
       "date": "2026-12-02",
       "nota": "02/12: no aparecen en LinkedIn."
+    },
+    {
+      "club": "Hofstra University (Men's Soccer)",
+      "to": "Stephen Roche",
+      "date": "2026-12-03",
+      "nota": "03/12: invitación sin nota (Head Soccer Coach at Hofstra University). Tanda 9, Email 1 el 13/01."
+    },
+    {
+      "club": "Fordham University (Men's Soccer)",
+      "to": "Carlo Acquista",
+      "date": "2026-12-03",
+      "nota": "03/12: invitación sin nota (Head Coach, Mens Soccer @ Fordham). Tanda 9, Email 1 el 13/01."
+    },
+    {
+      "club": "Adelphi University",
+      "to": "Chris Megaloudis",
+      "date": "2026-12-03",
+      "nota": "03/12: correo comprobado en aupanthers.com (cmegaloudis@adelphi.edu). Sustituye a la nota del 02/12. E3 por correo pendiente del OK de Joel."
     }
   ],
   "clubes": [
