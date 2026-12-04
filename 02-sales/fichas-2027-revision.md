@@ -26,10 +26,10 @@
 ### Común a todas
 | # | Pregunta | Recomendación de Claude |
 |---|---|---|
-| C1 | **Cargo de Joel en las fichas y firmas:** hoy se mezclan "Founder", "Co-founder" y "Director de Operaciones" | "Joel Martinez, Co-founder" en fichas y firmas; Enrique, "Founder & CEO" (`04-marketing/datos-publicos-always-up.md`) |
+| C1 | ~~Cargos~~ | **Resuelto (Joel, 04/12):** en las fichas no van cargos, solo "Joel Martinez, Always Up" en el contacto |
 | C2 | **Condiciones de reserva iguales para todo:** señal, pagos y cancelación | 30 % al reservar y el resto 30 días antes. Cancelación según el Anexo B de `00-company/catalogo-productos-2027.md`. Pendiente del abogado |
 | C3 | **Teléfono de contacto:** hoy es el de EEUU de Joel (+1 814) | Mantenerlo y añadir un WhatsApp de España para clientes de Europa, si Enrique quiere |
-| C4 | **Permiso de imagen.** Varias fotos muestran menores y entrenadores de clubes cliente (portada de Team con jugadores de Greystones, portada de Coach con 3 entrenadores, portadas de Becas y del programa con jugadores de Mount Aloysius) | Confirmar con Greystones el consentimiento de los padres (estaba pendiente). Si no está, cambiar esas portadas por fotos de instalaciones o fotos propias |
+| C4 | **Resuelto (Joel, 04/12):** las fichas no son públicas; se mandan a quien pregunta. Se usan las mejores fotos. **Permiso de imagen** (sigue importando para redes). Varias fotos muestran menores y entrenadores de clubes cliente (portada de Team con jugadores de Greystones, portada de Coach con 3 entrenadores, portadas de Becas y del programa con jugadores de Mount Aloysius) | Confirmar con Greystones el consentimiento de los padres (estaba pendiente). Si no está, cambiar esas portadas por fotos de instalaciones o fotos propias |
 
 ### Team Experience
 | # | Pregunta | Para qué |
@@ -92,14 +92,29 @@
 | **15/12** | **Fichas oficiales 2027**: en el Drive, en la web y en la bandeja para responder a clientes | Claude y Joel |
 | Desde el 15/12 | Fotos y vídeo nuevos en España (Joel allí). Con ellos, versión 2 de las fichas en enero | Joel |
 
-## 5. Mensaje para Enrique (WhatsApp)
+## 5. Mensaje para Enrique (WhatsApp, 04/12; sustituye a los dos mensajes anteriores)
 ```
-Enrique, queremos tener el 15/12 todas las fichas oficiales de 2027 (Team, Coach, programa de jugadores, becas, International Program de la Real y campus), con el Depor incluido, para empezar a venderlas con la marca personal. Para cerrarlas necesito que me confirmes esto el 09/12 en nuestra sesión:
-1. Precios desde de cada club para equipos (Atlético 5 y 7 días, Real, Sporting y Depor) y para entrenadores.
-2. Si podemos poner ya al Depor con su escudo y fotos, y si está firmado que los clientes que les llevemos son nuestros.
-3. Qué clubes del programa de jugadores podemos nombrar, cómo cobramos por días y por varios clubes, y qué hacemos con menores.
-4. Plazas gratis para entrenadores de cada equipo, qué incluye y qué no, y condiciones de reserva y cancelación.
-5. Si tenemos permiso de los padres de Greystones para usar sus fotos.
-6. Si la Real nos deja vender el International Program con su nombre.
-Te mando el documento con todo detallado.
+Enrique, quiero dejar cerradas todas las fichas y los precios de 2027 antes del 15/12 para empezar a vender con la marca personal. Necesito esto (si no puedes antes, lo vemos el 09/12):
+
+PRECIOS (lo que nos cobra cada club por jugador, mejor 5 y 7 días)
+1. Atlético: 5 días y 4 noches en residencia. Solo tenemos el de 7 días (1.600 €).
+2. Real Sociedad: ¿sigue en 2027 el "Soccer Stage" de Zubieta (850 € los 5 días con alojamiento, 500 € los 3 días)? ¿Y 7 días?
+3. Sporting: 5 y 7 días con residencia en Mareo (me vale lo que pagó Greystones).
+4. Depor: el 150-170 € al día ya lo tenemos. ¿Cuánto en verano, sin partido?
+5. Entrenadores (Coach Experience): el Atlético cobra 250 € al día. ¿Dónde duermen y cuánto? ¿Tienen tarifa de entrenadores la Real, el Sporting y el Depor?
+6. Nuestros costes por jugador fuera del club: traslados del aeropuerto, seguro de viaje y coordinador.
+7. Entrenadores que vienen con el equipo: ¿algún club regala plaza (1 por cada 15 jugadores)? Si no, la pagamos nosotros y el margen baja del 35 % a un 31 %.
+
+PROGRAMA DE JUGADORES
+8. ¿Qué clubes podemos nombrar y cuánto cobra cada uno por semana?
+9. ¿Podemos ofrecer algo más que entrenamientos (por ejemplo, jugar un amistoso con el club)?
+10. Menores: ¿con qué club, desde qué edad, dónde duermen y quién los cuida?
+11. Real Unión: dijeron que mandaban el acuerdo hace 3 días. ¿Les llamas?
+
+MARCA Y FOTOS
+12. Depor: ¿podemos poner su escudo y nombrarlo en fichas y redes? ¿Nos han mandado fotos de sus instalaciones y campos? Si no, ¿se las pedimos?
+13. Real Sociedad: ¿podemos vender el International Program con su nombre y escudo ("Real Sociedad International Club") o lo presentamos sin nombre?
+14. En el Drive tenemos fotos de Greystones, la Real, el Sporting y Adrián. Faltan el Atlético, el Depor, el Real Unión (los vídeos que grabaste allí) y las residencias del Atlético y del Sporting. ¿Tienes carpetas de fotos de clubes que yo no tenga? ¿Pedimos fotos oficiales a algún club?
+
+Te mando el documento con las opciones y los precios de cada club.
 ```
