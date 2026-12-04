@@ -1592,6 +1592,54 @@
       "task": "Investigar 25 contactos nuevos con correo comprobado para la cola",
       "estado": "Hecho",
       "nota": "Tanda 9: 8 universidades (Williams F y M, Amherst, Hofstra, Fordham, Lynn, Flagler, Stony Brook), Email 1 el 13 y el 14/01. Validador OK."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "Chris Megaloudis (Adelphi) por LinkedIn: mensaje E3",
+      "estado": "Saltado",
+      "nota": "No está en LinkedIn. Su correo sí está en aupanthers.com: el E3 por correo espera el OK de Joel (informe del 03/12)."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Turno de las 7:30: sin respuestas nuevas (solo la de Cincinnati del 03/12, ya contestada). Aceptó Ray Selvadurai en LinkedIn."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Confirmar que salieron los correos de hoy y mirar rebotes",
+      "estado": "Hecho",
+      "nota": "Rebotes revisados a las 7:45 (0 en 22 horas). Los envíos de las 9:30 los comprueba la sesión de envíos."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Ficha «Team Experience en el RC Deportivo»",
+      "estado": "Hecho",
+      "nota": "02-sales/ficha-team-experience-deportivo.md: 5 y 7 días, Semana Santa y verano, quién se encarga de qué y texto en inglés. Sin precio (Enrique, 09/12) y no sale hasta el acuerdo con el Depor."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Plan maestro de ventas 2027, versión 2",
+      "estado": "Saltado",
+      "nota": "Faltan los precios de Enrique (sesión del 09/12). Se hace después."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Revisar el tope de correos",
+      "estado": "Hecho",
+      "nota": "Semana del 30/11: 35 correos y 0 rebotes (1 de 61 desde el 19/11). Se mantiene en 12: el límite real es la cola de prospectos, no el tope."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "LinkedIn: conectar con Brady Taylor",
+      "estado": "Hecho",
+      "nota": "Invitado el 02/12 junto con Kevin Crow (Ballistic United)."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Actualizar el CRM con lo que ha pasado esta semana",
+      "estado": "Hecho",
+      "nota": "registro.json al día y Excel regenerado por el turno."
     }
   ],
   "textos": [
@@ -2121,6 +2169,24 @@
       "to": "RHands@cincinnatiunitedsc.com",
       "date": "2026-12-03",
       "nota": "Respuesta enviada el mismo día por la sesión de bandeja (2026-12-03-cincinnati-united.txt)"
+    },
+    {
+      "club": "Manhattan Soccer Club",
+      "to": "Ray Selvadurai",
+      "date": "2026-12-04",
+      "nota": "Aceptó el 03/12 (Director of Coaching, Manhattan SC). 04/12: mensaje de clubes de la columna F enviado por LinkedIn a las 7:43 y comprobado en Mensajes."
+    },
+    {
+      "club": "Lynn University (Men's Soccer)",
+      "to": "John Rootes",
+      "date": "2026-12-04",
+      "nota": "04/12: invitación sin nota (Soccer Coach at Lynn University). Tanda 9, Email 1 el 14/01. Confirmada en Enviadas."
+    },
+    {
+      "club": "Tanda 9 (Williams, Amherst, Flagler, Stony Brook)",
+      "to": "Sarah Raymond, Steffen Siebert, Justin Serpone, Thomas Coombes, Ryan Anatol",
+      "date": "2026-12-04",
+      "nota": "04/12: sin perfil localizable (búsqueda de LinkedIn limitada por el aviso de Premium; WebSearch no encuentra sus perfiles). Solo correo."
     }
   ],
   "clubes": [
