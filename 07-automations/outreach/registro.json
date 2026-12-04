@@ -1640,6 +1640,12 @@
       "task": "Actualizar el CRM con lo que ha pasado esta semana",
       "estado": "Hecho",
       "nota": "registro.json al día y Excel regenerado por el turno."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "Envíos América 9:30",
+      "estado": "Saltado",
+      "nota": "No salió ninguno de los 8 de outreach: Downtown United aparece dos veces (follow-up 1 retenido por posible respuesta del club y Email 1 nuevo a Werner Dasbach). El script no permite quitar uno solo y la regla es no enviar. Pendiente: Joel mira la bandeja de Downtown United y decide si Werner sale. Los otros 7 (Clemson, Fort Lauderdale, IFA FU1, Ithaca, Tampa Bay, Trine, Buffalo) pasan al siguiente día de envío. Campaña: salieron John Trice (NC Soccer) y Gandalf French (MSYSA). 0 rebotes."
     }
   ],
   "textos": [

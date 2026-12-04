@@ -115,5 +115,23 @@
   "nombre": "Wisconsin International",
   "org": "Wisconsin International Soccer",
   "message_id": "<179630596878.61032.1658563093122664360@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-04",
+  "hora": "09:34",
+  "campana": "federaciones",
+  "para": "john@ncsoccer.org",
+  "nombre": "John Trice",
+  "org": "North Carolina Youth Soccer",
+  "message_id": "<179639488355.83218.1476807623751147152@alwaysup.es>"
+ },
+ {
+  "fecha": "2026-12-04",
+  "hora": "09:35",
+  "campana": "federaciones",
+  "para": "Gandalf@msysa.org",
+  "nombre": "Gandalf French",
+  "org": "Maryland State Youth Soccer",
+  "message_id": "<179639493233.83218.12383889117744023560@alwaysup.es>"
  }
 ]
