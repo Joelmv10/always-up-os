@@ -237,11 +237,11 @@ def build_team():
     out = f"{OUTDIR}/Always-Up-Team-Experience.pdf"; c = canvas.Canvas(out, pagesize=A4)
     c.setTitle("Always Up - Team Experience"); c.setAuthor("Always Up")
     y = f_hero(c, f"{NW}/au_p02_0.png", "TEAM EXPERIENCE",
-               "A professional football experience inside Atlético de Madrid, Real Sociedad and Real Sporting de Gijón — for team trips and pre-seasons.",
+               "A professional football experience inside Atlético de Madrid, Real Sociedad and Real Sporting de Gijón, for team trips and pre-seasons.",
                (0.5, 0.85), hh=318, g0=0.55, g1=0.92, tb=74)
     y -= 10; y = f_crest_row(c, y, "TRAINING INSIDE THE FACILITIES OF"); y -= 10
     h = para(c, "Not a camp or a tour. Your team trains where professional LaLiga academies train: official club coaches, "
-                "their methodology, their pitches and residences, and matches against academy sides — a programme built "
+                "their methodology, their pitches and residences, and matches against academy sides: a programme built "
                 "around your level, your dates and your objectives.", BODY, M, y, W-2*M); y -= h+6
     y = f_chips(c, y, ["Team trips", "Pre-seasons", "Tournament preparation", "Boys’ and girls’ teams", "U7 to amateur"]); y -= 8
     y = f_h2(c, "Why teams choose Always Up", y); cw = (W-2*M-16)/3
@@ -277,7 +277,7 @@ def build_coach():
     out = f"{OUTDIR}/Always-Up-Coach-Experience.pdf"; c = canvas.Canvas(out, pagesize=A4)
     c.setTitle("Always Up - Coach Experience"); c.setAuthor("Always Up")
     y = f_hero(c, f"{NW}/au_p13_3.png", "COACH EXPERIENCE",
-               "See how professional LaLiga academies build players — from the inside. Observe, learn and take it back to your club.",
+               "See how professional LaLiga academies build players, from the inside. Observe, learn and take it back to your club.",
                (0.5, 0.27), hh=316, g0=0.40, g1=0.68, tb=72)
     y -= 12; y = f_crest_row(c, y, "OBSERVING INSIDE THE ACADEMIES OF"); y -= 12
     h = para(c, "A professional programme for coaches and technical staff: watch official academy sessions, attend masterclasses with the clubs’ own departments and "
@@ -308,7 +308,7 @@ def build_coach():
                         (f"{NW}/au_p05_0.png", "ZUBIETA · REAL SOCIEDAD", (0.5, 0.5)), (f"{NW}/spor__DSC4176.png", "MEETING ROOMS · MAREO", (0.5, 0.5))], y, 84, "INSIDE THE CLUBS"); y -= 8
     y = f_photo_row(c, [(f"{IM}/tebro_p12_2.png", "SPORTS CITY · ATLÉTICO", (0.5, 0.5)), (f"{IM}/tebro_p10_3.png", "CENTRO DEPORTIVO ALCALÁ", (0.5, 0.5)),
                         (f"{NW}/au_p03_7.png", "MAREO · REAL SPORTING", (0.5, 0.5))], y, 76, "FACILITIES"); y -= 12
-    f_quote(c, y, 56, "Watching these teams train was a dream for our coaches.", "International club coach — Coach Experience in Madrid"); y -= 66
+    f_quote(c, y, 56, "Watching these teams train was a dream for our coaches.", "International club coach, Coach Experience in Madrid"); y -= 66
     f_steps(c, y, STEPS); y -= 66
     f_cta(c, y, 54, "Want to bring your staff to Spain?", f"Book a 20-minute planning call: {CAL}  ·  or reply to this email.")
     f_footer(c); c.showPage(); c.save(); return out
@@ -459,7 +459,7 @@ def build_deck(public):
     c.setFillColor(RED); c.rect(DM, DH-141, 46, 3.5, stroke=0, fill=1); y = DH-176
     para(c, "Many teams travel abroad. But very few experience real professional football environments.", sty("p", fontSize=16, leading=23), DM, y, 400)
     para(c, "<b>They train… They play…</b><br/><font color='#C6272F'><b>But they don’t live the game.</b></font>", sty("p2", fontSize=19, leading=28), DM, y-84, 400)
-    para(c, "At Always Up we create professional football experiences in Spain that go beyond training — inside the facilities of professional clubs, with their coaches and their methodology.", sty("p3", fontSize=12.5, leading=18, textColor=GREY), DM, y-170, 400)
+    para(c, "At Always Up we create professional football experiences in Spain that go beyond training: inside the facilities of professional clubs, with their coaches and their methodology.", sty("p3", fontSize=12.5, leading=18, textColor=GREY), DM, y-170, 400)
     if public: panel(f"{IM}/qs_p05_0.png", 500, 62, 406, 372, (0.5, 0.5), "ZUBIETA · REAL SOCIEDAD")
     else: panel(f"{NW}/au_p02_0.png", 500, 62, 406, 372, (0.5, 0.6), "FRIENDLY MATCH VS ATLÉTICO DE MADRID ACADEMY")
     c.showPage()
@@ -477,7 +477,7 @@ def build_deck(public):
     c.showPage()
 
     # 4 qué hacemos
-    chrome("What we do"); title("Five ways to experience it", sub="Each programme is tailored to your group — accommodation, meals, transport and personalised attention included.")
+    chrome("What we do"); title("Five ways to experience it", sub="Each programme is tailored to your group: accommodation, meals, transport and personalised attention included.")
     cw = (DW-2*DM-32)/3; ch = 150
     for i, (h_, b_, t_) in enumerate([("Team Experience", "Your team trains and plays inside professional academies in Spain: sessions, matches, tactical analysis, stadium visits.", "Clubs & academies"),
                                       ("Coach Experience", "Observe professional sessions, attend masterclasses and learn the methodology of professional clubs.", "Coaches & staff"),
