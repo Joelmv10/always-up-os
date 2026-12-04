@@ -4,13 +4,13 @@
 
 **1. Organizador.** Quality Servix Premium SL (marca Always Up), Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid). [NIF].
 
-**2. Qué contrata el jugador.** Un programa de entrenamiento de 12 días en un club de fútbol español (el club y el turno se indican en la confirmación), que incluye: entrenamiento con el club en el grupo que el club decida según su nivel; alojamiento en el piso del club (compartido con otros jugadores) y pensión completa; kit de entrenamiento del club (camiseta, pantalón y sudadera); recogida y despedida en el aeropuerto indicado; persona de contacto durante la estancia; grabación de dos sesiones y vídeo resumen; informe final del cuerpo técnico; ayuda con la documentación y el seguro. No incluye vuelos, gastos personales ni nada que no figure en la confirmación.
+**2. Qué contrata el jugador.** Un programa de entrenamiento en uno o varios clubes de fútbol españoles, con la duración, los clubes y las fechas que se indican en la confirmación (por ejemplo, 12 días en un club), que incluye: entrenamiento con el club en el grupo que el club decida según su nivel; alojamiento en el piso del club (compartido con otros jugadores) y pensión completa; kit de entrenamiento del club (camiseta, pantalón y sudadera); recogida y despedida en el aeropuerto indicado; persona de contacto durante la estancia; grabación de dos sesiones y vídeo resumen; informe final del cuerpo técnico; ayuda con la documentación y el seguro. No incluye vuelos, gastos personales ni nada que no figure en la confirmación.
 
-**3. Lo que no es.** No es una prueba, no garantiza ninguna evaluación, oferta, contrato ni fichaje, y el precio no depende de nada de eso. Si el club quiere evaluar al jugador para incorporarlo, lo hace aparte, sin coste y según las normas de la FIFA. Always Up no actúa como agente ni ofrece al jugador a clubes.
+**3. Qué garantiza y qué no.** El jugador entrena cada día con el cuerpo técnico del club, que le ve trabajar durante todo el programa. El programa no garantiza ninguna oferta, contrato ni fichaje, y el precio no depende de nada de eso. Si el club quiere evaluar al jugador para incorporarlo, lo hace aparte, sin coste y según las normas de la FIFA. Always Up no actúa como agente ni ofrece al jugador a clubes.
 
 **4. Requisitos.** Tener 18 años cumplidos el primer día; pasaporte en vigor y, si su nacionalidad lo exige, visado o autorización de viaje; estar apto para hacer deporte (declaración de salud firmada); y que el club haya aceptado su perfil.
 
-**5. Precio y pagos.** [2.300 €] por turno. 30 % al reservar y 70 % a 30 días del inicio. Si se reserva con menos de 30 días, el 100 % al reservar. Por transferencia o tarjeta. Se emite factura.
+**5. Precio y pagos.** El que indique la confirmación según la duración y los clubes ([2.300 €] por 12 días en un club). 30 % al reservar y 70 % a 30 días del inicio. Si se reserva con menos de 30 días, el 100 % al reservar. Por transferencia o tarjeta. Se emite factura.
 
 **6. Cancelación por el jugador.** Más de 30 días antes del inicio: se pierde la señal del 30 %. 30 días o menos: el 100 %, salvo que otro jugador ocupe la plaza (se devuelve lo pagado menos [150 €] de gestión). Recomendamos un seguro de cancelación.
 

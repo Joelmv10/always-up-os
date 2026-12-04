@@ -233,11 +233,71 @@ def f_timeline_cols(c, y_top, cols, row_h):
 STEPS = [("Planning call", "20 minutes to understand your group, dates and goals."), ("Tailored proposal", "A written programme and proposal built for you."),
          ("We handle everything", "Club agenda, accommodation, transfers and logistics."), ("Experience + follow-up", "We are on site, and review the trip with your staff after.")]
 
-def build_team():
-    out = f"{OUTDIR}/Always-Up-Team-Experience.pdf"; c = canvas.Canvas(out, pagesize=A4)
+# ------------------------------------------------------------------ opciones por club (Team Experience, 04/12/2026)
+# Precios de venta "desde" por jugador, sin vuelos. Se rellenan tras la sesión con Enrique del 09/12
+# (02-sales/opciones-precios-2027.md). None = pendiente: sale en rojo como "[por confirmar]" para que nadie mande un borrador.
+PRECIO_TEAM = {"atm": (None, None), "rs": (None, None), "spg": (None, None), "dep": (None, None)}
+CLUBS_TEAM = [
+    ("atm", "Atlético de Madrid", "Madrid · Sports City, Majadahonda and Alcalá", f"{IM}/tebro_p12_2.png", (0.5, 0.5),
+     ["Stay in the club’s official residence, full board", "4 sessions with academy coaches, 1 or 2 matches vs the academy", "Riyadh Air Metropolitano stadium and museum tour"],
+     "PREMIUM"),
+    ("rs", "Real Sociedad", "San Sebastián · Zubieta", f"{IM}/qs_p05_0.png", (0.5, 0.5),
+     ["Train at Zubieta, one of Europe’s top academies", "Accommodation option and Real Sociedad training kit", "Easy to add to the Donosti Cup"],
+     "BEST VALUE"),
+    ("spg", "Real Sporting de Gijón", "Gijón · Mareo", f"{NW}/au_p03_7.png", (0.5, 0.5),
+     ["Mareo, the academy behind generations of Spanish internationals", "Stay at the club residence in Mareo", "Matches against academy sides"],
+     None),
+    ("dep", "RC Deportivo", "A Coruña · Dépor Training Center, Abegondo", None, None,
+     ["All inclusive: full board, kit, friendlies and transfers", "ABANCA-RIAZOR stadium tour", "Tickets to a LaLiga first-team match (season dates)"],
+     "INCLUDES A LALIGA MATCH"),
+]
+
+def _precio(v):
+    return f"€{v:,}".replace(",", ".") if v else '<font color="#C6272F">[price TBC]</font>'
+
+def f_club_options(c):
+    y = f_mini_header(c, "TEAM EXPERIENCE")
+    y = f_h2(c, "Choose your club", y)
+    h = para(c, "Four LaLiga clubs, one way of working. Same organisation, same support from Always Up: you pick the club that fits your budget, "
+                "your dates and your players. Prices per player, flights not included.", BODY, M, y, W-2*M); y -= h+10
+    gap = 10; cw = (W-2*M-gap)/2; ch = 300; ph = 118
+    for i, (key, name, place, img, focus, pts, tag) in enumerate(CLUBS_TEAM):
+        x = M+(i % 2)*(cw+gap); yt = y-(i//2)*(ch+gap)
+        c.setFillColor(LIGHT); c.roundRect(x, yt-ch, cw, ch, 6, stroke=0, fill=1)
+        if img: c.drawImage(fit(img, cw, ph, focus), x, yt-ph, cw, ph)
+        else:
+            c.setFillColor(colors.HexColor("#1B3FB5")); c.rect(x, yt-ph, cw, ph, stroke=0, fill=1)
+            c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 16); c.drawCentredString(x+cw/2, yt-ph/2, "RC DEPORTIVO")
+        if tag:
+            tw = c.stringWidth(tag, "Helvetica-Bold", 7.4)+14
+            c.setFillColor(RED); c.roundRect(x+8, yt-22, tw, 15, 3, stroke=0, fill=1)
+            c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 7.4); c.drawString(x+15, yt-17.5, tag)
+        yy = yt-ph-10
+        c.setFillColor(NAVY); c.setFont("Helvetica-Bold", 12.5); c.drawString(x+12, yy-12, name)
+        c.setFillColor(GREY); c.setFont("Helvetica", 8.2); c.drawString(x+12, yy-25, place); yy -= 34
+        for p in pts:
+            c.setFillColor(RED); c.rect(x+12, yy-9, 4.5, 4.5, stroke=0, fill=1)
+            hh = para(c, p, sty("op", fontSize=8.6, leading=11.4), x+22, yy, cw-34); yy -= hh+4
+        p5, p7 = PRECIO_TEAM[key]
+        c.setStrokeColor(colors.HexColor("#C9D3EA")); c.setLineWidth(0.8); c.line(x+12, yt-ch+52, x+cw-12, yt-ch+52)
+        para(c, f"<b>5 days</b> from {_precio(p5)}", sty("p5", fontSize=10.5, leading=13, textColor=NAVY), x+12, yt-ch+44, cw-24)
+        para(c, f"<b>7 days</b> from {_precio(p7)}", sty("p7", fontSize=10.5, leading=13, textColor=NAVY), x+12, yt-ch+26, cw-24)
+    y -= 2*ch+gap+12
+    para(c, "Prices per player for groups of 15 or more. They include the club programme, accommodation, full board and transfers in Spain; flights are not included. "
+            "Coaches and staff travelling with the team: ask us. Final price in your written proposal after a short call.", SMALL, M, y, W-2*M)
+    f_footer(c); c.showPage()
+
+
+def build_team(borrador=False):
+    # La página de opciones solo entra en la ficha en uso cuando todos los precios están cerrados; si no, va a un borrador aparte.
+    completo = all(v for par in PRECIO_TEAM.values() for v in par)
+    opciones = borrador or completo
+    if borrador: os.makedirs(f"{OUTDIR}/borradores", exist_ok=True)
+    out = f"{OUTDIR}/borradores/Always-Up-Team-Experience-BORRADOR.pdf" if borrador else f"{OUTDIR}/Always-Up-Team-Experience.pdf"
+    c = canvas.Canvas(out, pagesize=A4)
     c.setTitle("Always Up - Team Experience"); c.setAuthor("Always Up")
     y = f_hero(c, f"{NW}/au_p02_0.png", "TEAM EXPERIENCE",
-               "A professional football experience inside Atlético de Madrid, Real Sociedad and Real Sporting de Gijón, for team trips and pre-seasons.",
+               "A professional football experience inside Atlético de Madrid, Real Sociedad, Real Sporting de Gijón and RC Deportivo, for team trips and pre-seasons.",
                (0.5, 0.85), hh=318, g0=0.55, g1=0.92, tb=74)
     y -= 10; y = f_crest_row(c, y, "TRAINING INSIDE THE FACILITIES OF"); y -= 10
     h = para(c, "Not a camp or a tour. Your team trains where professional LaLiga academies train: official club coaches, "
@@ -256,6 +316,7 @@ def build_team():
              ("Full accommodation and logistics:", "full board in the club residence (or a hotel next to the facilities), all transfers in authorised buses, assistance in your language."),
              ("Cultural experience", "of professional football and life in Spain. Optional DonostiCup and MadCup tournaments (30+ countries).")]
     f_bullets(c, items, y, gap=4); f_footer(c); c.showPage()
+    if opciones: f_club_options(c)
 
     y = f_mini_header(c, "TEAM EXPERIENCE")
     y = f_h2(c, "Example of a Team Experience hired for five days", y)
@@ -904,6 +965,6 @@ if __name__ == "__main__":
     if what == "propuesta":
         import json
         print(build_propuesta_team(json.load(open(sys.argv[2], encoding="utf-8"))))
-    if what in ("fichas", "todo"): print(build_team()); print(build_coach()); print(build_becas())
+    if what in ("fichas", "todo"): print(build_team()); print(build_team(borrador=True)); print(build_coach()); print(build_becas())
     if what in ("deck", "todo"): print(build_deck(False)); print(build_deck(True))
     if what == "partner": print(build_partner())

@@ -9,7 +9,8 @@
 
 **Título:** Always Up · Programa de 12 días en España / 12-day program in Spain
 
-**Texto de entrada:** "Cuéntanos sobre ti. Con esto, el club ve tu nivel y te decimos en 5 días como máximo si encajas y en qué fechas. No es una prueba ni un compromiso de pago."
+**Texto de entrada:** "Cuéntanos sobre ti. Con esto, el club ve tu nivel y te decimos en 5 días como máximo si encajas y en qué fechas. Enviarla no te compromete a pagar nada."
+  (03/12: Joel no quiere "no es una prueba" en ningún texto. Cambiar también en Google Forms.)
 
 **01/12/2026: organizado (decisión de Joel: todo se crea en la cuenta de la universidad y se comparte con su Gmail como editor).**
 - Formulario renombrado: "Always Up · Solicitud programa 12 días (Real Unión)". Edición: https://docs.google.com/forms/d/1VkL6C1Xan5P2dGqIrrBYRLcuJ2Rn48j-mcO8VDsnpdY/edit

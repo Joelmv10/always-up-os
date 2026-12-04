@@ -71,7 +71,7 @@
 ### International Program y Campus
 | # | Pregunta | Para qué |
 |---|---|---|
-| I1 | **International Program:** ¿la Real nos deja venderlo con su nombre? Precios (5.000, 25.000 y 45.000 €) y nuestra comisión | Ficha propia o quitarlo de la presentación |
+| I1 | **Resuelto (Joel, 04/12): sí se usan el nombre y el escudo de la Real.** Falta: ¿la Real nos deja venderlo con su nombre? Precios (5.000, 25.000 y 45.000 €) y nuestra comisión | Ficha propia o quitarlo de la presentación |
 | I2 | **Campus en tu país:** ¿con el Atlético y el Depor? ¿Margen para socios? | Ficha para socios (Gonzalo, SADE) |
 
 ## 3. Lo que hace Claude sin esperar a Enrique
@@ -91,6 +91,11 @@
 | 12 al 14/12 | Enrique revisa los PDF. Últimos cambios | Enrique y Claude |
 | **15/12** | **Fichas oficiales 2027**: en el Drive, en la web y en la bandeja para responder a clientes | Claude y Joel |
 | Desde el 15/12 | Fotos y vídeo nuevos en España (Joel allí). Con ellos, versión 2 de las fichas en enero | Joel |
+
+## 4b. Novedades del 04/12
+- El International Program se vende con el nombre y el escudo de la Real Sociedad ("Real Sociedad International Club").
+- Los vídeos del Real Unión que grabó Enrique están en la carpeta del Drive «2026-11 Puerto Rico», junto con todo lo de Adrián.
+- Mensaje a Enrique enviado por Joel el 04/12, con las preguntas 1 a 14. La 13 ya está resuelta.
 
 ## 5. Mensaje para Enrique (WhatsApp, 04/12; sustituye a los dos mensajes anteriores)
 ```

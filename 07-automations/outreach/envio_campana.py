@@ -26,8 +26,9 @@ TEXTOS = {
         "asunto": "For your players who want to keep playing",
         "cuerpo": ("Hi Coach {apellido},\n\n"
                    "Hope the season went well. Quick one: some {jugadores} want to keep playing after their last season and don't know where to start.\n\n"
-                   "We run a 12 day training programme with Real Unión in the Basque Country (Spain's third tier) for players over 18: daily training "
-                   "with the club, housing, meals, video and a written report from their staff.\n\n"
+                   "We give players the chance to show their level in Spain, training with Spanish clubs that fit them for as long as they want, "
+                   "for example 12 days with Real Unión in the Basque Country (Primera Federación). The coaches see them train every day, "
+                   "with housing, meals, video and a written report from the staff.\n\n"
                    "If any of your players might be interested, I'm happy to send you a one page outline to share.\n\n" + FIRMA),
     },
 }
