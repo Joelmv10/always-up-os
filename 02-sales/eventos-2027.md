@@ -30,5 +30,43 @@
 
 - El Youth Soccer Summit de Nueva Jersey es el más útil después de Kansas City: está a menos de una hora de Joel. Cuando Rick Meana (New Jersey Youth Soccer, en la lista de Coach Experience) conteste, preguntarle por la fecha de 2027 y si se puede asistir.
 
+## 3. Citas para Kansas City: lo que decide si vamos (05/12/2026, turno del sábado)
+Joel decide el viaje el 20/12 "según las citas que tengamos" (informe del 01/12). Para que esa decisión tenga datos, hay que preguntar antes. Propuesta:
+
+**Regla de decisión:** si el 18/12 hay **4 o más personas que dicen que van y aceptan un café**, se va. Con menos, no compensa (565 $ de inscripción desde el 1/12, más vuelo y 2 o 3 noches; la feria sola cuesta 75 $ en la puerta si se quiere ir solo un día).
+
+**A quién preguntar (los 14 más calientes, todos ya contactados):**
+| # | Persona | Organización | Por qué | Canal |
+|---|---|---|---|---|
+| 1 | Chris McGill | Missouri Youth Soccer | La convención es en su estado; lleva la formación de entrenadores. Mensaje de Coach Experience el 30/11, sin respuesta | LinkedIn (ya es contacto) |
+| 2 | Wisconsin International Soccer | (correo del club) | Interesados en la Donosti Cup 2027, piden plan y precio. Medio Oeste, cerca de Kansas City | Correo, mismo hilo |
+| 3 | Tim Bradbury | Eastern New York Youth Soccer | Formación de entrenadores de nuestra zona; mensaje el 28/11 | LinkedIn |
+| 4 | Gary Stephenson | Eastern Pennsylvania Youth Soccer | Correo de federaciones del 02/12 | Correo |
+| 5 | David Robertson | NorCal Premier | Correo del 02/12 | Correo |
+| 6 | Rick Meana | New Jersey Youth Soccer | Correo del 03/12 | Correo |
+| 7 | Courtney Leone | CJSA | Correo del 03/12 | Correo |
+| 8 | John Trice | North Carolina Youth Soccer | Correo del 04/12 | Correo |
+| 9 | Gandalf French | Maryland State Youth Soccer | Correo del 04/12 | Correo |
+| 10 | Ray Selvadurai | Manhattan Soccer Club | Aceptó el 03/12; mensaje de clubes el 04/12 | LinkedIn |
+| 11 | Charlie Grimes | Lebanon Valley College | Aceptó; mensaje (a) el 28/11 | LinkedIn |
+| 12 | Jose Vargas | Omaha United SC | Director of Coaching, a 3 horas de Kansas City. Invitado el 05/12 | LinkedIn cuando acepte |
+| 13 | Ben Wilbor / Thomas Roe | Chicago Rush North / Northwind SC | Directores de coaching del Medio Oeste. Invitados el 05/12 | LinkedIn cuando acepten |
+| 14 | Sockers FC Chicago | (director de metodología) | Ya recibe la cadencia; follow-up 1 el 08/12 | Correo, después del follow-up |
+
+**Texto para preguntar (pendiente del OK de Joel), en inglés, corto:**
+```
+Hi [name], quick one: will you be at the United Soccer Coaches Convention in Kansas City in January? I'm thinking of going, and if you are there I'd love 15 minutes over a coffee to show you what we do with Atlético de Madrid and Real Sociedad for coaches and teams. Joel
+```
+- Va solo a quien ya ha recibido nuestro primer mensaje. Por correo, en el mismo hilo; por LinkedIn, en la conversación que ya existe.
+- No dice que vamos seguro ("I'm thinking of going"): así no hay que deshacer nada si el 20/12 es que no.
+- Respuestas que cuentan: "yes, I'll be there" con hueco para vernos. Se apuntan aquí abajo.
+
+**Recuento de citas:**
+| Persona | Va | Cita | Fecha de la respuesta |
+|---|---|---|---|
+| (vacío) | | | |
+
 ## Estado
 - 21/11/2026: datos comprobados. Pendiente: decisión de Joel sobre Kansas City.
+- 01/12/2026: Joel decide el 20/12 según las citas.
+- 05/12/2026: lista de 14 contactos y texto para preguntar, pendiente del OK de Joel (apartado 3). Si lo aprueba antes del 08/12, salen el 08 y el 09/12 y hay 10 días para respuestas.

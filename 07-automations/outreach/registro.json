@@ -1646,6 +1646,12 @@
       "task": "Envíos América 9:30",
       "estado": "Saltado",
       "nota": "No salió ninguno de los 8 de outreach: Downtown United aparece dos veces (follow-up 1 retenido por posible respuesta del club y Email 1 nuevo a Werner Dasbach). El script no permite quitar uno solo y la regla es no enviar. Pendiente: Joel mira la bandeja de Downtown United y decide si Werner sale. Los otros 7 (Clemson, Fort Lauderdale, IFA FU1, Ithaca, Tampa Bay, Trine, Buffalo) pasan al siguiente día de envío. Campaña: salieron John Trice (NC Soccer) y Gandalf French (MSYSA). 0 rebotes."
+    },
+    {
+      "date": "2026-12-05",
+      "task": "Turno del sábado",
+      "estado": "Hecho",
+      "nota": "Bandeja sin correos de clientes (solo acuse automático de CoachUp). 6 invitaciones de LinkedIn. Downtown United: se para la cadencia de info@dusc.net y los 8 correos retenidos el 04/12 pasan al 07 y 09/12. Lista de citas para Kansas City en 02-sales/eventos-2027.md (texto para el OK de Joel)."
     }
   ],
   "textos": [
@@ -2193,6 +2199,42 @@
       "to": "Sarah Raymond, Steffen Siebert, Justin Serpone, Thomas Coombes, Ryan Anatol",
       "date": "2026-12-04",
       "nota": "04/12: sin perfil localizable (búsqueda de LinkedIn limitada por el aviso de Premium; WebSearch no encuentra sus perfiles). Solo correo."
+    },
+    {
+      "club": "Chicago Rush North SC",
+      "to": "Ben Wilbor",
+      "nota": "05/12: invitación sin nota (Director of Coaching, Chicago Rush North SC), confirmada en Enviadas. Lead nuevo de Team Experience sin correo todavía: si acepta, mensaje de clubes de la columna F."
+    },
+    {
+      "club": "Mesa Soccer Club United",
+      "to": "Jim Parsons",
+      "nota": "05/12: invitación sin nota (Director of Coaching, Mesa Soccer Club United), confirmada en Enviadas. Lead nuevo de Team Experience sin correo todavía: si acepta, mensaje de clubes de la columna F."
+    },
+    {
+      "club": "Space Coast United SC",
+      "to": "Vince Laleau",
+      "nota": "05/12: invitación sin nota (Director of Coaching, Space Coast United SC), confirmada en Enviadas. Lead nuevo de Team Experience sin correo todavía: si acepta, mensaje de clubes de la columna F."
+    },
+    {
+      "club": "Mandeville Soccer Club",
+      "to": "Pere Bascú",
+      "nota": "05/12: invitación sin nota (Director of Coaching and Player Development, Mandeville Soccer Club), confirmada en Enviadas. Lead nuevo de Team Experience sin correo todavía: si acepta, mensaje de clubes de la columna F."
+    },
+    {
+      "club": "Omaha United SC",
+      "to": "Jose Vargas",
+      "nota": "05/12: invitación sin nota (Director of Coaching, Omaha United SC), confirmada en Enviadas. Lead nuevo de Team Experience sin correo todavía: si acepta, mensaje de clubes de la columna F."
+    },
+    {
+      "club": "Northwind Soccer Club",
+      "to": "Thomas Roe",
+      "nota": "05/12: invitación sin nota (Director of Coaching, Northwind Soccer Club), confirmada en Enviadas. Lead nuevo de Team Experience sin correo todavía: si acepta, mensaje de clubes de la columna F."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-05",
+      "nota": "05/12: sin aceptaciones nuevas desde Ray Selvadurai ni respuestas en Mensajes."
     }
   ],
   "clubes": [

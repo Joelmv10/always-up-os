@@ -1028,30 +1028,7 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
-## Clemson University (Women's Soccer): email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
-
-**Para:** eradwan@clemson.edu
-
-**Asunto:** Training at Atlético de Madrid and Real Sociedad for Clemson?
-
-```
-Hi Coach Radwanski,
-
-I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
-
-I saw the team made its first foreign tour to Spain in May 2024, starting in Barcelona. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, this time training in Madrid and San Sebastián. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
-
-Would a quick call be useful? I'm happy to send a sample itinerary first.
-
-Best,
-Joel Martinez
-Founder, Always Up
-joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
-Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
-If you'd rather not hear from me, just reply and I won't email you again.
-```
-
-## Downtown United Soccer Club (Werner Dasbach): email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
+## Downtown United Soccer Club (Werner Dasbach): email 1 (enviar 07/12/2026 a las 09:30 hora Nueva York)
 
 **Para:** werner.dasbach@dusc.net
 
@@ -1076,7 +1053,7 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
-## Fort Lauderdale United FC: email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
+## Fort Lauderdale United FC: email 1 (enviar 07/12/2026 a las 09:30 hora Nueva York)
 
 **Para:** thiago@ftlutd.com
 
@@ -1099,30 +1076,7 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
-## Ithaca College (Women's Soccer): email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
-
-**Para:** mquigg@ithaca.edu
-
-**Asunto:** Training at Atlético de Madrid and Real Sociedad for Ithaca?
-
-```
-Hi Coach Quigg,
-
-I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
-
-I saw the team spent spring break in Portugal in 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
-
-Would a quick call be useful? I'm happy to send a sample itinerary first.
-
-Best,
-Joel Martinez
-Founder, Always Up
-joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
-Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
-If you'd rather not hear from me, just reply and I won't email you again.
-```
-
-## Tampa Bay United: email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
+## Tampa Bay United: email 1 (enviar 07/12/2026 a las 09:30 hora Nueva York)
 
 **Para:** fgonzalez@tbusc.com
 
@@ -1145,30 +1099,7 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
-## Trine University (Women's Soccer): email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
-
-**Para:** krausea@trine.edu
-
-**Asunto:** Training at Atlético de Madrid and Real Sociedad for Trine?
-
-```
-Hi Coach Krause,
-
-I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
-
-I saw the program went to Portugal over spring break in 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
-
-Would a quick call be useful? I'm happy to send a sample itinerary first.
-
-Best,
-Joel Martinez
-Founder, Always Up
-joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
-Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
-If you'd rather not hear from me, just reply and I won't email you again.
-```
-
-## University at Buffalo (Women's Soccer): email 1 (enviar 04/12/2026 a las 09:30 hora Nueva York)
+## University at Buffalo (Women's Soccer): email 1 (enviar 07/12/2026 a las 09:30 hora Nueva York)
 
 **Para:** shawnbur@buffalo.edu
 
@@ -1180,6 +1111,29 @@ Hi Coach Burke,
 I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
 
 I saw you took the team to Barcelona, Valencia and Madrid in 2016. With the NCAA now allowing Division I programs a foreign tour every year, a trip back to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
+
+Would a quick call be useful? I'm happy to send a sample itinerary first.
+
+Best,
+Joel Martinez
+Founder, Always Up
+joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
+If you'd rather not hear from me, just reply and I won't email you again.
+```
+
+## Clemson University (Women's Soccer): email 1 (enviar 09/12/2026 a las 09:30 hora Nueva York)
+
+**Para:** eradwan@clemson.edu
+
+**Asunto:** Training at Atlético de Madrid and Real Sociedad for Clemson?
+
+```
+Hi Coach Radwanski,
+
+I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
+
+I saw the team made its first foreign tour to Spain in May 2024, starting in Barcelona. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, this time training in Madrid and San Sebastián. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
 
 Would a quick call be useful? I'm happy to send a sample itinerary first.
 
@@ -1237,18 +1191,18 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
-## Hood College (Women's Soccer): email 1 (enviar 09/12/2026 a las 09:30 hora Nueva York)
+## Ithaca College (Women's Soccer): email 1 (enviar 09/12/2026 a las 09:30 hora Nueva York)
 
-**Para:** kovarik@hood.edu
+**Para:** mquigg@ithaca.edu
 
-**Asunto:** Training at Atlético de Madrid and Real Sociedad for Hood?
+**Asunto:** Training at Atlético de Madrid and Real Sociedad for Ithaca?
 
 ```
-Hi Coach Kovarik,
+Hi Coach Quigg,
 
 I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
 
-I saw the team made its first trip abroad, to Croatia and Italy, in March 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
+I saw the team spent spring break in Portugal in 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
 
 Would a quick call be useful? I'm happy to send a sample itinerary first.
 
@@ -1260,18 +1214,18 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
-## Penn College (Men's Soccer): email 1 (enviar 09/12/2026 a las 09:30 hora Nueva York)
+## Trine University (Women's Soccer): email 1 (enviar 09/12/2026 a las 09:30 hora Nueva York)
 
-**Para:** tsm6@pct.edu
+**Para:** krausea@trine.edu
 
-**Asunto:** Training at Atlético de Madrid and Real Sociedad for Penn College?
+**Asunto:** Training at Atlético de Madrid and Real Sociedad for Trine?
 
 ```
-Hi Coach Mensch,
+Hi Coach Krause,
 
 I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
 
-I saw the team toured Scotland and England in the summer of 2023. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
+I saw the program went to Portugal over spring break in 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
 
 Would a quick call be useful? I'm happy to send a sample itinerary first.
 
@@ -1381,6 +1335,29 @@ Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid)
 If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
+## Hood College (Women's Soccer): email 1 (enviar 10/12/2026 a las 09:30 hora Nueva York)
+
+**Para:** kovarik@hood.edu
+
+**Asunto:** Training at Atlético de Madrid and Real Sociedad for Hood?
+
+```
+Hi Coach Kovarik,
+
+I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
+
+I saw the team made its first trip abroad, to Croatia and Italy, in March 2024. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
+
+Would a quick call be useful? I'm happy to send a sample itinerary first.
+
+Best,
+Joel Martinez
+Founder, Always Up
+joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
+If you'd rather not hear from me, just reply and I won't email you again.
+```
+
 ## Larchmont Mamaroneck FC: email 1 (enviar 10/12/2026 a las 09:30 hora Nueva York)
 
 **Para:** info@lmfcny.com
@@ -1427,6 +1404,29 @@ Thanks a lot,
 Joel Martinez
 Founder, Always Up
 joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+```
+
+## Penn College (Men's Soccer): email 1 (enviar 10/12/2026 a las 09:30 hora Nueva York)
+
+**Para:** tsm6@pct.edu
+
+**Asunto:** Training at Atlético de Madrid and Real Sociedad for Penn College?
+
+```
+Hi Coach Mensch,
+
+I'm Joel, a college player here in New York, and with my family I run Always Up. We take teams to Spain to train at professional clubs: Atlético de Madrid, Real Sociedad and Sporting de Gijón, with their coaches and at their facilities, plus friendlies against top Spanish academies and clubs. We handle the whole trip, from hotels to transport.
+
+I saw the team toured Scotland and England in the summer of 2023. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip. We can also add sessions for your staff with the clubs' coaches, so they bring Spanish methodology back into the season.
+
+Would a quick call be useful? I'm happy to send a sample itinerary first.
+
+Best,
+Joel Martinez
+Founder, Always Up
+joel.martinez@alwaysup.es | +1 (814) 329 1929 | alwaysup.es
+Quality Servix Premium SL | Calle Colquide 6, 3, Esc 2, 28231 Las Rozas (Madrid), Spain
+If you'd rather not hear from me, just reply and I won't email you again.
 ```
 
 ## SUNY Cortland (Men's Soccer): email 1 (enviar 10/12/2026 a las 09:30 hora Nueva York)
