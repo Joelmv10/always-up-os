@@ -121,3 +121,24 @@
 
 ### 4. Sin novedades comprobables
 Avanza Sports, Elite Futbol Experience, Futlab, PL Sports, GFI (solo la página de 2026), Sports Tours y Ertheo (sigue con páginas de 2026) no tienen nada nuevo de 2027 que se pueda ver.
+
+## Actualización 07/12/2026
+
+> Revisión de Claude del 07/12/2026, con búsqueda web. Solo lo nuevo respecto al 30/11.
+
+### 1. Coach Experience: DB Sports Tours usa el viaje de entrenadores para vender giras
+- **Hecho:** DB Sports Tours (Barcelona) ofrece un viaje de formación para entrenadores, máximo 30, abierto solo a quien ha reservado o está pensando en serio una gira de jugadores con ellos para 2027 o 2028: certificación SmartFootball nivel 1 y sesiones con entrenadores UEFA Pro de la Federación Catalana; partido de Liga opcional y sin garantizar; sin vuelos. La edición anterior fue del 23 al 27/01/2025. ([DB Sports Tours](https://dbsportstours.com/coach-education-inspection-visit/), [edición 2025](https://dbsportstours.wetravel.com/trips/coaching-education-trip-jan-2025-psc-special-db-sports-tours-26374543))
+- **Opinión:** es el mismo embudo que queremos nosotros (el entrenador viene primero y luego trae al equipo), pero ellos lo hacen con la federación catalana y nosotros con la academia del Atlético. Nos beneficia: demuestra que el entrenador como puerta de entrada funciona. Nos perjudica: en enero hay oferta de entrenadores en Barcelona y su viaje es casi un regalo para cerrar la gira.
+- **Qué hacemos:** en la Coach Experience, decir que la semana se descuenta o se regala en parte si el club reserva una Team Experience para 2027 o 2028. Es una decisión de precio: queda para la sesión de precios de Joel y Enrique del 09/12, no sale por escrito antes.
+
+### 2. Team Experience: Donosti Cup 2027 ya a la venta
+- **Hecho:** Premier International Tours publica la Donosti Cup del 6 al 11/07/2027 (paquete del 4 al 12/07) y European Soccer Solutions un viaje del 1 al 13/07 con Barcelona, San Sebastián y Madrid. Ninguno publica precio ("Inquire for 2027 Tour Cost") ni nombra entrenamiento con la Real Sociedad. ([Premier](https://www.premierinternationaltours.com/donosticup-spain), [ESS](https://www.wetravel.com/i/6984be2b5cce330f83ba2629))
+- **Qué hacemos:** sigue valiendo lo del 30/11: a los clubes de EEUU que van a la Donosti Cup (Downtown United, Fort Lauderdale United) se les ofrece una sesión con la Real Sociedad o el Atlético antes del torneo, sin cambiar de operador.
+
+### 3. Giras universitarias
+- **Hecho:** York College of Pennsylvania (masculino) estuvo en España del 28/02 al 08/03/2026 ([YCP](https://giving.ycp.edu/news/york-college-mens-soccer-heads-spain-once-lifetime-experience)). No hay anuncios de giras universitarias a España para 2027 todavía.
+- **Opinión:** el femenino de York ya recibió nuestro Email 1 el 03/12; su masculino no tiene ventana hasta 2029. No se añade.
+
+### 4. Pruebas para mayores de 18
+- **Hecho:** Ertheo dice que el precio de sus pruebas depende de la duración y de la época (agosto más caro que febrero), edades de 16 a 21, clubes de Primera a Tercera RFEF, sin transporte. Sigue sin precio publicado para enero de 2027. ([Ertheo](https://www.ertheo.com/en/football-trials-spain))
+- **Qué hacemos:** nada nuevo: seguimos pudiendo ser los primeros con precio y fechas publicados si Enrique cierra el programa antes del 15/12.

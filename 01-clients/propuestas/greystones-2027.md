@@ -82,3 +82,33 @@ Patrick, palabra por palabra: "Change it to we gained promotion to the Major div
 - **Falta todavía:**
   - el escudo del club;
   - si acepta que otro club le contacte como referencia.
+
+## 07/12/2026: guion de la videollamada con Patrick (a partir del 15/12, Joel ya en España)
+> Preparado por el turno de Claude. Es la llamada con más dinero detrás de todo el objetivo común: 4 equipos en 2025 fueron 105.000 €. Dura 25 minutos. Habla Joel; Enrique entra en precio y fechas del Atlético.
+
+**Antes de la llamada (Joel, el día antes):**
+- Tener el precio de 5 y 7 días que sale de la sesión de precios del 09/12. Política: en la videollamada se da el precio exacto; la propuesta por escrito va después.
+- Confirmar con Enrique que el Atlético tiene plazas en Semana Santa (Domingo de Pascua, 28/03/2027) y en junio.
+- Tener abierto el PDF de la propuesta (`Always-Up-Greystones-2027-Proposal.pdf`) para enseñarlo en pantalla, no para mandarlo antes.
+
+**1. Abrir (2 min).** Alexia, el ascenso a la Major division y cómo va la temporada. Nada de ventas todavía.
+
+**2. Qué quieren en 2027 (8 min). Preguntas, en este orden:**
+1. "Which teams are you thinking of bringing in 2027, and roughly how many players in each?"
+2. "Easter or June? What works better for the families?"
+3. "Last time, what did the parents value most, and what would you change?" (aquí salen las objeciones reales)
+4. "What budget per player do the families feel comfortable with?" (dejar que hable él primero)
+5. "Would any of your coaches want to come for the coaching part with Atlético's staff?"
+
+**3. Propuesta (8 min).** Enseñar el PDF en pantalla. Precio por jugador desde 15 jugadores, una sesión con el Atlético cada día. Si compara con otros operadores: MSG vende 4 noches con solo 2 sesiones del Atlético por 1.368 £ con vuelo (ver `08-knowledge-base/competencia.md`, 30/11). Vender sesiones por día, no el precio total.
+
+**4. Cierre (5 min).** Pedir un paso concreto con fecha, no un "lo pienso":
+- "If Easter is the plan, could we hold the residence with a list of teams and a deposit by 15 January?"
+- Si duda entre Semana Santa y junio: reservar Semana Santa con depósito y pasar a junio si no llegan a jugadores.
+
+**5. Lo que Greystones nos puede dar (2 min).**
+- Si acepta que otro club le llame como referencia.
+- Dos clubes de su liga a los que nos pueda presentar: "Is there a club in your league you think would enjoy this? An intro from you would mean a lot."
+- El escudo, solo si lo autoriza.
+
+**Después (el mismo día):** Claude prepara la propuesta por escrito con lo hablado y el correo de resumen para el OK de Joel; la reunión y lo que se acuerde entran en el Calendario diario.

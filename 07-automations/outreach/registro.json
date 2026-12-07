@@ -1658,6 +1658,24 @@
       "task": "Turno del sábado",
       "estado": "Hecho",
       "nota": "Bandeja sin correos de clientes (solo acuse automático de CoachUp). 6 invitaciones de LinkedIn. Downtown United: se para la cadencia de info@dusc.net y los 8 correos retenidos el 04/12 pasan al 07 y 09/12. Lista de citas para Kansas City en 02-sales/eventos-2027.md (texto para el OK de Joel)."
+    },
+    {
+      "date": "2026-12-07",
+      "task": "Revisión diaria",
+      "estado": "Hecho",
+      "nota": "Bandeja (50 h): ningún correo de clubes, familias ni posibles clientes; 0 rebotes. LinkedIn: sin aceptaciones nuevas ni respuestas."
+    },
+    {
+      "date": "2026-12-07",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "Europa 4:30: solo salió Dalkey (FU2). Letterkenny (FU2), Ross (cierre) y Virtu (cierre) no salieron: la sesión se cortó tras el primero (sin rebotes). Quedan para la próxima sesión de envíos. América 9:30 aún no ha corrido a la hora del turno."
+    },
+    {
+      "date": "2026-12-07",
+      "task": "Investigar 25 contactos nuevos",
+      "estado": "Hecho",
+      "nota": "Tanda 10 en el generador: 5 universidades con correo leído en su web (Haverford, RIT, Stockton, Connecticut College, Nazareth), Email 1 el 11, 16 y 18/12. 4 reservas sin correo comprobado (Moravian, Lehigh, Syracuse, Goucher). Stevenson parado: Tati Korba deja el banquillo. No llegan a 25: Florida no dio ningún programa que encaje."
     }
   ],
   "textos": [
@@ -2241,6 +2259,48 @@
       "to": "Aceptaciones y mensajes",
       "date": "2026-12-05",
       "nota": "05/12: sin aceptaciones nuevas desde Ray Selvadurai ni respuestas en Mensajes."
+    },
+    {
+      "club": "Rowan University (Women's Soccer)",
+      "to": "Scott Leacott",
+      "date": "2026-12-07",
+      "nota": "07/12: invitación sin nota (Head Coach at Rowan University), confirmada en Enviadas. Tanda 6, Email 1 el 17/12. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Dickinson College (Women's Soccer)",
+      "to": "Ted Zingman",
+      "date": "2026-12-07",
+      "nota": "07/12: invitación sin nota (Head Women's Soccer Coach at Dickinson College), confirmada en Enviadas. Tanda 6, Email 1 el 17/12. Si acepta, mensaje (a) de entrenadores universitarios."
+    },
+    {
+      "club": "Muhlenberg College (Men's Soccer)",
+      "to": "Sean Topping",
+      "date": "2026-12-07",
+      "nota": "07/12: invitación sin nota (Head Men's Soccer Coach at Muhlenberg College), sale como Pending en la búsqueda. Tanda 8, Email 1 el 12/01. Si acepta, mensaje (a)."
+    },
+    {
+      "club": "Fairfield University (Men's Soccer)",
+      "to": "Krystian Witkowski",
+      "date": "2026-12-07",
+      "nota": "07/12: se pulsó Send without a note pero no aparece en Enviadas ni como Pending. No se reintenta: puede que solo admita seguir. Solo correo (Email 1 el 11/01)."
+    },
+    {
+      "club": "Stevenson University (Women's Soccer)",
+      "to": "Tati Korba",
+      "date": "2026-12-07",
+      "nota": "07/12: su LinkedIn anuncia (hace unas 2 semanas) que cierra 24 años de banquillo en Stevenson, Goucher y Skidmore. La web aún la lista. Email 1 del 17/12 parado (PARADOS). Buscar a quien la sustituya."
+    },
+    {
+      "club": "Tanda 5 a 8 sin perfil",
+      "to": "Patrick Naughter, Danny Blank, Kyle Russell, Brian McGrane, Martha Whiting, Ray Goon, Carlos Bermudez",
+      "date": "2026-12-07",
+      "nota": "07/12: sin perfil localizable en LinkedIn. Solo correo. Tiffany Roberts Sahaydak y Thiago Oliveira ya tenían invitación pendiente."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-07",
+      "nota": "07/12: sin aceptaciones nuevas desde Ray Selvadurai (03/12) ni respuestas en Mensajes."
     }
   ],
   "clubes": [
