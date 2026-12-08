@@ -1736,6 +1736,18 @@
       "task": "Investigar 25 contactos nuevos",
       "estado": "Hecho",
       "nota": "Tanda 10 en el generador: 5 universidades con correo leído en su web (Haverford, RIT, Stockton, Connecticut College, Nazareth), Email 1 el 11, 16 y 18/12. 4 reservas sin correo comprobado (Moravian, Lehigh, Syracuse, Goucher). Stevenson parado: Tati Korba deja el banquillo. No llegan a 25: Florida no dio ningún programa que encaje."
+    },
+    {
+      "date": "2026-12-08",
+      "task": "Revisión diaria",
+      "estado": "Hecho",
+      "nota": "Bandeja (22 h): solo IFA y WorldStrides de ayer, ya tratados; 0 rebotes. LinkedIn: sin aceptaciones nuevas ni respuestas. 7 invitaciones sin nota."
+    },
+    {
+      "date": "2026-12-08",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "Europa 4:30: salieron Carrigaline (FU2) y Keadue (cierre). Letterkenny (FU2), Ross (cierre) y Virtu (cierre) del 07/12 siguen sin salir. América (9:30 a 12:30) la comprueba la sesión de envíos."
     }
   ],
   "textos": [
@@ -2367,6 +2379,66 @@
       "to": "mhardiman@ifanewengland.com",
       "date": "2026-12-07",
       "nota": "Respuesta enviada el mismo día por la sesión de bandeja (2026-12-07-ifa-new-england.txt)"
+    },
+    {
+      "club": "Haverford College (Men's Soccer)",
+      "to": "Kevin Brenner",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Head Men's Soccer Coach, Haverford College. Tanda 10, Email 1 el 11/12.), confirmada en Enviadas. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Rochester Institute of Technology (Women's Soccer)",
+      "to": "Liz Masterson",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Head Women's Soccer Coach at RIT. Tanda 10, Email 1 el 11/12.), confirmada en Enviadas. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Connecticut College (Men's Soccer)",
+      "to": "Reuben Burk",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Head Men's Soccer Coach at Connecticut College. Tanda 10, Email 1 el 16/12.), confirmada en Enviadas. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Nazareth University (Men's Soccer)",
+      "to": "Matt Tantalo",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Head Men's Soccer Coach at Nazareth University. Tanda 10, Email 1 el 18/12.), confirmada en Enviadas. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Metropolitan Oval (Coach Experience)",
+      "to": "Jon Burklo",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Technical Director at Metropolitan Oval. Coach Experience (clubes EEUU), sin correo publicado: LinkedIn es el canal.), confirmada en Enviadas. Si acepta, su texto queda en el informe para el OK de Joel (no se le manda el de clubes)."
+    },
+    {
+      "club": "Arlington Soccer Association (Coach Experience)",
+      "to": "Javier Oliva",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Director of Coaching Education at Arlington Soccer Association. Coach Experience, correo pendiente del OK clubes.), confirmada en Enviadas. Si acepta, su texto queda en el informe para el OK de Joel (no se le manda el de clubes)."
+    },
+    {
+      "club": "Penn Fusion Soccer Academy (Coach Experience)",
+      "to": "Tino Mueller",
+      "date": "2026-12-08",
+      "nota": "08/12: invitación sin nota (Director of Coaching & Soccer Programs, Penn Fusion. Coach Experience, correo pendiente del OK clubes.), confirmada en Enviadas. Si acepta, su texto queda en el informe para el OK de Joel (no se le manda el de clubes)."
+    },
+    {
+      "club": "Stockton University (Women's Soccer)",
+      "to": "Courtney Dougherty",
+      "date": "2026-12-08",
+      "nota": "08/12: sin perfil localizable (la búsqueda da una psicóloga homónima). Solo correo (Email 1 el 16/12)."
+    },
+    {
+      "club": "Weston FC (Coach Experience)",
+      "to": "Kike Guijarro",
+      "date": "2026-12-08",
+      "nota": "08/12: sin resultados en LinkedIn. Solo correo (pendiente del OK Kike)."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-08",
+      "nota": "08/12: sin aceptaciones nuevas desde Ray Selvadurai (03/12) ni respuestas en Mensajes."
     }
   ],
   "clubes": [

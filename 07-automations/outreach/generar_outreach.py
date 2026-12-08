@@ -734,6 +734,29 @@ UNIVERSIDADES = [
          "Congratulations on the season, 10-5-1 and a place in the Empire 8 semifinals. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
          "2026: 10-5-1, semifinal de la Empire 8 (nazathletics.com). La web de la universidad decía que el femenino fue a Madrid y Barcelona en 2022 y el masculino tenía el mismo viaje en 2023, pero la página ya no lo muestra: por eso el gancho es el resultado, no la gira.",
          "nazathletics.com/sports/mens-soccer/coaches / naz.edu/international-education/study-abroad/past-international-programs/spain-womens-soccer", D(2026, 12, 18)),
+    # Tanda 11 (08/12/2026, turno diario, agente de prospección): correo leído en la página oficial de entrenadores de 2026; MX comprobado en dns.google el 08/12.
+    # Hopkins masculino y femenino, y Penn y Cornell, en días distintos. Cornell juega la semifinal de la NCAA el 11/12 (final el 14/12): revisar el primer párrafo antes del 11/01.
+    # Reserva: Virginia Tech femenino (Inglaterra 2023, gira cada 4 años), solo con correo del segundo entrenador (Drew Kopp, drewk@vt.edu); falta MX y decidir si se escribe al segundo.
+    _uni("jhuwsoc", "Johns Hopkins University (Women's Soccer)", "Johns Hopkins", "hopkinssoccer@jhu.edu", "Weiler", "Dan Weiler (Head Women's Soccer Coach); buzón del programa", "Maryland", "NCAA D3",
+         "Congratulations on the Centennial title, 1-0 over Dickinson in the final, and a 17-2-2 season that reached the NCAA Sweet 16. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 17-2-2 (9-1 en la Centennial); campeonas del torneo (1-0 a Franklin & Marshall y 1-0 a Dickinson el 8/11). En la NCAA, 4-0 a Rivier, 1-0 a Hamilton y 0-2 con Swarthmore en octavos el 21/11 (hopkinssports.com, calendario 2026). Sin gira al extranjero localizada. Correo: buzón del programa.",
+         "hopkinssports.com/sports/womens-soccer/coaches / hopkinssports.com/sports/womens-soccer/schedule/2026", D(2026, 12, 11)),
+    _uni("fitwsoc", "Florida Institute of Technology (Women's Soccer)", "Florida Tech", "kfreels@fit.edu", "Freels", "Katy Freels (Head Coach, Women's Soccer)", "Florida", "NCAA D2",
+         "Congratulations on another strong season a year after the national title, with the 4-3 NCAA win over Florida Southern this fall. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "Campeonas nacionales de D2 el 13/12/2025 (3-0 a Franklin Pierce), primer título del programa, con Freels de entrenadora (news.fit.edu). 2026: 14-2-6; semifinal de la SSC; en la NCAA, 4-3 a Florida Southern y eliminadas en penaltis en Montevallo el 15/11 (floridatechsports.com, calendario 2026). Sin gira al extranjero localizada. D2.",
+         "floridatechsports.com/sports/womens-soccer/coaches / floridatechsports.com/sports/womens-soccer/schedule/2026 / news.fit.edu/?p=83405", D(2026, 12, 11)),
+    _uni("jhumsoc", "Johns Hopkins University (Men's Soccer)", "Johns Hopkins", "hopkinsmenssoccer@jhu.edu", "Appleby", "Craig Appleby (Men's Soccer Head Coach); buzón del programa", "Maryland", "NCAA D3",
+         "Congratulations on the Centennial title, 1-0 over Haverford in the final, and the NCAA win over Roger Williams. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 14-5-2; campeón del torneo de la Centennial (2-1 a Muhlenberg y 1-0 a Haverford el 8/11). En la NCAA, 2-1 a Roger Williams y 1-2 en la prórroga en Williams el 15/11 (hopkinssports.com, calendario 2026). Sin gira al extranjero localizada. Correo: buzón del programa. Haverford (tanda 10) perdió esa final: no mencionar a Hopkins en ese hilo.",
+         "hopkinssports.com/sports/mens-soccer/coaches / hopkinssports.com/sports/mens-soccer/schedule/2026", D(2026, 12, 17)),
+    _uni("pennmsoc", "University of Pennsylvania (Men's Soccer)", "Penn", "brgill@upenn.edu", "Gill", "Brian Gill (James C. Gentle Head Coach, desde 2018)", "Pensilvania", "NCAA D1",
+         "I saw the team beat Yale 3-1 in the Ivy League semifinal in November to reach the final. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 8-4-5; 3-1 a Yale en la semifinal de la Ivy el 12/11 y 0-2 con Cornell en la final el 15/11 (pennathletics.com, calendario 2026). Sin gira al extranjero localizada.",
+         "pennathletics.com/sports/mens-soccer/coaches / pennathletics.com/sports/mens-soccer/schedule/2026", D(2026, 12, 17)),
+    _uni("cornmsoc", "Cornell University (Men's Soccer)", "Cornell", "msoccer@cornell.edu", "Smith", "John Smith (Head Coach desde 2016); buzón del programa", "Nueva York", "NCAA D1",
+         "Congratulations on the Ivy League title and the run to the NCAA semifinals, with the 1-0 win at UCLA. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 17-3-1, campeón de la Ivy y del torneo (2-0 a Penn el 15/11). En la NCAA, 6-0 a FDU, 2-1 en la prórroga en Rutgers, 5-0 a Grand Canyon y 1-0 en UCLA el 5/12. Semifinal con Marshall el 11/12 y final el 14/12: REVISAR el primer párrafo antes de enviar. Gira por Mánchester en la primavera de 2023 (cornellbrsn.com, crónica de estudiantes; no va en el texto). Correo: buzón del programa.",
+         "cornellbigred.com/sports/mens-soccer/coaches / cornellbigred.com/sports/mens-soccer/schedule/2026 / cornellbrsn.com/post/going-global-with-men-s-soccer", D(2027, 1, 11)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 
