@@ -1808,6 +1808,18 @@
       "task": "Confirmar que salieron los correos de hoy",
       "estado": "Hecho",
       "nota": "Europa 4:30: salieron Carrigaline (FU2) y Keadue (cierre). Letterkenny (FU2), Ross (cierre) y Virtu (cierre) del 07/12 siguen sin salir. América (9:30 a 12:30) la comprueba la sesión de envíos."
+    },
+    {
+      "date": "2026-12-09",
+      "task": "Revisión diaria",
+      "estado": "Hecho",
+      "nota": "Bandeja (24 h): solo ALBION del 08/12, ya contestado; 0 rebotes. LinkedIn: aceptan Brian Knapp (mensaje aprobado enviado) y Jon Burklo (texto para el OK de Joel). 5 invitaciones sin nota."
+    },
+    {
+      "date": "2026-12-09",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "Europa 4:30: el generador no tenía nada para hoy. Letterkenny (FU2), Ross (cierre), Virtu (cierre), Southern Connecticut (FU1 del 07/12) y United PDX (FU2 del 08/12) siguen en días pasados sin salir: no se reprograman a ciegas (moverlos adelantaba otros envíos); ver informe. América 9:30 la comprueba la sesión de envíos."
     }
   ],
   "textos": [
@@ -2499,6 +2511,66 @@
       "to": "Aceptaciones y mensajes",
       "date": "2026-12-08",
       "nota": "08/12: sin aceptaciones nuevas desde Ray Selvadurai (03/12) ni respuestas en Mensajes."
+    },
+    {
+      "club": "",
+      "to": "federico.bianchi@albionscsantamonica.org",
+      "date": "2026-12-08",
+      "nota": "Respuesta enviada el mismo día por la sesión de bandeja (2026-12-08-albion-santa-monica.txt)"
+    },
+    {
+      "club": "Hartwick College (Women's Soccer)",
+      "to": "Brian Knapp",
+      "date": "2026-12-09",
+      "nota": "09/12: aceptó la invitación el 08/12 y se le manda el mensaje (a) aprobado el 19/11 (Thanks for connecting, Coach Knapp!...). Enviado y comprobado en Mensajes. Su Email 1 sale hoy."
+    },
+    {
+      "club": "Metropolitan Oval (Coach Experience)",
+      "to": "Jon Burklo",
+      "date": "2026-12-09",
+      "nota": "09/12: aceptó el 08/12. No se le manda el texto de clubes: texto de Coach Experience en el informe del 09/12 para el OK de Joel ('OK Burklo')."
+    },
+    {
+      "club": "Johns Hopkins University (Women's Soccer)",
+      "to": "Dan Weiler",
+      "date": "2026-12-09",
+      "nota": "09/12: invitación sin nota (Head Women's Soccer Coach, Johns Hopkins. Tanda 11, Email 1 el 11/12), en Pendiente. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Johns Hopkins University (Men's Soccer)",
+      "to": "Craig Appleby",
+      "date": "2026-12-09",
+      "nota": "09/12: invitación sin nota (Head Men's Soccer Coach, Johns Hopkins. Tanda 11, Email 1 el 17/12), en Pendiente. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "SUNY Cortland (Men's Soccer)",
+      "to": "Steve Axtell",
+      "date": "2026-12-09",
+      "nota": "09/12: invitación sin nota (Head Coach Cortland Men's Soccer. Email 1 el 09/12), en Pendiente. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Clemson University (Women's Soccer)",
+      "to": "Eddie Radwanski",
+      "date": "2026-12-09",
+      "nota": "09/12: invitación sin nota (Head Coach Women's Soccer, Clemson. Email 1 el 09/12), en Pendiente. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Harvard University (Men's Soccer)",
+      "to": "Josh Shapiro",
+      "date": "2026-12-09",
+      "nota": "09/12: invitación sin nota (Men's Soccer Coach at Harvard; perfil de 2º grado, hay un segundo perfil homónimo de 3er grado. Email 1 el 09/12), en Pendiente. Si acepta, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "Tanda 11 y correos de la semana sin perfil",
+      "to": "Katy Freels, Brian Gill, John Smith, Patrick Naughter, Danny Blank, Molly Kovarik, Tyler Mensch, Mindy Quigg, Alyssa Krause",
+      "date": "2026-12-09",
+      "nota": "09/12: sin perfil con el cargo actual (Freels sale como jugadora de Sky Blue FC y Kovarik como asistente en Washington College). Solo correo."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-09",
+      "nota": "09/12: aceptaron Brian Knapp (Hartwick) y Jon Burklo (Met Oval) el 08/12. En Mensajes solo una oferta de edición de vídeo (Lavanya Pandey), sin interés comercial: no se contesta."
     }
   ],
   "clubes": [
