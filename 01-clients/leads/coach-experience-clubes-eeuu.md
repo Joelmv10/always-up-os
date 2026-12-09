@@ -88,7 +88,7 @@ La semana del 21/12 es mala (Navidad) y la del 28/12 también. Ventana buena: **
 
 | Día | Para |
 |---|---|
-| 14/12 | Javier Oliva (Arlington), Kike Guijarro (Weston, en español) |
+| 14/12 | Kike Guijarro (Weston, en español). **Javier Oliva (Arlington) parado el 09/12:** su club estuvo con Enrique en España el 7 y el 8/12; se entra por Luis Gendive (`01-clients/propuestas/arlington-2027.md`) |
 | 15/12 | John O'Hara (Loudoun), Tino Mueller (Penn Fusion) |
 | 05/01 | John Harkes (McLean), Stephen Carson (FC Westchester) |
 | 06/01 | Shawn Comegys (Real Colorado), Charles Grado (Solar) |
