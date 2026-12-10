@@ -663,6 +663,66 @@
       "kind": "Email 1",
       "date": "2026-12-10",
       "nota": "Enviado por Claude a las 04:35"
+    },
+    {
+      "key": "bethesda",
+      "kind": "Follow-up 2",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:34"
+    },
+    {
+      "key": "clemwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:35"
+    },
+    {
+      "key": "icwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:36"
+    },
+    {
+      "key": "lvcmsoc",
+      "kind": "Follow-up 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:36"
+    },
+    {
+      "key": "nysc",
+      "kind": "Cierre",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:37"
+    },
+    {
+      "key": "smcwsoc",
+      "kind": "Follow-up 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:38"
+    },
+    {
+      "key": "scsuwsoc",
+      "kind": "Follow-up 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:39"
+    },
+    {
+      "key": "trinewsoc",
+      "kind": "Email 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:40"
+    },
+    {
+      "key": "unitedpdx",
+      "kind": "Follow-up 2",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:41"
+    },
+    {
+      "key": "ycpwsoc",
+      "kind": "Follow-up 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 09:41"
     }
   ],
   "tareas": [
