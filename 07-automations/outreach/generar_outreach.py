@@ -779,6 +779,24 @@ UNIVERSIDADES = [
          "I saw the team's 2-1 win at top-ranked Rollins in September, on the way to a place in the Sunshine State Conference tournament. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
          "2026: 9-3-5, 5-1-4 en la SSC; 2-1 en Rollins (n.º 1) el 9/9, crónica titulada como victoria histórica, y 1-0 a Florida Tech (n.º 22) el 30/9; cuartos del torneo de la SSC, 1-2 con Tampa el 2/11 (erauathletics.com, calendario 2026). Gregson, inglés, entrenador desde 1994 (erauathletics.com, 3/7/2023, 30.ª temporada en 2023). Sin gira al extranjero localizada. D2.",
          "erauathletics.com/sports/mens-soccer/coaches / erauathletics.com/sports/mens-soccer/schedule/2026", D(2027, 1, 20)),
+    # Tanda 13 (10/12/2026, turno del jueves: giras universitarias). Correo leído en la página oficial de entrenadores (o la ficha del entrenador) de 2026.
+    # Tres son de la costa oeste y Hawái: salen a las 9:30 de Nueva York como el resto (6:30 en el Pacífico), se leen al empezar su día.
+    _uni("spumsoc", "Seattle Pacific University (Men's Soccer)", "Seattle Pacific", "sakudak1@spu.edu", "Sakuda", "Kevin Sakuda (Men's Soccer Head Coach)", "Washington", "NCAA D2",
+         "Congratulations on the GNAC title, the program's seventh, and the run to the NCAA second round. I saw the team toured Spain in August 2023, with games in Girona, San Sebastián, Vitoria and Bilbao. A trip back in 2027 or 2028 could take the players inside the clubs themselves, as a preseason or a spring trip.",
+         "Gira por España en agosto de 2023: Girona, San Sebastián, Vitoria y Bilbao, con parada en Biarritz (spufalcons.com, 4/8/2023; The Falcon, 13/9/2023). 2026: 17-4-1, campeón de la GNAC (3-1 a Western Oregon el 7/11, séptimo título) y 1-2 con Regis en la segunda ronda de la NCAA D2 el 14/11 (spufalcons.com, calendario 2026). D2: la gira de 2023 hace que 2027 encaje.",
+         "spufalcons.com/sports/mens-soccer/roster/coaches/kevin-sakuda/992 / spufalcons.com/sports/mens-soccer/schedule/2026 / spufalcons.com/news/2023/8/4/23_gen_msoc_Aug4.aspx", D(2027, 1, 21)),
+    _uni("woowsoc", "The College of Wooster (Women's Soccer)", "Wooster", "dvbrown@wooster.edu", "Brown", "David \"Geordie\" Brown (Head Coach, Women's Soccer)", "Ohio", "NCAA D3",
+         "Congratulations on the NCAC title, the program's first since 2010, unbeaten in conference play. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
+         "2026: 11-4-3, 6-0-1 en la NCAC; 1-0 a John Carroll el 24/10 (primer título de la NCAC desde 2010) y 2-3 con John Carroll en la semifinal del torneo el 4/11 (woosterathletics.com, calendario 2026). Según el buscador, viaje de una semana a España en mayo de 2023 (wooster.prestosports.com, página que da 403, no leída: no va en el texto, pregunta para la llamada). D3.",
+         "woosterathletics.com/sports/womens-soccer/roster/coaches/david-geordie-brown/504 / woosterathletics.com/sports/womens-soccer/schedule/2026", D(2027, 1, 21)),
+    _uni("hawwsoc", "University of Hawai'i (Women's Soccer)", "Hawai'i", "mnaga@hawaii.edu", "Nagamine", "Michele Nagamine (Head Coach, Women's Soccer)", "Hawái", "NCAA D1",
+         "Congratulations on the season and the run to the Mountain West semifinal, only lost in double overtime. With the NCAA now allowing Division I programs a foreign tour every year, a trip to Spain could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "2026: 9-7-2, 6-3-1 en la Mountain West; semifinal del torneo perdida 1-2 en la doble prórroga con Wyoming el 11/11 (hawaiiathletics.com, calendario 2026). Según el Star-Advertiser (23/5/2023, página que da 403), el equipo viajó al extranjero en mayo de 2023 y ya estuvo en España en 2017: no va en el texto, pregunta para la llamada.",
+         "hawaiiathletics.com/sports/womens-soccer/coaches / hawaiiathletics.com/sports/womens-soccer/schedule/2026", D(2027, 1, 22)),
+    _uni("chicomsoc", "California State University, Chico (Men's Soccer)", "Chico State", "lrestrepo@csuchico.edu", "Restrepo", "Felipe Restrepo (Head Men's Soccer Coach)", "California", "NCAA D2",
+         "I saw the program's 11 day trip to Spain in 2017, from Sevilla to Madrid and a visit to the Bernabéu. A trip back in 2027 or 2028 could take the players inside the clubs themselves, training with their coaches, as a preseason or a spring trip.",
+         "Viaje de 11 días por España del 31/7/2017, de Sevilla a Madrid, con visita al Bernabéu, con equipo, entrenadores, antiguos alumnos y padres (today.csuchico.edu, 8/8/2017). 2026 flojo (4-10-4, 1-7-4 en la CCAA): el dato es el viaje, no la temporada. D2.",
+         "chicowildcats.com/sports/mens-soccer/coaches / today.csuchico.edu/?p=6951 / chicowildcats.com/sports/mens-soccer/schedule/2026", D(2027, 1, 22)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 

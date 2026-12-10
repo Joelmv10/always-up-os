@@ -1832,6 +1832,36 @@
       "task": "Confirmar que salieron los correos de hoy",
       "estado": "Hecho",
       "nota": "Europa 4:30: el generador no tenía nada para hoy. Letterkenny (FU2), Ross (cierre), Virtu (cierre), Southern Connecticut (FU1 del 07/12) y United PDX (FU2 del 08/12) siguen en días pasados sin salir: no se reprograman a ciegas (moverlos adelantaba otros envíos); ver informe. América 9:30 la comprueba la sesión de envíos."
+    },
+    {
+      "date": "2026-12-10",
+      "task": "Revisión diaria",
+      "estado": "Hecho",
+      "nota": "Bandeja (24 h): solo el acuse automático de Mount Merrion (da gm@mmyfc.ie como correo del General Manager); 0 rebotes. LinkedIn: sin aceptaciones nuevas ni respuestas. 5 invitaciones sin nota (tanda 12)."
+    },
+    {
+      "date": "2026-12-10",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "Europa 4:30: salieron Catterick y Mount Merrion. La sesión de América del 09/12 no se ejecutó (nada en Enviados): sus 12 correos y los 5 atrasados del 07-08/12 se reprograman (CERRADO_HASTA 09/12). Hoy salen 10 en América; Hartwick, Harvard, Hood y Penn College el 11/12; Letterkenny, Ross y Virtu en la sesión de Europa del 11/12."
+    },
+    {
+      "date": "2026-12-10",
+      "task": "Investigar 25 contactos nuevos",
+      "estado": "Hecho",
+      "nota": "Tanda 13 (giras universitarias): Seattle Pacific (gira por España en 2023, campeón de la GNAC), Wooster, Hawái y Chico State, con correo leído en su web. Email 1 el 21 y 22/01. Validador en verde. Solo 4: el quinto no apareció."
+    },
+    {
+      "date": "2026-12-10",
+      "task": "Fichas oficiales 2027",
+      "estado": "Saltado",
+      "nota": "No han llegado las decisiones de la sesión con Enrique del 09/12 (la columna Decisión de sesion-enrique-2026-12-09.md sigue vacía). Se hace el día que Joel pegue los precios."
+    },
+    {
+      "date": "2026-12-10",
+      "task": "Textos de una página por producto",
+      "estado": "Saltado",
+      "nota": "Se pasa a cuando estén las decisiones del 09/12, para escribirlos una sola vez con fechas y condiciones. Hoy la prioridad fue rescatar los 17 correos atrasados."
     }
   ],
   "textos": [
@@ -2583,6 +2613,24 @@
       "to": "Aceptaciones y mensajes",
       "date": "2026-12-09",
       "nota": "09/12: aceptaron Brian Knapp (Hartwick) y Jon Burklo (Met Oval) el 08/12. En Mensajes solo una oferta de edición de vídeo (Lavanya Pandey), sin interés comercial: no se contesta."
+    },
+    {
+      "club": "Tanda 12 de universidades",
+      "to": "Samar Azem, Jon Anderson, Todd Anckaitis, Jake Beverlin, David Gregson",
+      "date": "2026-12-10",
+      "nota": "10/12: invitaciones sin nota (cargo comprobado: Villanova, Babson, Swarthmore, UMass Boston y Embry-Riddle), en Pendiente. Si aceptan, mensaje (a) de entrenadores universitarios aprobado el 19/11."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-10",
+      "nota": "10/12: sin aceptaciones nuevas desde el 08/12 ni respuestas. Jon Burklo sigue esperando el OK de Joel."
+    },
+    {
+      "club": "Mount Merrion Youths FC",
+      "to": "info@mmyfc.ie",
+      "date": "2026-12-10",
+      "nota": "10/12: acuse automático tras el Email 1. Da gm@mmyfc.ie (General Manager) y academy@mmyfc.ie. Si no contestan al follow-up, probar con gm@."
     }
   ],
   "clubes": [
