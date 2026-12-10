@@ -651,6 +651,18 @@
       "kind": "Follow-up 1",
       "date": "2026-12-08",
       "nota": "Enviado por Claude a las 09:41"
+    },
+    {
+      "key": "catterick",
+      "kind": "Email 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 04:34"
+    },
+    {
+      "key": "mmyfc",
+      "kind": "Email 1",
+      "date": "2026-12-10",
+      "nota": "Enviado por Claude a las 04:35"
     }
   ],
   "tareas": [
