@@ -1018,7 +1018,9 @@ LI_ADELANTO = {"Jeff Oleck": D(2026, 11, 11), "Iain Scott": D(2026, 11, 11),
 
 
 LUNES_A_VIERNES_DESDE = D(2026, 11, 19)  # 18/11: Joel pide más alcance; desde el 19/11 se envía de lunes a viernes (máx. CAP_DIA al día)
-CERRADO_HASTA = D(2026, 12, 4)  # 05/12 (turno): el 04/12 no salió ningún correo de outreach (Downtown United duplicado); los 8 pendientes (Clemson, Fort Lauderdale, IFA FU1, Ithaca, Tampa Bay, Trine, Buffalo y Werner Dasbach) pasan a los siguientes huecos desde el 07/12. Antes, 03/12 (turno): la sesión de envíos arrancó a las 8:40 (Mac dormido) con el generador anterior y mandó 11 (los del 03 y parte del 04/12); los 7 que quedan (Tampa Bay, Buffalo, Fort Lauderdale, Downtown United x2, IFA FU1 y el cierre de Hastings) pasan al 04/12. Antes: el 02/12 se cerró con lo que salió (6 de Europa y 5 de América, tope de 12); Tampa Bay United, Buffalo, Fort Lauderdale United, Downtown United (Werner Dasbach) y el FU1 de IFA van a los siguientes huecos. 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
+CERRADO_HASTA = D(2026, 12, 9)  # 10/12 (turno): la sesión de América del 09/12 no se ejecutó (Enviados no tiene nada de ese día) y siguen sin salir Letterkenny (FU2), Ross y Virtu (cierres) y Southern Connecticut (FU1) del 07/12 y United PDX (FU2) del 08/12. Lo no enviado va desde el 10/12; lo europeo desde el 11/12 (EUROPA_CERRADO_HASTA), porque la sesión de Europa del 10/12 ya había corrido. Antes, 05/12 (turno): el 04/12 no salió ningún correo de outreach (Downtown United duplicado); los 8 pendientes (Clemson, Fort Lauderdale, IFA FU1, Ithaca, Tampa Bay, Trine, Buffalo y Werner Dasbach) pasan a los siguientes huecos desde el 07/12. Antes, 03/12 (turno): la sesión de envíos arrancó a las 8:40 (Mac dormido) con el generador anterior y mandó 11 (los del 03 y parte del 04/12); los 7 que quedan (Tampa Bay, Buffalo, Fort Lauderdale, Downtown United x2, IFA FU1 y el cierre de Hastings) pasan al 04/12. Antes: el 02/12 se cerró con lo que salió (6 de Europa y 5 de América, tope de 12); Tampa Bay United, Buffalo, Fort Lauderdale United, Downtown United (Werner Dasbach) y el FU1 de IFA van a los siguientes huecos. 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
+
+EUROPA_CERRADO_HASTA = D(2026, 12, 10)  # 10/12 (turno): la sesión de Europa (4:30) de este día ya corrió; lo europeo sin enviar va después
 
 
 def nivela(rows, fijos=None, cerrado_hasta=None):
@@ -1028,6 +1030,12 @@ def nivela(rows, fijos=None, cerrado_hasta=None):
     us = {p["club"] for p in PROSPECTS_US}
     carga, ultimo = {}, {}
     orden = sorted(rows, key=lambda r: (r["date"], r["kind"] in ("Email 1", "Formulario web"), r["club"]))
+    # 10/12 (turno): lo ya enviado cuenta en el tope de su día desde el principio (antes se contaba al llegar a su fila
+    # y un día podía quedar con más envíos que el tope; el script de envío paraba los que sobraban y se quedaban atrás).
+    for r in orden:
+        if r["kind"] in ENVIOS and (r["key"], r["kind"]) in fijos:
+            d0 = fijos[(r["key"], r["kind"])]
+            carga[d0] = carga.get(d0, 0) + 1
     for r in orden:
         if r["kind"] == "DM en redes":
             continue
@@ -1036,7 +1044,6 @@ def nivela(rows, fijos=None, cerrado_hasta=None):
         if (r["key"], r["kind"]) in fijos:
             d = fijos[(r["key"], r["kind"])]
             r["date"] = d
-            carga[d] = carga.get(d, 0) + 1
             ultimo[r["club"]] = max(ultimo.get(r["club"], d), d)
             continue
         d = r["date"]
@@ -1055,6 +1062,10 @@ def nivela(rows, fijos=None, cerrado_hasta=None):
             d2 = ajusta(d, r["club"] in us)
             if d2 != d:
                 d = d2
+                continue
+            if (d <= EUROPA_CERRADO_HASTA and r["kind"] != "Formulario web" and d >= D(2026, 12, 7)
+                    and str(r.get("tz", "")).startswith(("Europe/", "Atlantic/"))):
+                d = EUROPA_CERRADO_HASTA + dt.timedelta(days=1)
                 continue
             if (d.weekday() in (1, 2, 3) or d == VIERNES_PUENTE or (d >= LUNES_A_VIERNES_DESDE and d.weekday() < 5)) and carga.get(d, 0) < cap_dia(d):
                 break
