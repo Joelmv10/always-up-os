@@ -91,3 +91,60 @@ Joel
 | 5 días después de cada uno | Un recordatorio corto | Sesión de envíos |
 
 Al que conteste: ficha (`02-sales/assets/Always-Up-Programa-12-dias-Real-Union.pdf` en español o `02-sales/assets/Always-Up-12-Day-Program-Real-Union.pdf` en inglés) y enlace al formulario. Si pregunta por comisión o precio, llamada con Joel, nunca por escrito.
+
+---
+
+## Tanda Puerto Rico: clubes de la Liga Puerto Rico y fútbol universitario (12/12/2026, sesión de crecimiento)
+
+> **Por qué Puerto Rico:** es el mercado del caso de Adrián, se escribe en español, los jugadores son ciudadanos de EEUU (entran en España sin visado para 12 días) y la Liga Puerto Rico es semiprofesional: casi ningún jugador de 18 a 24 años tiene una salida clara. Hasta hoy solo teníamos Metropolitan FA y LigaPro (correo del 03/12).
+>
+> **Cómo se ha comprobado:** los correos están publicados en la página de clubes de la Federación Puertorriqueña de Fútbol ([fpfpuertorico.com/futbol-elite](https://fpfpuertorico.com/futbol-elite/)) o en la web de la universidad. Los equipos, entrenadores y presidentes salen de Wikipedia (artículos de cada club) y de [RSSSF, Apertura 2026](https://www.rsssf.org/tablesp/p-rico2026b.html) (actualizado el 06/12/2026). **Ojo:** el directorio de la Federación no está al día. Incluye clubes que ya no juegan la liga (Bayamón FC, Puerto Rico Sol, FC Mayagüez), y casi todos los correos son de Gmail o Hotmail de directivos. Siguen siendo contactos reales del club, pero puede haber algún rebote: `revisar_rebotes.py` lo detecta.
+
+### Con correo (para el texto E2 v2, ya aprobado el 03/12)
+| # | Organización | Por qué ahora | Persona (según la fuente) | Correo | Teléfono | Fuente |
+|---|---|---|---|---|---|---|
+| PR1 | **Academia Quintana** (San Juan) | Campeón del Apertura 2025 y del Clausura 2026, y finalista del Apertura 2026 contra Metropolitan. El club con más nivel de la isla | Benjamín Martínez, presidente; Elismael Ortiz, entrenador | aqjccd@gmail.com | 787-661-8446 | [FPF](https://fpfpuertorico.com/futbol-elite/), [Wikipedia](https://en.wikipedia.org/wiki/Academia_Quintana), [RSSSF](https://www.rsssf.org/tablesp/p-rico2026b.html) |
+| PR2 | **Caguas Sporting FC** (Caguas) | Semifinalista del Apertura 2026 (perdió 2-1 con Metropolitan el 05/12) | Lisa Collazo, presidenta; Fernando Reyes, entrenador | ifopem@gmail.com; b_c_familia@hotmail.com | 787-600-2728 | [FPF](https://fpfpuertorico.com/futbol-elite/), [Wikipedia](https://en.wikipedia.org/wiki/Caguas_Sporting_FC) |
+| PR3 | **UPR Bayamón, Vaqueros** (fútbol de la LAI) | Semifinalista universitario 2025-26. Su entrenador, Fernando Reyes Correa (4.º año), parece ser el mismo del Caguas Sporting: **una sola persona con dos plantillas de 18 a 24 años**. Confirmarlo en la llamada | Fernando Reyes Correa, entrenador; Departamento Atlético | atletico.uprb@upr.edu | (787) 993-8950 | [UPRB, Departamento Atlético](https://www.uprb.edu/sobre-uprb/decanato-de-asuntos-estudiantiles/departamento-atletico/), [Metro, 21/11/2025](https://www.metro.pr/deportes/2025/11/21/vaqueros-de-la-upr-de-bayamon-avanzan-a-su-segunda-semifinal-y-buscan-su-primera-medalla-en-la-lai/) |
+| PR4 | **Guaynabo FC** (Guaynabo) | En la liga 2026-27 (absorbió a Guaynabo Gol) | Sebastián Uranga, entrenador según Wikipedia (el Apertura quizá lo llevó Jordan Pérez) | javilesborrero@gmail.com | 787-406-7415 | [FPF](https://fpfpuertorico.com/futbol-elite/), [Wikipedia](https://en.wikipedia.org/wiki/Guaynabo_FC) |
+| PR5 | **Bayamón FC** (Bayamón) | Histórico de la liga (ya no está en la temporada 2026-27). Sigue teniendo cantera y jugadores adultos | Sin nombre en la fuente | bayamonfc@gmail.com; rcv14@hotmail.com | 787-640-0167 | [FPF](https://fpfpuertorico.com/futbol-elite/) |
+| PR6 | **Puerto Rico Sol** (Mayagüez) | Exclub de la liga, oeste de la isla | Sin nombre en la fuente | puertoricosolfutbol@gmail.com | 787-517-8696 | [FPF](https://fpfpuertorico.com/futbol-elite/) |
+| PR7 | **FC Mayagüez** (Mayagüez) | Exclub de la liga, misma ciudad que los Tarzanes de la UPRM (semifinalistas universitarios) | Sin nombre en la fuente | frankgabbo@hotmail.com | 787-717-6869 | [FPF](https://fpfpuertorico.com/futbol-elite/) |
+| PR8 | **Metropolitan FA** (ya escrito el 03/12) | Finalista del Apertura 2026. No se le escribe otra vez: si no ha contestado al recordatorio, Joel puede escribir directamente a Jorge Silvetti | Jorge Silvetti, fundador y entrenador | jorge@metropolitanfootball.com (además de metropolitan.football@gmail.com) | 787-405-6688 | [FPF](https://fpfpuertorico.com/futbol-elite/) |
+
+### Solo nombre (por LinkedIn, Instagram o teléfono; Joel)
+| # | Organización | Persona | Cómo llegar | Fuente |
+|---|---|---|---|---|
+| PR9 | **UPR Río Piedras, Gallitos** (campeón de la LAI 2024-25 y semifinalista 2025-26) | Artemio "Temo" López, entrenador | LinkedIn o centralita del recinto, (787) 764-0000. La web de deportes del recinto no carga | [Metro, 08/09/2025](https://www.metro.pr/deportes/2025/09/08/futbol-de-la-lai-arranca-con-los-gallitos-de-la-upr-en-defensa-de-su-campeonato/) |
+| PR10 | **Interamericana, Tigres** (subcampeón de la LAI 2024 y semifinalista 2025-26) | Sin nombre | Instagram del equipo | [Metro, 21/11/2025](https://www.metro.pr/deportes/2025/11/21/vaqueros-de-la-upr-de-bayamon-avanzan-a-su-segunda-semifinal-y-buscan-su-primera-medalla-en-la-lai/) |
+| PR11 | **Ponce FC** (semifinalista del Apertura 2026) | Lucas Medina, presidente | Solo Facebook | [Wikipedia](https://en.wikipedia.org/wiki/Ponce_FC) |
+
+**Descartados por ahora:** EF Taurinos de Cayey (su web no tiene contacto), San Juan FC (web cerrada con contraseña), Puerto Rico Surf (la Federación lo deja vacío y su dominio no carga), DS Edusoccer (solo Facebook) y los equipos femeninos (Caribbean Stars tiene correo, pero el Real Unión es masculino: cuando haya un club femenino en el catálogo se retoma). La web de la LAI (ligaatletica.org) no existe y las de deportes de la UPRM, Sagrado y la Católica no cargan.
+
+### Texto: E2 v2 (aprobado el 03/12), solo cambia el saludo
+```
+Asunto: Sus jugadores y un club en España
+
+Hola, [nombre o "equipo de [club]"]:
+
+Soy Joel Martinez, de Always Up. Organizamos periodos de entrenamiento para jugadores en clubes de España, según su nivel: por ejemplo, 12 días en el Real Unión de Irún (Primera Federación).
+
+El jugador entrena cada día con el cuerpo técnico del club, vive en España con alojamiento y comidas, y se lleva vídeo y un informe de los entrenadores. Es una oportunidad real de enseñar lo que vale delante de un club español.
+
+Si tienen jugadores a los que les pueda interesar, les mando la ficha o lo hablamos 10 minutos por teléfono.
+
+Un saludo,
+Joel Martinez
+Always Up
+```
+Sin la frase de los más jóvenes (falta que Enrique confirme club, edad y supervisión). Para la UPR Bayamón, cambiar "Si tienen jugadores" por "Si alguno de sus jugadores termina este curso o quiere seguir jugando después de la universidad".
+
+**Para Fernando Reyes (PR2 y PR3), una sola vez:** que el correo vaya a atletico.uprb@upr.edu con "A la atención de Fernando Reyes Correa, entrenador de fútbol" y una línea más: "Entiendo que también entrena al Caguas Sporting; el programa sirve igual para los jugadores del club." Así no recibe dos correos iguales. A Caguas (PR2) va el correo normal a la presidenta.
+
+### Calendario propuesto (con "OK Puerto Rico" de Joel)
+| Fecha | Qué |
+|---|---|
+| Martes 15/12 (se abre la reserva) | PR1 Quintana, PR2 Caguas, PR3 UPR Bayamón y PR4 Guaynabo |
+| Miércoles 16/12 | PR5 Bayamón FC, PR6 Puerto Rico Sol y PR7 FC Mayagüez |
+| Jueves 07/01 (tras la pausa de Navidad) | Un recordatorio corto a quien no conteste |
+| Cuando quiera Joel | PR9 Temo López por LinkedIn (mismo texto en corto) y PR8 Jorge Silvetti si Metropolitan no ha contestado |
