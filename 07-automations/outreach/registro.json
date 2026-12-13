@@ -1922,6 +1922,24 @@
       "task": "Textos de una página por producto",
       "estado": "Saltado",
       "nota": "Se pasa a cuando estén las decisiones del 09/12, para escribirlos una sola vez con fechas y condiciones. Hoy la prioridad fue rescatar los 17 correos atrasados."
+    },
+    {
+      "date": "2026-12-11",
+      "task": "Revisión diaria",
+      "estado": "Saltado",
+      "nota": "El 11/12 no corrió ninguna sesión (ni turno ni envíos; Mac en reposo o apagado). Se hizo el 12/12: bandeja de 48 h sin correos de personas y 0 rebotes."
+    },
+    {
+      "date": "2026-12-11",
+      "task": "Actualizar el CRM con lo que ha pasado esta semana",
+      "estado": "Hecho",
+      "nota": "Hecho el 12/12: ninguna respuesta nueva de clubes esta semana, sin cambios de estado. Envíos del 11/12 reprogramados desde el 14/12 y Excel regenerado."
+    },
+    {
+      "date": "2026-12-12",
+      "task": "Revisión diaria",
+      "estado": "Hecho",
+      "nota": "Bandeja (48 h) sin correos de personas, 0 rebotes. LinkedIn: aceptó Reuben Burk (Connecticut College) y se le mandó el mensaje (a). 6 invitaciones sin nota: Sakuda, Brown, Nagamine, Restrepo, Brenner y Luis de la Fuente (Briar Cliff)."
     }
   ],
   "textos": [
@@ -2691,6 +2709,12 @@
       "to": "info@mmyfc.ie",
       "date": "2026-12-10",
       "nota": "10/12: acuse automático tras el Email 1. Da gm@mmyfc.ie (General Manager) y academy@mmyfc.ie. Si no contestan al follow-up, probar con gm@."
+    },
+    {
+      "club": "Connecticut College (Men's Soccer)",
+      "to": "LinkedIn: Reuben Burk",
+      "date": "2026-12-12",
+      "nota": "12/12: aceptó la invitación y se le mandó el mensaje aprobado (a) para entrenadores universitarios."
     }
   ],
   "clubes": [
