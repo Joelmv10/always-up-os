@@ -747,6 +747,48 @@
       "kind": "Cierre",
       "date": "2026-12-14",
       "nota": "Enviado por Claude a las 04:36"
+    },
+    {
+      "key": "delco",
+      "kind": "Follow-up 2",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:34"
+    },
+    {
+      "key": "ftl",
+      "kind": "Follow-up 1",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:35"
+    },
+    {
+      "key": "hartwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:35"
+    },
+    {
+      "key": "loufusz",
+      "kind": "Follow-up 2",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:36"
+    },
+    {
+      "key": "slsg",
+      "kind": "Follow-up 2",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:37"
+    },
+    {
+      "key": "tbu",
+      "kind": "Follow-up 1",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:38"
+    },
+    {
+      "key": "ubwsoc",
+      "kind": "Follow-up 1",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 09:39"
     }
   ],
   "tareas": [
