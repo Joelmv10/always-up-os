@@ -146,6 +146,23 @@ Criterio del jueves: programas que ya viajaron al extranjero (mejor si fue hace 
 
 **LinkedIn (12/12):** invitación sin nota a Kevin Sakuda, Geordie Brown, Michele Nagamine y Felipe Restrepo, todos con el cargo comprobado en el perfil y en Pendiente. También a Kevin Brenner (Haverford, tanda 10). Patrick Naughter (Montclair) y Danny Blank (TCNJ) no salen en LinkedIn.
 
+## Tanda 14 (14/12/2026, turno diario, agente de prospección): en el generador, Email 1 el 25, 26 y 27/01/2027
+
+Correo leído en la página oficial de entrenadores de 2026 y MX comprobado en dns.google el 14/12. Ninguno tiene gira al extranjero localizada: el dato es de la temporada 2026. Fuentes completas en la nota de cada entrada del generador.
+
+| Universidad | División | Equipo | Entrenador principal | Correo | Dato concreto | Estado |
+|---|---|---|---|---|---|---|
+| NJIT (NJ) | NCAA D1 | Masculino | Fernando Barboto | barboto@njit.edu ([coaches](https://njithighlanders.com/sports/mens-soccer/coaches)) | 1-0 en UAlbany (n.º 1) en la semifinal de la America East; final perdida en Bryant ([calendario 2026](https://njithighlanders.com/sports/mens-soccer/schedule/2026)) | Correo 1 (`njitmsoc`), 25/01. LinkedIn: invitación 14/12 |
+| Vassar College (NY) | NCAA D3 | Femenino | Madeline Buckley | mbuckley@vassar.edu ([coaches](https://vassarathletics.com/sports/womens-soccer/coaches)) | Primera temporada: campeonas de la Liberty League y cuartos de la NCAA ([calendario 2026](https://vassarathletics.com/sports/womens-soccer/schedule/2026)) | Correo 1 (`vaswsoc`), 25/01. Sin perfil de LinkedIn comprobable |
+| Tufts University (MA) | NCAA D3 | Masculino | Kyle Dezotell | menssoccer@tufts.edu, buzón del programa ([coaches](https://gotuftsjumbos.com/sports/mens-soccer/coaches)) | Campeón de la NESCAC y cuartos de la NCAA, un año después del título nacional de 2025 ([calendario 2026](https://gotuftsjumbos.com/sports/mens-soccer/schedule/2026)) | Correo 1 (`tuftmsoc`), 26/01. LinkedIn: invitación 14/12 (7 contactos comunes) |
+| Florida Institute of Technology | NCAA D2 | Masculino | Nick Robinson | nrobinson@fit.edu ([coaches](https://floridatechsports.com/sports/mens-soccer/coaches)) | Primer título de la liga regular de la SSC en 33 años ([calendario 2026](https://floridatechsports.com/sports/mens-soccer/schedule/2026)) | Correo 1 (`fitmsoc`), 26/01. LinkedIn: el único perfil en Melbourne dice ayudante en Eastern Florida State; no se invita |
+| Middlebury College (VT) | NCAA D3 | Femenino | Peter Kim | wsoc@middlebury.edu, buzón del programa ([coaches](https://athletics.middlebury.edu/sports/womens-soccer/coaches)) | Final Four de la NCAA 2026 ([calendario 2026](https://athletics.middlebury.edu/sports/womens-soccer/schedule/2026)) | Correo 1 (`middwsoc`), 27/01. LinkedIn: perfil sin cargo, no se invita |
+| MIT (MA) | NCAA D3 | Femenino | Martin Desmarais | mjd@mit.edu ([coaches](https://mitathletics.com/sports/womens-soccer/coaches)) | 21-3-1, 11-0 en la NEWMAC y campeonas del torneo ([calendario 2026](https://mitathletics.com/sports/womens-soccer/schedule/2026)) | Correo 1 (`mitwsoc`), 27/01. Sin perfil en LinkedIn |
+
+**Reservas y descartes (14/12):** Jacksonville masculino (Ali Simmons, asimmon17@ju.edu comprobado; temporada floja, reserva) y Hamilton femenino (sin leer su página de entrenadores). Penn State Behrend, Carnegie Mellon y Tampa dan 403; Florida, Drexel, Pitt, Bucknell y Temple no muestran contenido. No ha salido ninguno de Pensilvania.
+
+**LinkedIn (14/12), además de la tanda:** invitación sin nota a Natxo Faus (ayudante y entrenador de porteros de Jacksonville, formado en el Valencia), Thomás Pazo Tourinho (Football Coach en Pueblo, Colorado) y Fernando Reyes Correa (primer equipo del Caguas Sporting, Puerto Rico; para el programa de jugadores, sin mensaje hasta el OK de Joel). El perfil de **Luis de la Fuente** dice "Graduate Assistant Men's Soccer Coach at Briar Cliff", no Director of Soccer: comprobar antes de mandarle el correo.
+
 ## Personas que abren puertas: entrenadores españoles en universidades de EEUU (12/12/2026, turno del sábado)
 
 Idea: un entrenador español en una universidad de EEUU conoce el Atlético, la Real Sociedad y el Sporting por dentro, nos puede hablar en español y puede llevar a su equipo o recomendarnos a sus colegas de conferencia. Se le escribe en español, de tú a tú, sin plantilla.

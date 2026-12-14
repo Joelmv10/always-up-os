@@ -1964,6 +1964,24 @@
       "task": "Revisión diaria",
       "estado": "Hecho",
       "nota": "Bandeja (48 h) sin correos de personas, 0 rebotes. LinkedIn: aceptó Reuben Burk (Connecticut College) y se le mandó el mensaje (a). 6 invitaciones sin nota: Sakuda, Brown, Nagamine, Restrepo, Brenner y Luis de la Fuente (Briar Cliff)."
+    },
+    {
+      "date": "2026-12-14",
+      "task": "Revisión diaria",
+      "estado": "Hecho",
+      "nota": "Bandeja (52 h): ningún correo de personas, 0 rebotes. LinkedIn: aceptó Steven Axtell (Cortland) y se le mandó el mensaje (a); sin respuestas. 5 invitaciones sin nota: Barboto, Dezotell, Faus, Pazo Tourinho y Fernando Reyes Correa."
+    },
+    {
+      "date": "2026-12-14",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "Europa 4:30: salieron Dalkey (cierre), Letterkenny (FU2), Ross (cierre) y Virtu (cierre); 0 rebotes en 52 h. Los de América (9:30 y 10:30) los envía y comprueba la sesión de envíos después de este turno."
+    },
+    {
+      "date": "2026-12-14",
+      "task": "Investigar 25 contactos nuevos",
+      "estado": "Hecho",
+      "nota": "Parcial: tanda 14 de 6 universidades con correo comprobado (NJIT, Vassar, Tufts, Florida Tech masculino, Middlebury y MIT), Email 1 el 25, 26 y 27/01, validador OK. Con la tanda 14 la cola de primeros correos llega al 27/01. No se llegó a 25: el resto queda para la tanda del martes 15/12."
     }
   ],
   "textos": [
@@ -2739,6 +2757,24 @@
       "to": "LinkedIn: Reuben Burk",
       "date": "2026-12-12",
       "nota": "12/12: aceptó la invitación y se le mandó el mensaje aprobado (a) para entrenadores universitarios."
+    },
+    {
+      "club": "SUNY Cortland (Men's Soccer)",
+      "to": "LinkedIn: Steven Axtell",
+      "date": "2026-12-14",
+      "nota": "14/12: aceptó el 13/12 y se le mandó el mensaje aprobado (a) para entrenadores universitarios."
+    },
+    {
+      "club": "Tanda 14 de universidades",
+      "to": "Fernando Barboto, Kyle Dezotell",
+      "date": "2026-12-14",
+      "nota": "14/12: invitaciones sin nota (cargo comprobado: NJIT y Tufts), en Pendiente. Buckley (Vassar), Robinson (Florida Tech), Kim (Middlebury) y Desmarais (MIT) sin perfil comprobable. Si aceptan, mensaje (a) de entrenadores universitarios."
+    },
+    {
+      "club": "Personas que abren puertas y Puerto Rico",
+      "to": "Natxo Faus, Thomás Pazo Tourinho, Fernando Reyes Correa",
+      "date": "2026-12-14",
+      "nota": "14/12: invitaciones sin nota (Jacksonville, Pueblo y Caguas Sporting). Si aceptan, NO se les manda el texto de clubes: su mensaje queda para el OK de Joel."
     }
   ],
   "clubes": [
