@@ -66,3 +66,4 @@
 - `formulario-solicitud.md`: preguntas del formulario.
 - `guia-de-llegada.md`: guía para el jugador antes de viajar.
 - `informe-final-plantilla.md`: plantilla del informe del cuerpo técnico.
+- `kit-respuesta-y-cierre.md`: qué contestar a cada respuesta (club, jugador, menor), guion de la llamada de 10 minutos, propuesta y reserva (14/12/2026).
