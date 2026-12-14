@@ -723,6 +723,30 @@
       "kind": "Follow-up 1",
       "date": "2026-12-10",
       "nota": "Enviado por Claude a las 09:41"
+    },
+    {
+      "key": "dalkey",
+      "kind": "Cierre",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 04:34"
+    },
+    {
+      "key": "letterkenny",
+      "kind": "Follow-up 2",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 04:34"
+    },
+    {
+      "key": "ross",
+      "kind": "Cierre",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 04:35"
+    },
+    {
+      "key": "virtu",
+      "kind": "Cierre",
+      "date": "2026-12-14",
+      "nota": "Enviado por Claude a las 04:36"
     }
   ],
   "tareas": [
