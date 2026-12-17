@@ -2084,6 +2084,42 @@
       "task": "Investigar 25 contactos nuevos",
       "estado": "Hecho",
       "nota": "Parcial: tanda 14 de 6 universidades con correo comprobado (NJIT, Vassar, Tufts, Florida Tech masculino, Middlebury y MIT), Email 1 el 25, 26 y 27/01, validador OK. Con la tanda 14 la cola de primeros correos llega al 27/01. No se llegó a 25: el resto queda para la tanda del martes 15/12."
+    },
+    {
+      "date": "2026-12-15",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Saltado",
+      "nota": "El 15/12 no corrió ninguna sesión (Mac apagado o app cerrada). El turno del 17/12 revisó 74 horas de bandeja: nada."
+    },
+    {
+      "date": "2026-12-15",
+      "task": "Confirmar que salieron los correos de hoy y mirar rebotes",
+      "estado": "Saltado",
+      "nota": "No salió ningún correo el 15/12; lo pendiente se reprograma desde el 18/12 (CERRADO_HASTA 17/12)."
+    },
+    {
+      "date": "2026-12-16",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Saltado",
+      "nota": "El 16/12 no corrió ninguna sesión. El turno del 17/12 revisó 74 horas de bandeja: nada."
+    },
+    {
+      "date": "2026-12-16",
+      "task": "Confirmar que salieron los correos de hoy y mirar rebotes",
+      "estado": "Saltado",
+      "nota": "No salió ningún correo el 16/12; lo pendiente se reprograma desde el 18/12."
+    },
+    {
+      "date": "2026-12-17",
+      "task": "Investigar 25 contactos nuevos con correo comprobado para la cola",
+      "estado": "Hecho",
+      "nota": "Tanda 15: 6 universidades D1 con gira al extranjero en 2023 y el mismo entrenador (Virginia, Wake Forest, Maryland, Syracuse, Georgetown y Brown), Email 1 del 28/01 al 01/02. Validador OK. 6 de 25: se priorizó calidad (gira previa) sobre volumen."
+    },
+    {
+      "date": "2026-12-17",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Bandeja de 74 horas: ningún correo de personas y 0 rebotes (ojo: no entra nada desde el 14/12 a las 21:09). LinkedIn: mensaje (a) a Kyle Dezotell."
     }
   ],
   "textos": [
@@ -2877,6 +2913,30 @@
       "to": "Natxo Faus, Thomás Pazo Tourinho, Fernando Reyes Correa",
       "date": "2026-12-14",
       "nota": "14/12: invitaciones sin nota (Jacksonville, Pueblo y Caguas Sporting). Si aceptan, NO se les manda el texto de clubes: su mensaje queda para el OK de Joel."
+    },
+    {
+      "club": "Tufts University (Men's Soccer)",
+      "to": "LinkedIn: Kyle Dezotell",
+      "date": "2026-12-17",
+      "nota": "17/12: aceptó el 16/12 y se le mandó el mensaje aprobado (a) para entrenadores universitarios. Enviado y comprobado en Mensajes (10:32)."
+    },
+    {
+      "club": "Jacksonville University (Men's Soccer)",
+      "to": "LinkedIn: Natxo Faus",
+      "date": "2026-12-17",
+      "nota": "17/12: aceptó el 14/12. No se le manda el texto de clubes (persona que abre puertas): mensaje en español en el informe del 17/12 para el OK de Joel ('OK Natxo')."
+    },
+    {
+      "club": "Tanda 15 de universidades y reservas",
+      "to": "Sasho Cirovski, Kia McNeill, Chugger Adair, Drew Kopp, Adrian Molina Díaz",
+      "date": "2026-12-17",
+      "nota": "17/12: invitaciones sin nota, comprobadas en Enviadas (Maryland, Brown, Virginia Tech x2 y Georgetown; Adair aún pone Associate Head Coach en LinkedIn, ahora es el primer entrenador). Tony da Luz (Wake Forest) ya tenía una invitación pendiente; McIntyre (Syracuse) y Nolan (Georgetown, dos perfiles) sin perfil claro; Swanson, Simmons y Amato sin perfil. Si aceptan los primeros entrenadores, mensaje (a); Kopp y Molina Díaz, texto para el OK de Joel."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-17",
+      "nota": "17/12: aceptaron Natxo Faus (14/12) y Kyle Dezotell (16/12). Sin respuestas en Mensajes. 78 invitaciones pendientes."
     }
   ],
   "clubes": [

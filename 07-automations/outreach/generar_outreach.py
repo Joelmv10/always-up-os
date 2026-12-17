@@ -824,6 +824,33 @@ UNIVERSIDADES = [
          "Congratulations on a 21-3-1 season, unbeaten in NEWMAC play and closed with the NEWMAC title, 4-0 in the final. A trip in 2027 or 2028 could take the players to Spain, training at the clubs themselves, as a preseason or a spring trip.",
          "2026: 21-3-1, 11-0 en la NEWMAC; campeonas del torneo (3-0 a Springfield, 2-1 a WPI y 4-0 a Salve Regina el 7/11). En la NCAA, 4-0 a Eastern Connecticut y 0-1 con Messiah (n.º 9) el 15/11 (mitathletics.com, calendario 2026). Sin gira al extranjero localizada. D3.",
          "mitathletics.com/sports/womens-soccer/coaches / mitathletics.com/sports/womens-soccer/schedule/2026", D(2027, 1, 27)),
+    # Tanda 15 (17/12/2026, turno diario, agente de prospección): programas D1 con gira al extranjero en 2023 y el mismo entrenador.
+    # Correo de Virginia leído con WebFetch en su ficha oficial; los otros cinco, literales en el buscador sobre la página oficial de
+    # coaches o roster (Sidearm no se deja leer con WebFetch). Si alguno rebota, se para y se busca en la web.
+    _uni("uvawsoc", "University of Virginia (Women's Soccer)", "Virginia", "ss4ub@virginia.edu", "Swanson", "Steve Swanson (Women's Soccer Head Coach)", "Virginia", "NCAA D1",
+         "I saw you took the team to Italy in 2023, with games against AS Roma Primavera, Ternana and Como. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira por Italia del 26/05 al 07/06/2023 (Roma, Florencia y Como) contra AS Roma Primavera, Ternana Women y Como Women, con Swanson (virginiasports.com, 25/05/2023). Correo comprobado con WebFetch en su ficha de staff 2026-27.",
+         "virginiasports.com/news/2023/05/25/virginia-womens-soccer-embarks-on-exhibition-tour-of-italy / virginiasports.com/sports/wsoc/roster/season/2026-27/staff/steve-swanson", D(2027, 1, 28)),
+    _uni("wfuwsoc", "Wake Forest University (Women's Soccer)", "Wake Forest", "daluz@wfu.edu", "da Luz", "Tony da Luz (Head Coach, Women's Soccer)", "Carolina del Norte", "NCAA D1",
+         "I saw you took the team to Spain in March 2023, with stops in Madrid, Valencia and Barcelona. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira de 9 días por España en marzo de 2023 (Madrid, Valencia y Barcelona), con da Luz (godeacs.com, 17/02/2023). Un PDF de 2026 pone Sian Hudson en la cabecera, pero la página de coaches y el staff dicen da Luz. Correo visto en el buscador sobre la página oficial.",
+         "godeacs.com/news/2023/2/17/womens-soccer-wake-forest-womens-soccer-to-embark-on-international-journey-to-spain / godeacs.com/sports/womens-soccer/coaches", D(2027, 1, 28)),
+    _uni("umdmsoc", "University of Maryland (Men's Soccer)", "Maryland", "sasho@umd.edu", "Cirovski", "Sasho Cirovski (Head Coach, Men's Soccer)", "Maryland", "NCAA D1",
+         "I saw you took the team to Portugal in March 2023, with games against the U23 sides of Vitória, Braga and Benfica. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira por Portugal del 16 al 26/03/2023 (Oporto, Braga y Lisboa) contra los sub-23 del Vitória, el Braga y el Benfica, con Cirovski (umterps.com, 23/03/2023). Correo visto en el buscador sobre el roster oficial 2026.",
+         "umterps.com/news/2023/3/23/mens-soccer-terps-take-portugal / umterps.com/sports/mens-soccer/roster", D(2027, 1, 29)),
+    _uni("syrmsoc", "Syracuse University (Men's Soccer)", "Syracuse", "ismcinty@syr.edu", "McIntyre", "Ian McIntyre (Head Coach, Men's Soccer)", "Nueva York", "NCAA D1",
+         "I saw you took the team on a 10 day tour of England in 2023, playing Premier League U21 sides after the national title. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira de 10 días por Inglaterra en mayo de 2023 contra sub-21 de la Premier, tras el título nacional de 2022, con McIntyre (cuse.com, 21/04/2023; Daily Orange, agosto de 2023). La organizó Vertex Soccer (competidor). Correo visto en el buscador sobre la página oficial.",
+         "cuse.com/news/2023/4/21/mens-soccer-celebrates-historic-2022-season-at-banquet-and-ring-ceremony / cuse.com/sports/mens-soccer/coaches", D(2027, 1, 29)),
+    _uni("gtwsoc", "Georgetown University (Women's Soccer)", "Georgetown", "dmn@georgetown.edu", "Nolan", "Dave Nolan (Head Coach, Women's Soccer)", "Washington D.C.", "NCAA D1",
+         "I saw you took the team to Italy in March 2023, finishing the trip in Rome. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira de primavera por Italia en marzo de 2023, terminada en Roma, con Nolan (guhoyas.com, 14/02 y 14/03/2023). Correo visto en el buscador sobre el directorio oficial.",
+         "guhoyas.com/news/2023/2/14/womens-soccer-womens-soccer-announces-2023-spring-schedule / guhoyas.com/sports/womens-soccer/coaches", D(2027, 2, 1)),
+    _uni("brownwsoc", "Brown University (Women's Soccer)", "Brown", "kia_mcneill@brown.edu", "McNeill", "Kia McNeill (Messing Family Head Coach, Women's Soccer)", "Rhode Island", "NCAA D1",
+         "I saw you took the team to Italy in June 2023, with a game against Como Women and stops in Florence and Rome. With the NCAA now allowing Division I programs a foreign tour every year, a trip back could fit your 2027 or 2028 plans, as a preseason or a spring trip.",
+         "Gira por Italia del 2 al 10/06/2023, con partido contra Como Women el 4/06, Florencia y Roma, con McNeill (brownbears.com, 14/06/2023). Correo visto en el buscador sobre el roster oficial 2026.",
+         "brownbears.com/news/2023/6/14/recapping-womens-soccers-trip-to-italy / brownbears.com/sports/womens-soccer/roster", D(2027, 2, 1)),
 ]
 PROSPECTS_US += UNIVERSIDADES
 
@@ -968,13 +995,16 @@ def spanish_day(d):
 
 def build_sends():
     rows = []
+    import json as _j
+    _E1_HECHOS = {e["key"] for e in _j.load(open(os.path.join(HERE, "registro.json"), encoding="utf-8")).get("envios", [])
+                  if e.get("kind") in ("Email 1", "Formulario web")}
     for p in PROSPECTS + (PROSPECTS_US if ADDRESS else []):
         t = T[p["lang"]]
         sg = dict(sig=(SIG_US if p.get("us") else SIG), greet=p["greet"], short=p["short"])
         base = p["e1"]
         right = p.get("right", False)
         subj_re = "Re: " + p["subj"]
-        if not p["sent"]:
+        if not p["sent"] and not (p["key"] in PARADOS and p["key"] not in _E1_HECHOS):  # 17/12 (turno): PARADOS también frena el Email 1 que no ha salido (el de Stevenson seguía programado el 18/12)
             if p.get("form"):
                 rows.append(dict(date=base, club=p["club"], kind="Formulario web", to=p["to"], subj=p["subj"], body=p["e1_body"].format(**sg),
                                  how=HOW_FORM, tz=None, key=p["key"]))
@@ -1063,9 +1093,9 @@ LI_ADELANTO = {"Jeff Oleck": D(2026, 11, 11), "Iain Scott": D(2026, 11, 11),
 
 
 LUNES_A_VIERNES_DESDE = D(2026, 11, 19)  # 18/11: Joel pide más alcance; desde el 19/11 se envía de lunes a viernes (máx. CAP_DIA al día)
-CERRADO_HASTA = D(2026, 12, 11)  # 12/12 (turno): el 11/12 no corrió ninguna sesión (ni turno ni envíos; Enviados no tiene nada de ese día). Hartwick, Harvard, Hood y Penn College (Email 1), y Letterkenny, Ross y Virtu (Europa) pasan a los siguientes huecos desde el 14/12. Antes, 10/12 (turno): la sesión de América del 09/12 no se ejecutó (Enviados no tiene nada de ese día) y siguen sin salir Letterkenny (FU2), Ross y Virtu (cierres) y Southern Connecticut (FU1) del 07/12 y United PDX (FU2) del 08/12. Lo no enviado va desde el 10/12; lo europeo desde el 11/12 (EUROPA_CERRADO_HASTA), porque la sesión de Europa del 10/12 ya había corrido. Antes, 05/12 (turno): el 04/12 no salió ningún correo de outreach (Downtown United duplicado); los 8 pendientes (Clemson, Fort Lauderdale, IFA FU1, Ithaca, Tampa Bay, Trine, Buffalo y Werner Dasbach) pasan a los siguientes huecos desde el 07/12. Antes, 03/12 (turno): la sesión de envíos arrancó a las 8:40 (Mac dormido) con el generador anterior y mandó 11 (los del 03 y parte del 04/12); los 7 que quedan (Tampa Bay, Buffalo, Fort Lauderdale, Downtown United x2, IFA FU1 y el cierre de Hastings) pasan al 04/12. Antes: el 02/12 se cerró con lo que salió (6 de Europa y 5 de América, tope de 12); Tampa Bay United, Buffalo, Fort Lauderdale United, Downtown United (Werner Dasbach) y el FU1 de IFA van a los siguientes huecos. 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
+CERRADO_HASTA = D(2026, 12, 17)  # 17/12 (turno): el 15 y el 16/12 no corrió ninguna sesión (registro y bandeja sin nada esos días) y el 17/12 la sesión de América mandó 10 de 12 (la de Europa no corrió). Lo pendiente va a los siguientes huecos: 18/12 y, tras la pausa de Navidad, desde el 07/01. Antes, 12/12 (turno): el 11/12 no corrió ninguna sesión (ni turno ni envíos; Enviados no tiene nada de ese día). Hartwick, Harvard, Hood y Penn College (Email 1), y Letterkenny, Ross y Virtu (Europa) pasan a los siguientes huecos desde el 14/12. Antes, 10/12 (turno): la sesión de América del 09/12 no se ejecutó (Enviados no tiene nada de ese día) y siguen sin salir Letterkenny (FU2), Ross y Virtu (cierres) y Southern Connecticut (FU1) del 07/12 y United PDX (FU2) del 08/12. Lo no enviado va desde el 10/12; lo europeo desde el 11/12 (EUROPA_CERRADO_HASTA), porque la sesión de Europa del 10/12 ya había corrido. Antes, 05/12 (turno): el 04/12 no salió ningún correo de outreach (Downtown United duplicado); los 8 pendientes (Clemson, Fort Lauderdale, IFA FU1, Ithaca, Tampa Bay, Trine, Buffalo y Werner Dasbach) pasan a los siguientes huecos desde el 07/12. Antes, 03/12 (turno): la sesión de envíos arrancó a las 8:40 (Mac dormido) con el generador anterior y mandó 11 (los del 03 y parte del 04/12); los 7 que quedan (Tampa Bay, Buffalo, Fort Lauderdale, Downtown United x2, IFA FU1 y el cierre de Hastings) pasan al 04/12. Antes: el 02/12 se cerró con lo que salió (6 de Europa y 5 de América, tope de 12); Tampa Bay United, Buffalo, Fort Lauderdale United, Downtown United (Werner Dasbach) y el FU1 de IFA van a los siguientes huecos. 02/12: la sesión de envíos de América del 01/12 no se ejecutó (Enviados solo tiene los de Europa); lo no enviado va a los siguientes huecos. Antes, 27/11. 28/11: el Mac estuvo apagado del 24/11 (tarde) al 27/11 y no salieron 17 correos; se reparten desde el 30/11. Días ya pasados: lo enviado se queda en su fecha real y lo pendiente va después
 
-EUROPA_CERRADO_HASTA = D(2026, 12, 11)  # 12/12 (turno): el 11/12 no corrió la sesión de Europa; lo europeo pendiente va desde el 14/12. Antes, 10/12 (turno): la sesión de Europa (4:30) de este día ya corrió; lo europeo sin enviar va después
+EUROPA_CERRADO_HASTA = D(2026, 12, 17)  # 17/12 (turno): la sesión de Europa no corrió el 15, 16 ni 17/12; lo europeo pendiente va desde el 18/12. Antes, 12/12 (turno): el 11/12 no corrió la sesión de Europa; lo europeo pendiente va desde el 14/12. Antes, 10/12 (turno): la sesión de Europa (4:30) de este día ya corrió; lo europeo sin enviar va después
 
 
 def nivela(rows, fijos=None, cerrado_hasta=None):
