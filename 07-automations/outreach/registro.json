@@ -789,6 +789,66 @@
       "kind": "Follow-up 1",
       "date": "2026-12-14",
       "nota": "Enviado por Claude a las 09:39"
+    },
+    {
+      "key": "bethesda",
+      "kind": "Cierre",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:32"
+    },
+    {
+      "key": "conncmsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:32"
+    },
+    {
+      "key": "dickwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:33"
+    },
+    {
+      "key": "husmsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:34"
+    },
+    {
+      "key": "jhumsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:35"
+    },
+    {
+      "key": "rowwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:36"
+    },
+    {
+      "key": "stetwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:36"
+    },
+    {
+      "key": "stockwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:37"
+    },
+    {
+      "key": "swatmsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:38"
+    },
+    {
+      "key": "tcnjwsoc",
+      "kind": "Email 1",
+      "date": "2026-12-17",
+      "nota": "Enviado por Claude a las 10:39"
     }
   ],
   "tareas": [
