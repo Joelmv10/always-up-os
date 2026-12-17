@@ -109,6 +109,7 @@ Patrick, palabra por palabra: "Change it to we gained promotion to the Major div
 **5. Lo que Greystones nos puede dar (2 min).**
 - Si acepta que otro club le llame como referencia.
 - Dos clubes de su liga a los que nos pueda presentar: "Is there a club in your league you think would enjoy this? An intro from you would mean a lot."
+- **17/12:** en vez de la pregunta abierta, enseñarle la lista de 13 clubes de la DDSL y de Wicklow y preguntar cuáles conoce. Lista, texto para que Patrick reenvíe y correo en frío de reserva en `01-clients/leads/clubes-liga-greystones-2026-12-17.md`.
 - El escudo, solo si lo autoriza.
 
 **Después (el mismo día):** Claude prepara la propuesta por escrito con lo hablado y el correo de resumen para el OK de Joel; la reunión y lo que se acuerde entran en el Calendario diario.
