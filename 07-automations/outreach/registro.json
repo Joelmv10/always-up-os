@@ -2120,6 +2120,30 @@
       "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
       "estado": "Hecho",
       "nota": "Bandeja de 74 horas: ningún correo de personas y 0 rebotes (ojo: no entra nada desde el 14/12 a las 21:09). LinkedIn: mensaje (a) a Kyle Dezotell."
+    },
+    {
+      "date": "2026-12-18",
+      "task": "Revisión diaria: bandeja, Instagram, WhatsApp",
+      "estado": "Hecho",
+      "nota": "Turno de las 15:50: bandeja de 20 horas sin correos de personas y 0 rebotes (Mail sincroniza bien). LinkedIn: sin aceptaciones ni respuestas nuevas; 5 invitaciones sin nota."
+    },
+    {
+      "date": "2026-12-18",
+      "task": "Confirmar que salieron los correos de hoy",
+      "estado": "Hecho",
+      "nota": "No salió ninguno: las dos sesiones de envíos arrancaron con más de 3 horas de retraso (la de América a las 15:57). Los 12 atrasados pasan al 07/01 (CERRADO_HASTA 18/12)."
+    },
+    {
+      "date": "2026-12-18",
+      "task": "Actualizar el CRM con lo que ha pasado esta semana",
+      "estado": "Hecho",
+      "nota": "Semana 14-18/12: 21 correos (10 Email 1, 4 FU2, 3 FU1, 4 cierres), 1 respuesta (Husson), 0 rebotes, 10 invitaciones de LinkedIn y 2 aceptaciones. Excel regenerado."
+    },
+    {
+      "date": "2026-12-14",
+      "task": "ENVIAR follow-up 1 a Downtown United Soccer Club",
+      "estado": "Saltado",
+      "nota": "No salió el 14/12 y no se manda: info@dusc.net está parado desde el 05/12 (solo dio la respuesta automática) y con Downtown United sigue solo la cadencia de Werner Dasbach, que va desde el 07/01."
     }
   ],
   "textos": [
@@ -2937,6 +2961,18 @@
       "to": "Aceptaciones y mensajes",
       "date": "2026-12-17",
       "nota": "17/12: aceptaron Natxo Faus (14/12) y Kyle Dezotell (16/12). Sin respuestas en Mensajes. 78 invitaciones pendientes."
+    },
+    {
+      "club": "Giras de universidades (tanda 15 y reservas)",
+      "to": "Ian McIntyre, Dave Nolan, Johnny Torres, Jonathan Hood, Keith Simons",
+      "date": "2026-12-18",
+      "nota": "18/12: invitaciones sin nota, comprobadas en Enviadas (Syracuse, Georgetown, Creighton, Vassar masculino y Connecticut College femenino). Si aceptan, mensaje aprobado (a). Chris Taylor (Plattsburgh State) no salió: el navegador se colgó; queda para el siguiente turno. Kovarik (Hood) y Mensch (Penn College) sin perfil que cuadre; Shapiro (Harvard) ya tenía invitación pendiente."
+    },
+    {
+      "club": "LinkedIn",
+      "to": "Aceptaciones y mensajes",
+      "date": "2026-12-18",
+      "nota": "18/12: sin aceptaciones nuevas desde el 16/12 y sin respuestas en Mensajes. 88 invitaciones pendientes."
     }
   ],
   "clubes": [
